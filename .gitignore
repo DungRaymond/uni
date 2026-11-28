@@ -6,3 +6,6 @@ out/
 data/*.db-wal
 data/*.db-shm
 .env*
+__pycache__/
+*.pptx
+

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="1000" viewBox="0 0 1120 500">
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M2 2 9 6 2 10" fill="none" stroke="#657D6E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="500" rx="28" fill="#FFFEFA"/>
+  <g font-family="Arial, sans-serif">
+    <text x="560" y="55" text-anchor="middle" font-size="35" font-weight="700" fill="#253E34">TỪ ÁNH NẮNG ĐẾN VITAMIN D HOẠT TÍNH</text>
+
+    <!-- Step 1: photochemical reaction, then thermal isomerisation in skin. -->
+    <rect x="28" y="91" width="430" height="319" rx="22" fill="#FBF1DA"/>
+    <circle cx="65" cy="128" r="20" fill="#EAB650"/>
+    <text x="65" y="136" text-anchor="middle" font-size="24" font-weight="700" fill="#553D22">1</text>
+    <text x="101" y="139" font-size="33" font-weight="700" fill="#75542D">DA</text>
+    <!-- Small, recognizable layered skin detail. -->
+    <g transform="translate(333 110)" fill="none" stroke-linecap="round">
+      <path d="M0 6H90V43H0Z" fill="#F2C6AD" stroke="none"/>
+      <path d="M0 6 Q9-2 18 6T36 6T54 6T72 6T90 6" stroke="#CB8A74" stroke-width="4"/>
+      <path d="M0 24Q9 16 18 24T36 24T54 24T72 24T90 24" stroke="#D89C88" stroke-width="3"/>
+      <path d="M32-12V0M58-12V0" stroke="#DCA02B" stroke-width="3"/>
+    </g>
+    <text x="243" y="202" text-anchor="middle" font-size="31" fill="#253E34">7-dehydrocholesterol</text>
+    <path d="M178 217V254" fill="none" stroke="#657D6E" stroke-width="2.8" marker-end="url(#tip)"/>
+    <rect x="217" y="219" width="110" height="34" rx="17" fill="#EAB650"/>
+    <text x="272" y="244" text-anchor="middle" font-size="25" font-weight="700" fill="#553D22">UVB</text>
+    <text x="243" y="292" text-anchor="middle" font-size="35" font-weight="700" fill="#75542D">Tiền vitamin D₃</text>
+    <path d="M178 305V343" fill="none" stroke="#657D6E" stroke-width="2.8" marker-end="url(#tip)"/>
+    <text x="272" y="332" text-anchor="middle" font-size="25" fill="#75542D">nhiệt</text>
+    <text x="243" y="384" text-anchor="middle" font-size="40" font-weight="700" fill="#253E34">Vitamin D₃</text>
+
+    <!-- The stages progress only left-to-right; arrows never cross labels. -->
+    <path d="M469 262H488" stroke="#657D6E" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+
+    <rect x="498" y="91" width="250" height="319" rx="22" fill="#EBF0E6"/>
+    <circle cx="535" cy="128" r="20" fill="#C7D9BF"/>
+    <text x="535" y="136" text-anchor="middle" font-size="24" font-weight="700" fill="#355A47">2</text>
+    <text x="571" y="139" font-size="33" font-weight="700" fill="#355A47">GAN</text>
+    <!-- Liver silhouette. -->
+    <path d="M556 207C577 184 616 180 661 188L694 196C698 218 679 241 649 244L621 229C607 247 581 250 561 239Z"
+          fill="#DDA183" stroke="#A66D54" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M622 188 621 229" fill="none" stroke="#A66D54" stroke-width="2.5"/>
+    <text x="623" y="311" text-anchor="middle" font-size="38" font-weight="700" fill="#253E34">25(OH)D</text>
+    <text x="623" y="367" text-anchor="middle" font-size="27" fill="#536859">Chuyển hóa ở gan</text>
+
+    <path d="M759 262H778" stroke="#657D6E" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+
+    <rect x="788" y="91" width="304" height="319" rx="22" fill="#E6EEF0"/>
+    <circle cx="825" cy="128" r="20" fill="#C7DBDE"/>
+    <text x="825" y="136" text-anchor="middle" font-size="24" font-weight="700" fill="#355A47">3</text>
+    <text x="861" y="139" font-size="33" font-weight="700" fill="#355A47">THẬN</text>
+    <!-- Paired kidneys, drawn schematically rather than pretending to be anatomy. -->
+    <path d="M911 185C884 175 871 196 875 219C879 243 900 250 914 237C926 226 909 224 907 212C906 201 924 193 911 185Z"
+          fill="#C9908C" stroke="#9B6869" stroke-width="2.5"/>
+    <path d="M969 185C996 175 1009 196 1005 219C1001 243 980 250 966 237C954 226 971 224 973 212C974 201 956 193 969 185Z"
+          fill="#C9908C" stroke="#9B6869" stroke-width="2.5"/>
+    <text x="940" y="311" text-anchor="middle" font-size="35" font-weight="700" fill="#253E34">1,25(OH)₂D</text>
+    <rect x="811" y="341" width="258" height="43" rx="14" fill="#355A47"/>
+    <text x="940" y="371" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFEFA">DẠNG HOẠT TÍNH</text>
+
+    <path d="M45 440H1075" stroke="#DBE1D5" stroke-width="2"/>
+    <text x="560" y="478" text-anchor="middle" font-size="28" fill="#536859">Vitamin D hoạt tính hỗ trợ hấp thu canxi và phosphat.</text>
+  </g>
+</svg>

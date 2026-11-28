@@ -1,0 +1,77 @@
+[
+  {
+    "id": "X1",
+    "title": "Vitamin D hỗ trợ hấp thu canxi",
+    "page": "https://medlineplus.gov/ency/imagepages/18110.htm",
+    "image": "https://medlineplus.gov/ency/images/ency/fullsize/24495.jpg",
+    "credit": "MedlinePlus / A.D.A.M.",
+    "rights": "Ảnh A.D.A.M. có bản quyền, không mặc định là ảnh NIH miễn phí.",
+    "size": [
+      400,
+      320
+    ],
+    "original": "X1-original.jpg",
+    "preview": "X1.jpg",
+    "ok": true
+  },
+  {
+    "id": "X2",
+    "title": "Canxi và xương chắc khỏe",
+    "page": "https://livephysics.com/infographics/health-calcium-and-strong-bones/",
+    "image": "https://cdn.livephysics.com/infographics/health-calcium-and-strong-bones.png",
+    "credit": "LivePhysics",
+    "rights": "Trang nguồn ghi CC BY-NC 4.0.",
+    "size": [
+      1024,
+      1536
+    ],
+    "original": "X2-original.png",
+    "preview": "X2.jpg",
+    "ok": true
+  },
+  {
+    "id": "X3",
+    "title": "Minh họa sức khỏe xương",
+    "page": "https://time.com/7160971/how-to-improve-bone-health/",
+    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7dce91cedb6ddc3f/698a9c20c9e941dbe012493f/bones-illustration.jpg?branch=production&width=1200&quality=75&auto=webp&crop=16:9",
+    "credit": "TIME",
+    "rights": "Ảnh báo chí có bản quyền; chỉ là lựa chọn xem trước, chưa xác nhận quyền tái sử dụng.",
+    "size": [
+      1200,
+      675
+    ],
+    "original": "X3-original.jpg",
+    "preview": "X3.jpg",
+    "ok": true
+  },
+  {
+    "id": "N1",
+    "title": "Ánh sáng và đồng hồ SCN",
+    "page": "https://nigms.nih.gov/image-gallery/6613",
+    "image": "https://nigms.nih.gov/sites/nigms/files/image-and-video-gallery/CR_BrainSIZED.jpg",
+    "credit": "NIGMS / NIH",
+    "rights": "Trang nguồn ghi NIGMS.",
+    "ok": false,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1144)>"
+  },
+  {
+    "id": "N2",
+    "title": "Ánh sáng, SCN và tuyến tùng–melatonin",
+    "page": "https://commons.wikimedia.org/wiki/File:Light,_suprachiasmatic_nuclei_(SCN),_and_the_pinealmelatonin_circuit.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Light%2C_suprachiasmatic_nuclei_%28SCN%29%2C_and_the_pinealmelatonin_circuit.jpg",
+    "credit": "Ma et al. / Wikimedia Commons",
+    "rights": "CC BY 4.0, cần ghi nguồn.",
+    "ok": false,
+    "error": "HTTP Error 429: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851)"
+  },
+  {
+    "id": "N3",
+    "title": "Vòng nhịp sinh học trong 24 giờ",
+    "page": "https://nigms.nih.gov/image-gallery/6611",
+    "image": "https://nigms.nih.gov/sites/nigms/files/image-and-video-gallery/CR_TeenTimeline_Opt3B_0.jpg",
+    "credit": "NIGMS / NIH",
+    "rights": "Minh họa nhịp điển hình ở tuổi thiếu niên, không phải lịch chuẩn cho mọi người.",
+    "ok": false,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1144)>"
+  }
+]

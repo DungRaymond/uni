@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365848">
+  <title>Tắm nắng — Đánh giá tổng hợp</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4ede3;
+      --paper: #fffdf9;
+      --ink: #292d28;
+      --muted: #62665e;
+      --green: #365848;
+      --line: #deded2;
+      --soft: #edf2ea;
+      --amber: #fcf0d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 16px/1.72 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main {
+      width: min(100% - 32px, 900px); margin: 32px auto;
+      background: var(--paper); border: 1px solid #e6dfd4;
+      border-radius: 24px; overflow: hidden;
+    }
+    header { padding: 42px 44px 32px; background: var(--green); color: white; }
+    .eyebrow { margin: 0 0 12px; font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    .subtitle { max-width: 680px; margin: 16px 0 0; color: #e1eadd; }
+    .content { padding: 8px 44px 36px; }
+    section { padding: 28px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border: 0; padding-bottom: 0; }
+    h2 { margin: 0 0 18px; color: var(--green); font-size: 1.42rem; line-height: 1.4; }
+    h3 { margin: 25px 0 9px; font-size: 1.08rem; line-height: 1.5; }
+    p { margin: 10px 0; }
+    ul, ol { margin: 10px 0; padding-left: 24px; }
+    li { margin: 6px 0; }
+    .note, blockquote, .path {
+      margin: 17px 0; padding: 15px 19px; background: var(--soft);
+      border-left: 4px solid var(--green); border-radius: 0 12px 12px 0;
+    }
+    .warning { background: var(--amber); border-left-color: #a77625; }
+    blockquote p { margin: 0; }
+    .path { font-weight: 650; }
+    .table-wrap { overflow-x: auto; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+    th, td { padding: 12px 14px; text-align: left; vertical-align: top; border: 1px solid var(--line); }
+    th { background: var(--soft); color: var(--green); }
+    td:first-child { font-weight: 600; }
+    a { color: #245a79; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #b67d28; outline-offset: 3px; }
+    .takeaways { padding: 18px 22px; background: var(--soft); border-radius: 15px; }
+    .takeaways h3 { margin-top: 0; }
+    .fine { color: var(--muted); font-size: .86rem; }
+    footer { padding: 20px 44px; background: #f0eee6; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 600px) {
+      body { font-size: 15px; }
+      main { width: 100%; margin: 0; border: 0; border-radius: 0; }
+      header { padding: 32px 22px 27px; }
+      .content { padding: 3px 22px 28px; }
+      h2 { font-size: 1.24rem; }
+      section { padding: 24px 0; }
+      th, td { padding: 9px; font-size: .87rem; }
+      .note, blockquote, .path { padding: 13px 15px; }
+      footer { padding: 19px 22px; }
+    }
+    @media print {
+      body { background: white; font-size: 10.5pt; }
+      main { width: 100%; margin: 0; border: 0; border-radius: 0; }
+      header { padding: 0 0 18px; background: white; color: var(--ink); border-bottom: 2px solid var(--green); }
+      .subtitle { color: var(--muted); }
+      .content { padding: 0; }
+      section { padding: 17px 0; }
+      h2, h3 { break-after: avoid; }
+      tr, blockquote, .note, .path { break-inside: avoid; }
+      .table-wrap { overflow: visible; }
+      footer { padding: 18px 0 0; background: white; }
+      a { color: inherit; }
+      @page { margin: 16mm; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Bài thuyết trình · Bản đánh giá tổng hợp</p>
+    <h1>Tắm nắng</h1>
+    <p class="subtitle">Rà soát tính chính xác khoa học, cấu trúc và thời lượng — gộp hai lượt audit thành một bản thống nhất.</p>
+  </header>
+  <div class="content">
+    <section>
+      <h2>1. Nhận xét chung</h2>
+      <p>Mục lục có mạch logic tốt: <strong>khái niệm → cơ chế → lợi ích và tác hại → thực hành → kết luận</strong>. Tổng thời lượng ban đầu đúng 20 phút, thông điệp cân bằng và đã tránh đưa ra một thời lượng tắm nắng chung cho mọi người.</p>
+      <p>Cần chỉnh ba vấn đề chính:</p>
+      <ol>
+        <li><strong>Phân biệt ánh sáng nhìn thấy, tia UV và nhiệt</strong>, không gom mọi lợi ích và tác hại dưới tên “tắm nắng”.</li>
+        <li><strong>Diễn đạt đúng mức độ bằng chứng</strong>, tránh suy từ vai trò sinh lý sang hiệu quả của việc chủ động phơi nắng.</li>
+        <li><strong>Giảm nội dung lý thuyết, tăng hướng dẫn thực hành</strong>, nhưng không bổ sung quá nhiều chi tiết khiến bài vượt thời gian.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>2. Những điểm cần chỉnh về khoa học</h2>
+      <h3>2.1. Phân biệt ba cơ chế tác động</h3>
+      <p>Đây nên là trục xuyên suốt bài:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Thành phần / yếu tố</th><th>Tác động chính cần trình bày</th></tr></thead>
+        <tbody>
+          <tr><td>Ánh sáng nhìn thấy</td><td>Qua mắt, tham gia điều hòa nhịp sinh học và sự tỉnh táo.</td></tr>
+          <tr><td>Tia UV</td><td>UVB giúp tổng hợp vitamin D ở da; UVA và UVB có thể gây tổn thương da, mắt và tăng nguy cơ ung thư da.</td></tr>
+          <tr><td>Gánh nặng nhiệt</td><td>Có thể gây mất nước, kiệt sức vì nóng và sốc nhiệt.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note"><strong>Lợi ích của tiếp xúc ánh sáng ban ngày không đồng nghĩa với lợi ích của chủ động phơi da dưới nắng.</strong></div>
+      <p>Có thể giữ chủ đề “Tắm nắng”, nhưng thêm phụ đề:</p>
+      <blockquote><p>Phân biệt lợi ích của ánh sáng và nguy cơ của tia UV.</p></blockquote>
+
+      <h3>2.2. Thành phần ánh sáng mặt trời</h3>
+      <ul>
+        <li><strong>UVC:</strong> UVC từ Mặt Trời bị khí quyển hấp thụ, chủ yếu bởi oxy và ozone, nên không tới mặt đất. Không nhầm với UVC từ nguồn nhân tạo.</li>
+        <li><strong>UVA và UVB:</strong> giải thích ngắn gọn mức xuyên thấu và tác động; tránh giản lược thành “UVA chỉ gây lão hóa, UVB chỉ gây bỏng nắng”.</li>
+        <li><strong>Hồng ngoại:</strong> nếu giữ, liên kết với tác động nhiệt. Bệnh do nóng còn phụ thuộc nhiệt độ, độ ẩm, vận động, quần áo và khả năng tản nhiệt, không chỉ riêng hồng ngoại.</li>
+      </ul>
+
+      <h3>2.3. Tổng hợp và hoạt hóa vitamin D</h3>
+      <p>Sơ đồ chính xác, đủ dùng:</p>
+      <div class="path">7-dehydrocholesterol → tiền vitamin D3 → vitamin D3 → gan: 25(OH)D → chủ yếu thận: 1,25(OH)₂D.</div>
+      <p>Nếu khán giả không chuyên, chỉ cần giải thích “da tổng hợp, gan và thận tiếp tục chuyển hóa”; tên chất chi tiết có thể để trên sơ đồ hoặc slide dự phòng.</p>
+      <ul>
+        <li>Vitamin D có vai trò đã được xác lập đối với chuyển hóa canxi và sức khỏe xương.</li>
+        <li>Điều đó <strong>không tự chứng minh</strong> chủ động tắm nắng giúp phòng gãy xương hoặc phòng nhiều bệnh khác.</li>
+      </ul>
+
+      <h3>2.4. Ánh sáng qua mắt và nhịp sinh học</h3>
+      <p>Có thể dùng sơ đồ:</p>
+      <div class="path">Ánh sáng nhìn thấy → tế bào hạch võng mạc chứa melanopsin → nhân trên chéo (SCN) → điều hòa nhịp sinh học.</div>
+      <ul>
+        <li>Hiệu ứng này <strong>không cần UV hoặc phơi da</strong>.</li>
+        <li>Tác động phụ thuộc thời điểm, cường độ và thời lượng ánh sáng.</li>
+        <li><strong>Không nhìn trực tiếp Mặt Trời.</strong></li>
+      </ul>
+      <p>Không nên gắn nhãn chung “bằng chứng vừa” cho toàn bộ giấc ngủ và sức khỏe tinh thần. Cơ chế đồng bộ nhịp sinh học đã được xác lập, còn hiệu quả cải thiện giấc ngủ hoặc tâm trạng phải xét theo can thiệp và nhóm đối tượng cụ thể. Cũng cần phân biệt tác động của ánh sáng với vận động, môi trường ngoài trời và các yếu tố gây nhiễu. Không tự gán mức GRADE nếu chưa dựa trên tổng quan hoặc hướng dẫn cho kết cục cụ thể.</p>
+
+      <h3>2.5. Quang trị liệu không phải tắm nắng</h3>
+      <ul>
+        <li>UVB có kiểm soát trong một số bệnh da.</li>
+        <li>Liệu pháp ánh sáng nhìn thấy trong một số rối loạn khí sắc.</li>
+        <li>Ánh sáng xanh chuyên dụng điều trị vàng da sơ sinh.</li>
+      </ul>
+      <div class="note warning">Đây là <strong>can thiệp có chỉ định và kiểm soát</strong>, không phải cơ sở để tự điều trị bằng nắng. Không dùng tắm nắng thay điều trị vàng da sơ sinh.</div>
+
+      <h3>2.6. Tổn thương da và ung thư</h3>
+      <ul>
+        <li>Không cháy nắng <strong>không đồng nghĩa</strong> không có tổn thương do UV.</li>
+        <li>IARC xếp bức xạ UV vào <strong>nhóm 1 — gây ung thư cho người</strong>. Nhóm này thể hiện độ chắc chắn của bằng chứng, không có nghĩa mọi mức phơi nhiễm đều có nguy cơ bằng nhau.</li>
+        <li>Có thể nêu ba loại chính: ung thư biểu mô tế bào đáy, tế bào vảy và u hắc tố; không cần đi sâu bệnh học.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Chỉnh phần “ranh giới an toàn”</h2>
+      <h3>3.1. Đổi cách đặt vấn đề</h3>
+      <p>“Ranh giới an toàn” dễ khiến khán giả nghĩ tồn tại công thức tuyệt đối như “15 phút trước 9 giờ”. Nên đổi thành:</p>
+      <blockquote><p>Tiếp xúc ánh sáng hợp lý và giảm nguy cơ khi ra ngoài trời.</p></blockquote>
+      <ul>
+        <li>Không có thời lượng phơi nắng phù hợp cho tất cả mọi người.</li>
+        <li>WHO khuyến nghị chống nắng khi <strong>chỉ số UV ≥ 3</strong>.</li>
+        <li>Đây là ngưỡng hành động cộng đồng, không có nghĩa UV dưới 3 hoàn toàn vô hại.</li>
+        <li>Không lấy cảm giác nóng, trời sáng hay giờ đồng hồ làm thước đo duy nhất.</li>
+      </ul>
+
+      <h3>3.2. Hướng dẫn bảo vệ thực tế</h3>
+      <ul>
+        <li>Bóng râm, quần áo che phủ, mũ rộng vành.</li>
+        <li>Kính có khả năng chống UV.</li>
+        <li>Kem chống nắng <strong>phổ rộng, SPF ≥ 30</strong>, kháng nước khi cần; dùng đủ lượng theo hướng dẫn.</li>
+        <li>Thoa lại khoảng mỗi hai giờ khi ở ngoài trời, sớm hơn sau bơi hoặc đổ mồ hôi theo hướng dẫn sản phẩm.</li>
+      </ul>
+      <p><strong>Kem chống nắng không phải giấy phép để ở ngoài nắng lâu hơn.</strong></p>
+
+      <h3>3.3. Cập nhật kem chống nắng và vitamin D</h3>
+      <p>Không nên giữ kết luận chung: “Trong thực tế, kem chống nắng ít làm giảm đáng kể vitamin D”. Thử nghiệm ngẫu nhiên <strong>Sun-D năm 2025</strong> gồm 639 người trưởng thành tại Australia, so sánh dùng SPF 50+ thường quy vào những ngày dự báo UVI ≥ 3 với dùng tùy ý trong khoảng một năm:</p>
+      <ul>
+        <li>Mức thay đổi 25(OH)D ở nhóm dùng thường quy thấp hơn nhóm đối chứng khoảng <strong>5,2 nmol/L</strong>.</li>
+        <li>Tỷ lệ 25(OH)D dưới 50 nmol/L ở lần đo cuối cao hơn: <strong>45,7% so với 36,9%</strong>. Đây là kết quả thăm dò, theo ngưỡng nghiên cứu sử dụng.</li>
+      </ul>
+      <p>Kết quả không có nghĩa mọi người dùng kem chống nắng đều thiếu vitamin D và không phải lý do bỏ chống nắng.</p>
+      <blockquote><p>“Kem chống nắng có thể làm giảm tổng hợp vitamin D; ảnh hưởng phụ thuộc cách sử dụng và hoàn cảnh. Vẫn cần bảo vệ da, đồng thời bảo đảm vitamin D qua dinh dưỡng hoặc bổ sung phù hợp.”</p></blockquote>
+
+      <h3>3.4. Nhóm đối tượng và thuốc</h3>
+      <ul>
+        <li><strong>Cần bảo vệ UV kỹ hơn:</strong> trẻ nhỏ, đặc biệt trẻ dưới 6 tháng cần tránh nắng trực tiếp; người có tiền sử ung thư da, bệnh nhạy cảm ánh sáng hoặc dùng thuốc liên quan.</li>
+        <li><strong>Có thể cần đánh giá nhu cầu vitamin D:</strong> người rất ít ra ngoài, che phủ nhiều, người cao tuổi và một số bệnh lý.</li>
+      </ul>
+      <p>Mang thai không tự động đồng nghĩa nhạy cảm UV. Da sẫm màu cũng không đồng nghĩa chắc chắn thiếu vitamin D hoặc cần xét nghiệm thường quy.</p>
+      <p>Ví dụ thuốc có thể gây nhạy cảm ánh sáng: <strong>doxycycline, hydrochlorothiazide, amiodarone, một số NSAID như naproxen</strong>. Nguy cơ không giống nhau giữa mọi thuốc trong cùng nhóm.</p>
+      <div class="note">Hỏi bác sĩ hoặc dược sĩ về thuốc đang dùng; <strong>không tự ngừng thuốc</strong>.</div>
+
+      <h3>3.5. Bổ sung vitamin D</h3>
+      <ul>
+        <li>Bảo đảm nhu cầu dinh dưỡng.</li>
+        <li>Không tự dùng liều cao để dự phòng mọi bệnh.</li>
+        <li>Không khuyến nghị xét nghiệm vitamin D đại trà ở người khỏe mạnh.</li>
+        <li>Phân biệt <strong>dự phòng thiếu hụt</strong> với <strong>điều trị thiếu vitamin D đã xác định</strong>.</li>
+      </ul>
+      <p>Hướng dẫn Endocrine Society 2024 không khuyến nghị bổ sung thường quy vượt nhu cầu dinh dưỡng ở đa số người lớn khỏe mạnh dưới 75 tuổi; có khuyến nghị riêng cho một số nhóm. Đây là hướng dẫn dự phòng bệnh, không thay thế điều trị thiếu vitamin D đã xác định.</p>
+    </section>
+
+    <section>
+      <h2>4. Cấu trúc, trùng lặp và nội dung nên thêm</h2>
+      <h3>Nội dung nên rút gọn</h3>
+      <ul>
+        <li>Gộp <strong>1.1 và 1.2</strong>; vai trò ánh sáng đối với sự sống trên Trái Đất chỉ cần một câu.</li>
+        <li>Giữ một câu hỏi tương tác ngắn ở mở bài.</li>
+        <li>Chuyển yếu tố phơi nhiễm ở <strong>2.4</strong> sang phần thực hành để tránh trùng <strong>4.2</strong>.</li>
+        <li>Không đồng thời mở rộng sinh hóa, nhiều bệnh ung thư, nhiều thuốc và nhiều nhóm đặc biệt trong phần trình bày chính.</li>
+      </ul>
+      <h3>Nội dung nên thêm: ba hoặc bốn lầm tưởng</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Lầm tưởng</th><th>Điều chỉnh</th></tr></thead>
+        <tbody>
+          <tr><td>Tắm nắng qua kính giúp lấy vitamin D</td><td>Kính thông thường chặn phần lớn UVB; vẫn truyền ánh sáng nhìn thấy và có thể truyền một phần UVA.</td></tr>
+          <tr><td>Nắng buổi sáng luôn an toàn</td><td>Thường có UV thấp hơn giữa trưa, nhưng không có giờ cố định an toàn cho mọi địa điểm và mùa.</td></tr>
+          <tr><td>Trời mát hoặc nhiều mây thì không cần chống nắng</td><td>Cảm giác nhiệt và độ sáng không phản ánh đáng tin cậy mức UV.</td></tr>
+          <tr><td>Rám da giúp chống nắng an toàn</td><td>Da rám không phải biện pháp bảo vệ an toàn.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Bối cảnh Việt Nam có thể làm mở bài hấp dẫn, nhưng các khẳng định về UV hoặc tỷ lệ thiếu vitamin D cần nguồn theo <strong>địa điểm, mùa, quần thể và ngưỡng đánh giá</strong>, không khái quát quá mức.</p>
+    </section>
+
+    <section>
+      <h2>5. Phân bổ thời gian</h2>
+      <p>Nếu <strong>20 phút chỉ dành cho thuyết trình</strong>, phương án sau hợp lý:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Phần</th><th>Ban đầu</th><th>Đề xuất</th></tr></thead>
+        <tbody>
+          <tr><td>I. Tổng quan</td><td>3 phút</td><td>2 phút</td></tr>
+          <tr><td>II. Cơ chế</td><td>5 phút</td><td>4 phút</td></tr>
+          <tr><td>III. Lợi ích và tác hại</td><td>6 phút</td><td>6 phút</td></tr>
+          <tr><td>IV. Thực hành giảm nguy cơ</td><td>4 phút</td><td>6 phút</td></tr>
+          <tr><td>V. Kết luận</td><td>2 phút</td><td>2 phút</td></tr>
+          <tr><td><strong>Tổng</strong></td><td>20 phút</td><td>20 phút</td></tr>
+        </tbody>
+      </table></div>
+      <p>Nếu <strong>20 phút bao gồm hỏi đáp</strong>, nên dùng:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Phần</th><th>Thời gian</th></tr></thead>
+        <tbody>
+          <tr><td>Mở bài, phân biệt ánh sáng–UV–nhiệt</td><td>2 phút</td></tr>
+          <tr><td>Cơ chế qua da và qua mắt</td><td>4 phút</td></tr>
+          <tr><td>Lợi ích và tác hại</td><td>5 phút</td></tr>
+          <tr><td>Thực hành giảm nguy cơ, lầm tưởng</td><td>5 phút</td></tr>
+          <tr><td>Kết luận</td><td>1 phút</td></tr>
+          <tr><td>Hỏi đáp</td><td>3 phút</td></tr>
+          <tr><td><strong>Tổng</strong></td><td>20 phút</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section>
+      <h2>6. Thứ tự ưu tiên chỉnh sửa</h2>
+      <ol>
+        <li><strong>Tách ánh sáng nhìn thấy, UV và nhiệt</strong> làm khung toàn bài.</li>
+        <li>Sửa cách diễn đạt về <strong>an toàn, mức độ bằng chứng và vitamin D</strong>.</li>
+        <li>Cập nhật nội dung <strong>kem chống nắng–vitamin D</strong>.</li>
+        <li>Loại trùng lặp, tăng hướng dẫn thực hành.</li>
+        <li>Thêm nhóm cần lưu ý và lầm tưởng ở mức chọn lọc.</li>
+        <li>Chốt thời gian hỏi đáp và ba hành động mang về.</li>
+      </ol>
+      <div class="takeaways">
+        <h3>Ba hành động cuối bài</h3>
+        <ol>
+          <li>Tiếp xúc ánh sáng ban ngày phù hợp, không nhìn thẳng Mặt Trời.</li>
+          <li>Theo dõi chỉ số UV và phối hợp các biện pháp bảo vệ.</li>
+          <li>Bảo đảm vitamin D bằng dinh dưỡng hoặc bổ sung phù hợp, không chủ động phơi UV để tự điều trị thiếu hụt.</li>
+        </ol>
+      </div>
+      <blockquote><p><strong>“Hưởng lợi từ ánh sáng ban ngày không có nghĩa là phải phơi da dưới nắng. Hãy bảo vệ da, mắt và bảo đảm vitamin D bằng cách phù hợp.”</strong></p></blockquote>
+    </section>
+
+    <section class="sources">
+      <h2>Nguồn đối chiếu</h2>
+      <ol>
+        <li><a href="https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation">WHO — Ultraviolet radiation</a>: tác hại UV, nhóm nguy cơ và ngưỡng UVI ≥ 3.</li>
+        <li><a href="https://www.who.int/news-room/questions-and-answers/item/radiation-ultraviolet-(uv)">WHO — Ultraviolet radiation: Q&amp;A</a>: thành phần UV và sự hấp thụ trong khí quyển.</li>
+        <li><a href="https://www.aad.org/media/stats-vitamin-d">American Academy of Dermatology — Vitamin D</a>: vitamin D và phơi nhiễm UV.</li>
+        <li><a href="https://www.aad.org/media/stats-sunscreen">American Academy of Dermatology — Sunscreen FAQs</a>: lựa chọn và sử dụng kem chống nắng.</li>
+        <li><a href="https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease">Endocrine Society — Vitamin D for the Prevention of Disease, 2024</a>: bổ sung và xét nghiệm vitamin D.</li>
+        <li><a href="https://doi.org/10.1093/bjd/ljaf310">Tran và cộng sự — Sun-D Trial, British Journal of Dermatology, 2025</a>: thử nghiệm ngẫu nhiên về SPF 50+ và vitamin D. <a href="https://research-repository.uwa.edu.au/en/publications/effect-of-daily-sunscreen-application-on-vitamin-d-findings-from-/">Đọc tóm tắt nghiên cứu</a>.</li>
+        <li><a href="https://www.cancer.org.au/about-us/news-and-media/media-releases/new-research-on-vitamin-d-and-sunscreen-empowers-australians-to-be-sun-safe">Cancer Council Australia — Diễn giải kết quả Sun-D, 2025</a>.</li>
+        <li><a href="https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms">NIGMS — Circadian Rhythms</a>: ánh sáng và đồng hồ sinh học.</li>
+        <li><a href="https://www.fda.gov/drugs/understanding-over-counter-medicines/sun-and-your-medicine">FDA — The Sun and Your Medicine</a>: thuốc và nhạy cảm ánh sáng.</li>
+        <li><a href="https://www.nice.org.uk/guidance/cg98/ifp/chapter/treating-jaundice">NICE — Treating jaundice in newborn babies</a>: điều trị vàng da, không dùng ánh nắng thay quang trị liệu.</li>
+      </ol>
+      <p class="fine">Các nguồn trên hỗ trợ từng nhóm nội dung; bản tổng hợp này không phải một tổng quan hệ thống hoặc đánh giá GRADE.</p>
+    </section>
+  </div>
+  <footer>Tài liệu phục vụ chuẩn bị thuyết trình và giáo dục sức khỏe, không thay thế tư vấn y tế cá nhân. File HTML độc lập, không dùng JavaScript hoặc tài nguyên ngoài; cần kết nối mạng khi mở liên kết tham khảo.</footer>
+</main>
+</body>
+</html>

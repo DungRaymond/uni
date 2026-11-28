@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="1000" viewBox="0 0 1120 500">
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M2 2 9 6 2 10" fill="none" stroke="#657D6E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="500" rx="28" fill="#FFFEFA"/>
+  <g font-family="Arial, sans-serif">
+    <text x="560" y="54" text-anchor="middle" font-size="35" font-weight="700" fill="#253E34">ÁNH SÁNG ĐẶT NHỊP CHO CƠ THỂ</text>
+    <text x="560" y="94" text-anchor="middle" font-size="27" fill="#536859">Ánh sáng nhìn thấy qua mắt — không cần tia UV</text>
+
+    <!-- Light signal. -->
+    <g stroke="#EAB650" stroke-width="4" stroke-linecap="round">
+      <path d="M111 142V130M111 250v12M57 196H45M165 196h12M73 158l-9-9M149 234l9 9M149 158l9-9M73 234l-9 9"/>
+    </g>
+    <circle cx="111" cy="196" r="35" fill="#F2CB61"/>
+    <text x="111" y="306" text-anchor="middle" font-size="28" font-weight="700" fill="#75542D">ÁNH SÁNG</text>
+    <path d="M190 196H236" stroke="#657D6E" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+
+    <!-- Stylised side section of an eye; the red arc is the retina. -->
+    <ellipse cx="345" cy="196" rx="83" ry="62" fill="#EDF4F5" stroke="#658795" stroke-width="3"/>
+    <path d="M270 166Q251 196 270 226" fill="#D5E7EA" stroke="#658795" stroke-width="3"/>
+    <ellipse cx="290" cy="196" rx="13" ry="34" fill="#FAFDFA" stroke="#91AFBA" stroke-width="3"/>
+    <path d="M381 144A74 62 0 0 1 381 248" fill="none" stroke="#CF8778" stroke-width="6" stroke-linecap="round"/>
+    <path d="M270 180 399 191M270 212 399 201" fill="none" stroke="#EAB650" stroke-width="2.5"/>
+    <circle cx="406" cy="196" r="6" fill="#CF8778"/>
+    <text x="345" y="306" text-anchor="middle" font-size="30" font-weight="700" fill="#355A47">VÕNG MẠC</text>
+    <path d="M441 196H541" stroke="#657D6E" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+
+    <!-- The clock is explicitly a symbol of the SCN, not a misplaced brain gland. -->
+    <circle cx="639" cy="196" r="64" fill="#EBF0E6"/>
+    <circle cx="639" cy="196" r="47" fill="#FFFEFA" stroke="#355A47" stroke-width="4"/>
+    <g stroke="#9CAD9A" stroke-width="2.5">
+      <path d="M639 156V164M679 196H671M639 236V228M599 196H607"/>
+    </g>
+    <path d="M639 168V197L658 211" fill="none" stroke="#355A47" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="639" cy="196" r="4.5" fill="#EAB650"/>
+    <text x="639" y="306" text-anchor="middle" font-size="34" font-weight="700" fill="#355A47">SCN</text>
+    <path d="M716 196H827" stroke="#657D6E" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+
+    <!-- End organ as a clear labelled node, with no invented anatomy. -->
+    <rect x="845" y="141" width="243" height="112" rx="20" fill="#EEE6F2"/>
+    <text x="966" y="185" text-anchor="middle" font-size="29" font-weight="700" fill="#695477">TUYẾN TÙNG</text>
+    <text x="966" y="227" text-anchor="middle" font-size="31" fill="#695477">Melatonin</text>
+    <text x="966" y="306" text-anchor="middle" font-size="27" fill="#536859">Điều chỉnh tiết</text>
+
+    <!-- Two well-separated states, with generous type and no gradients or overlaps. -->
+    <rect x="28" y="352" width="520" height="119" rx="21" fill="#FBF1DA"/>
+    <circle cx="87" cy="411" r="23" fill="#EAB650"/>
+    <g stroke="#EAB650" stroke-width="3" stroke-linecap="round">
+      <path d="M87 377V367M87 445v10M53 411H43M121 411h10"/>
+    </g>
+    <text x="139" y="399" font-size="28" font-weight="700" fill="#75542D">BAN NGÀY</text>
+    <text x="139" y="441" font-size="32" fill="#75542D">Melatonin giảm</text>
+
+    <rect x="570" y="352" width="522" height="119" rx="21" fill="#344B68"/>
+    <path d="M647 384C620 376 602 398 609 421C615 443 641 449 657 433C635 437 620 415 630 398C634 391 641 387 647 384Z" fill="#F5DFA1"/>
+    <circle cx="665" cy="393" r="3" fill="#F5DFA1"/>
+    <text x="684" y="399" font-size="28" font-weight="700" fill="#F5DFA1">BAN ĐÊM</text>
+    <text x="684" y="441" font-size="32" fill="#FFFEFA">Melatonin tăng</text>
+  </g>
+</svg>

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="2160" viewBox="0 0 1800 1080">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F5F7F4"/>
+    </linearGradient>
+    <linearGradient id="cortex" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#E8DCEB"/><stop offset="1" stop-color="#C9BBD6"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#EEF3F6"/><stop offset="1" stop-color="#DAE4ED"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#F9E17D"/><stop offset="1" stop-color="#ECB64D"/>
+    </radialGradient>
+    <marker id="signal" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto">
+      <path d="M3 3 14 9 3 15" fill="none" stroke="#C6983B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="neural" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto">
+      <path d="M3 3 12 8 3 13" fill="none" stroke="#79698F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <clipPath id="brainclip">
+      <path d="M635 409C611 332 653 259 721 238C755 192 825 190 880 211C943 180 1030 213 1077 259C1149 296 1190 363 1185 445C1202 508 1172 564 1124 598L1067 627L1020 580L1002 509C1019 464 994 407 954 384C894 350 816 365 770 401L741 469L683 479Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1800" height="1080" fill="url(#paper)"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="60" y="49" width="9" height="62" rx="4" fill="#E7B34C"/>
+    <text x="92" y="92" font-size="49" font-weight="700" fill="#293F38">ÁNH SÁNG ĐIỀU HÒA TIẾT MELATONIN</text>
+    <text x="92" y="138" font-size="27" fill="#6A7971">Tín hiệu từ mắt được đồng hồ sinh học chuyển thành tín hiệu ngày–đêm.</text>
+
+    <!-- Day and night are environmental states, not rays stimulating the whole brain. -->
+    <circle cx="179" cy="260" r="74" fill="#F8EDCC"/>
+    <circle cx="179" cy="260" r="44" fill="url(#sun)"/>
+    <g stroke="#D9A139" stroke-width="4" stroke-linecap="round">
+      <path d="M179 198V183M179 322v15M117 260H102M241 260h15M135 216l-11-11M223 304l11 11M223 216l11-11M135 304l-11 11"/>
+    </g>
+    <text x="179" y="380" text-anchor="middle" font-size="34" font-weight="700" fill="#795A2C">BAN NGÀY</text>
+    <text x="179" y="419" text-anchor="middle" font-size="27" fill="#7C806D">(có ánh sáng)</text>
+    <path d="M269 293 558 442" fill="none" stroke="#C6983B" stroke-width="4" marker-end="url(#signal)"/>
+    <rect x="314" y="292" width="240" height="41" rx="17" fill="#FBF3DF"/>
+    <text x="434" y="321" text-anchor="middle" font-size="24" fill="#8C6831">Ánh sáng qua mắt</text>
+
+    <circle cx="179" cy="581" r="74" fill="#E5EBF2"/>
+    <path d="M192 532C151 523 120 559 136 597C151 633 192 636 219 609C181 619 150 581 169 551C175 542 183 536 192 532Z" fill="#415979"/>
+    <circle cx="226" cy="550" r="4" fill="#B7C6D5"/>
+    <circle cx="120" cy="613" r="3" fill="#B7C6D5"/>
+    <text x="179" y="701" text-anchor="middle" font-size="34" font-weight="700" fill="#415979">BAN ĐÊM</text>
+    <text x="179" y="740" text-anchor="middle" font-size="27" fill="#7C806D">(bóng tối)</text>
+
+    <!-- Left-facing sagittal head. -->
+    <path d="M800 925L790 828C785 783 760 754 710 740L640 739Q613 735 616 704L620 671L598 658L617 639L588 628L598 590L537 574Q523 568 538 548L572 495C567 461 568 427 582 389C597 347 594 302 637 258C700 186 798 167 878 185C975 156 1094 206 1160 281C1222 354 1241 474 1211 562C1193 642 1128 709 1058 746L1028 925Z"
+          fill="url(#face)" stroke="#9BACB8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M800 925H1028" stroke="#A6B4BF" stroke-width="3"/>
+    <path d="M580 422Q604 408 628 420" fill="none" stroke="#9CACB7" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="604" cy="451" rx="27" ry="24" fill="#FFFFFF" stroke="#7F939F" stroke-width="2.5"/>
+    <path d="M584 436Q573 451 584 466" fill="none" stroke="#92B6C5" stroke-width="4"/>
+    <ellipse cx="590" cy="451" rx="7" ry="17" fill="#DCEBF0" stroke="#92A7B3" stroke-width="2"/>
+
+    <!-- Cerebrum, folds, and exposed midline structures. -->
+    <path d="M635 409C611 332 653 259 721 238C755 192 825 190 880 211C943 180 1030 213 1077 259C1149 296 1190 363 1185 445C1202 508 1172 564 1124 598L1067 627L1020 580L1002 509C1019 464 994 407 954 384C894 350 816 365 770 401L741 469L683 479Z"
+          fill="url(#cortex)" stroke="#887A98" stroke-width="3"/>
+    <g clip-path="url(#brainclip)" fill="none" stroke="#A295AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M647 368Q675 350 660 319Q653 292 681 282Q706 273 706 245"/>
+      <path d="M684 403Q668 383 695 362Q711 350 694 329Q680 307 708 295Q732 286 731 260"/>
+      <path d="M720 433Q699 414 717 395Q739 372 721 353Q703 333 731 320Q753 307 751 280Q749 253 776 238"/>
+      <path d="M779 212Q791 240 815 238Q838 232 842 257Q846 280 873 275Q896 269 908 294"/>
+      <path d="M772 285Q795 272 808 294Q823 317 846 309Q870 301 880 322"/>
+      <path d="M802 199Q829 211 848 204M902 204Q915 232 940 230Q962 226 971 251"/>
+      <path d="M958 209Q971 225 994 223M1000 245Q1018 266 1040 261Q1062 256 1074 281"/>
+      <path d="M865 238Q885 236 892 255M911 294Q927 275 947 292Q964 311 986 303Q1008 296 1022 320"/>
+      <path d="M1038 290Q1041 318 1065 321Q1091 324 1097 349Q1105 374 1132 370"/>
+      <path d="M1111 286Q1106 311 1129 325Q1154 341 1148 367Q1140 390 1168 406"/>
+      <path d="M940 334Q958 321 979 341Q994 358 1018 348Q1042 337 1054 362Q1063 383 1088 379"/>
+      <path d="M1020 403Q1045 396 1061 418Q1077 440 1103 427Q1129 412 1144 438"/>
+      <path d="M1070 466Q1096 448 1110 473Q1127 499 1151 482Q1171 467 1188 490"/>
+      <path d="M1047 511Q1067 496 1086 515Q1104 536 1128 523Q1154 506 1167 531"/>
+      <path d="M1084 554Q1099 541 1116 558Q1138 577 1152 555M1041 573Q1069 566 1080 592"/>
+      <path d="M643 423Q657 441 677 428Q698 414 704 441M732 458Q726 443 746 429"/>
+    </g>
+    <path d="M727 424C743 356 850 322 947 352C1016 375 1053 427 1048 475L1017 476C1022 433 992 397 942 380C865 352 786 380 762 438Z"
+          fill="#F4E6C8" stroke="#BCA884" stroke-width="2.5"/>
+    <path d="M760 435C793 395 865 378 932 398C972 410 991 441 979 465C960 494 900 482 872 482L838 509L789 489Z"
+          fill="#ECD6B0" stroke="#BAA17E" stroke-width="2.5"/>
+    <ellipse cx="904" cy="430" rx="43" ry="25" fill="#D6B58D" stroke="#B59976" stroke-width="2"/>
+    <path d="M875 469Q882 494 864 515L841 512L835 490" fill="#E2C397" stroke="#B49B78" stroke-width="2"/>
+    <path d="M957 468Q932 492 950 530Q966 553 967 597L988 738L1016 746L1012 592Q1008 552 986 526Q970 504 984 483Z"
+          fill="#E4C99F" stroke="#AB9678" stroke-width="2.5"/>
+    <path d="M991 738Q1000 821 999 925H978Q976 830 972 739Z" fill="#E8D9BB" stroke="#AD9C80" stroke-width="2"/>
+    <path d="M979 747Q986 843 987 925" stroke="#C6B69B" stroke-width="3" fill="none"/>
+
+    <!-- Cerebellum with branched white matter. -->
+    <path d="M1023 548C1069 516 1132 535 1156 574C1178 617 1141 670 1095 682C1057 688 1018 657 1015 622C1007 592 1008 572 1023 548Z"
+          fill="#CBDED4" stroke="#8AA79B" stroke-width="2.5"/>
+    <g fill="none" stroke="#EDF5EE" stroke-width="5" stroke-linecap="round">
+      <path d="M1031 611Q1081 609 1131 575M1055 608 1055 565M1075 600 1084 551M1095 589 1120 550M1055 610 1077 650M1084 599 1123 638M1104 586 1148 603"/>
+    </g>
+    <g fill="none" stroke="#9EB8AC" stroke-width="1.8" stroke-linecap="round">
+      <path d="M1030 566Q1044 575 1040 594M1049 544Q1060 559 1067 570M1084 537Q1091 552 1104 558M1124 550Q1126 565 1147 574M1154 589Q1142 602 1157 616M1145 635Q1124 628 1126 654M1098 676Q1093 660 1077 664M1052 670Q1058 647 1038 640M1020 620Q1037 628 1031 647"/>
+    </g>
+
+    <!-- Retinal input reaches the SCN. Dots are schematic, not actual cell sizes. -->
+    <path d="M629 452C688 451 738 488 792 497L823 492" fill="none" stroke="#B4A575" stroke-width="5"/>
+    <path d="M639 463C697 469 731 503 787 507" fill="none" stroke="#CBBE91" stroke-width="3"/>
+    <circle cx="825" cy="492" r="10" fill="#D8A444" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="994" cy="440" r="9" fill="#9D7CA8" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="796" cy="841" r="11" fill="#8E79A4" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- Anatomical leader lines stay separate from the signaling pathway. -->
+    <path d="M825 492 744 585 664 649" fill="none" stroke="#7A8E85" stroke-width="2"/>
+    <rect x="391" y="644" width="333" height="97" rx="17" fill="#FFFFFF" stroke="#DCE4DC" stroke-width="2"/>
+    <text x="558" y="682" text-anchor="middle" font-size="29" font-weight="700" fill="#355447">Nhân trên giao thoa</text>
+    <text x="558" y="720" text-anchor="middle" font-size="29" font-weight="700" fill="#355447">(SCN)</text>
+    <path d="M994 440 1116 352 1203 300" fill="none" stroke="#7A8E85" stroke-width="2"/>
+    <rect x="1110" y="225" width="225" height="75" rx="17" fill="#FFFFFF" stroke="#DCE4DC" stroke-width="2"/>
+    <text x="1222" y="273" text-anchor="middle" font-size="32" font-weight="700" fill="#355447">Tuyến tùng</text>
+    <path d="M796 841 705 839" fill="none" stroke="#7A8E85" stroke-width="2"/>
+    <rect x="391" y="790" width="314" height="97" rx="17" fill="#FFFFFF" stroke="#DCE4DC" stroke-width="2"/>
+    <text x="548" y="830" text-anchor="middle" font-size="29" font-weight="700" fill="#355447">Hạch giao cảm</text>
+    <text x="548" y="868" text-anchor="middle" font-size="29" font-weight="700" fill="#355447">cổ trên</text>
+    <path d="M796 828C816 766 848 652 891 558C931 481 966 458 982 445" fill="none" stroke="#79698F" stroke-width="3.5" stroke-dasharray="8 8" marker-end="url(#neural)"/>
+    <text x="1131" y="785" text-anchor="middle" font-size="25" fill="#79698F">Đường giao cảm</text>
+    <text x="1131" y="818" text-anchor="middle" font-size="25" fill="#79698F">(giản lược)</text>
+
+    <!-- Outcomes are inhibition/stimulation of secretion, NOT of the entire SCN. -->
+    <rect x="1400" y="213" width="340" height="244" rx="25" fill="#FAEED3"/>
+    <rect x="1425" y="239" width="42" height="42" rx="21" fill="#D9A645"/>
+    <path d="M1436 260H1456" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <text x="1485" y="270" font-size="29" font-weight="700" fill="#795A2C">BAN NGÀY</text>
+    <text x="1425" y="329" font-size="31" font-weight="700" fill="#795A2C">Melatonin giảm</text>
+    <text x="1425" y="380" font-size="25" fill="#7C6F56">SCN nhận tín hiệu sáng</text>
+    <text x="1425" y="417" font-size="25" fill="#7C6F56">→ ức chế tiết melatonin</text>
+
+    <rect x="1400" y="490" width="340" height="244" rx="25" fill="#E7EDF4"/>
+    <rect x="1425" y="516" width="42" height="42" rx="21" fill="#556E8E"/>
+    <path d="M1436 537H1456M1446 527V547" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <text x="1485" y="547" font-size="29" font-weight="700" fill="#415979">BAN ĐÊM</text>
+    <text x="1425" y="606" font-size="31" font-weight="700" fill="#415979">Melatonin tăng</text>
+    <text x="1425" y="657" font-size="25" fill="#5E7189">Bóng tối tạo điều kiện</text>
+    <text x="1425" y="694" font-size="25" fill="#5E7189">tăng tiết melatonin.</text>
+
+    <rect x="1400" y="774" width="340" height="150" rx="23" fill="#355447"/>
+    <text x="1570" y="821" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">MELATONIN</text>
+    <text x="1570" y="865" text-anchor="middle" font-size="25" fill="#E0E8DF">Tín hiệu sinh học</text>
+    <text x="1570" y="902" text-anchor="middle" font-size="25" fill="#E0E8DF">của ban đêm</text>
+
+    <!-- Explicit indirect pathway: no fictitious direct SCN → pineal connection. -->
+    <rect x="60" y="951" width="1680" height="65" rx="21" fill="#ECF0EB"/>
+    <text x="900" y="992" text-anchor="middle" font-size="25" fill="#536859">SCN → các trạm thần kinh trung gian → tủy ngực trên → hạch giao cảm cổ trên → tuyến tùng</text>
+    <text x="900" y="1053" text-anchor="middle" font-size="26" fill="#6A7971">Ánh sáng qua mắt giúp đồng bộ nhịp thức–ngủ; không cần tia UV.</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "X1",
+    "title": "Vitamin D hỗ trợ hấp thu canxi",
+    "page": "https://medlineplus.gov/ency/imagepages/18110.htm",
+    "image": "https://medlineplus.gov/ency/images/ency/fullsize/24495.jpg",
+    "credit": "MedlinePlus / A.D.A.M.",
+    "rights": "Ảnh A.D.A.M. có bản quyền, không mặc định là ảnh NIH miễn phí."
+  },
+  {
+    "id": "X2",
+    "title": "Canxi và xương chắc khỏe",
+    "page": "https://livephysics.com/infographics/health-calcium-and-strong-bones/",
+    "image": "https://cdn.livephysics.com/infographics/health-calcium-and-strong-bones.png",
+    "credit": "LivePhysics",
+    "rights": "Trang nguồn ghi CC BY-NC 4.0."
+  },
+  {
+    "id": "X3",
+    "title": "Minh họa sức khỏe xương",
+    "page": "https://time.com/7160971/how-to-improve-bone-health/",
+    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7dce91cedb6ddc3f/698a9c20c9e941dbe012493f/bones-illustration.jpg?branch=production&width=1200&quality=75&auto=webp&crop=16:9",
+    "credit": "TIME",
+    "rights": "Ảnh báo chí có bản quyền; chỉ là lựa chọn xem trước, chưa xác nhận quyền tái sử dụng."
+  },
+  {
+    "id": "N1",
+    "title": "Ánh sáng và đồng hồ SCN",
+    "page": "https://nigms.nih.gov/image-gallery/6613",
+    "image": "https://nigms.nih.gov/sites/nigms/files/image-and-video-gallery/CR_BrainSIZED.jpg",
+    "credit": "NIGMS / NIH",
+    "rights": "Trang nguồn ghi NIGMS."
+  },
+  {
+    "id": "N2",
+    "title": "Ánh sáng và SCN — sơ đồ nền đen",
+    "page": "https://nigms.nih.gov/image-gallery/2569",
+    "image": "https://nigms.nih.gov/sites/nigms/files/image-and-video-gallery/Circadian_Rhythm_with_labels.jpg",
+    "credit": "Crabtree + Company / NIGMS image gallery",
+    "rights": "Nguồn ghi Crabtree + Company; không mặc định là ảnh NIH miễn phí."
+  },
+  {
+    "id": "N3",
+    "title": "Vòng nhịp sinh học trong 24 giờ",
+    "page": "https://nigms.nih.gov/image-gallery/6611",
+    "image": "https://nigms.nih.gov/sites/nigms/files/image-and-video-gallery/CR_TeenTimeline_Opt3B_0.jpg",
+    "credit": "NIGMS / NIH",
+    "rights": "Minh họa nhịp điển hình ở tuổi thiếu niên, không phải lịch chuẩn cho mọi người."
+  },
+  {
+    "id": "X4",
+    "title": "Ánh nắng và xương — minh họa không chữ",
+    "page": "https://allyendo.com/blog/how-vitamin-d-affects-your-bones/",
+    "image": "https://allyendo.com/images/blog/vitamin-d.svg",
+    "credit": "Ally Endocrinology",
+    "rights": "Trang nguồn không công bố giấy phép mở."
+  }
+]
