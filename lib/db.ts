@@ -177,6 +177,10 @@ export async function getDocTitles(subjectSlug: string): Promise<DocTitle[]> {
   return subjectBySlug.get(subjectSlug)?.docs ?? [];
 }
 
+export function getQuestionTitles(subjectSlug: string) {
+  return subjectBySlug.get(subjectSlug)?.questions ?? [];
+}
+
 export function countSubjects(): number {
   return indexData.subjects.length;
 }

@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
 
 export type ReaderItem = {
   slug: string;
@@ -131,6 +131,50 @@ function linkKeywords(root: HTMLElement | null) {
 /* Component                                                           */
 /* ------------------------------------------------------------------ */
 
+function useMathJax(root: RefObject<HTMLElement | null>, revision: unknown) {
+  useEffect(() => {
+    let cancelled = false;
+    let timer: number | undefined;
+    let attempts = 0;
+    const typeset = () => {
+      const mathJax = (window as unknown as {
+        MathJax?: { typesetPromise?: (nodes?: HTMLElement[]) => Promise<void> };
+      }).MathJax;
+      if (cancelled || !root.current) return;
+      if (mathJax?.typesetPromise) {
+        mathJax.typesetPromise([root.current]).catch(() => undefined);
+      } else if (attempts++ < 60) {
+        timer = window.setTimeout(typeset, 300);
+      }
+    };
+    typeset();
+    return () => { cancelled = true; window.clearTimeout(timer); };
+  }, [root, revision]);
+}
+
+export function LibraryBody({ html, glossary, subject }: { html: string; glossary?: string; subject: string }) {
+  const root = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const element = root.current;
+    linkKeywords(element);
+    if (glossary) element?.querySelectorAll<HTMLAnchorElement>('.library-item-body a[href^="#kw-"]').forEach((link) => {
+      link.setAttribute('href', `/docs/${subject}${link.hash}`);
+    });
+    element?.querySelectorAll<HTMLImageElement>('figure.doc-fig img').forEach((img) => {
+      const markMissing = () => img.closest('figure')?.classList.add('missing');
+      if (img.complete && img.naturalWidth === 0) markMissing();
+      img.addEventListener('error', markMissing, { once: true });
+    });
+  }, [html, glossary, subject]);
+  useMathJax(root, html);
+  return (
+    <div ref={root}>
+      {glossary && <div hidden data-glossary="true"><div data-card-body dangerouslySetInnerHTML={{ __html: glossary }} /></div>}
+      <div className="doc-body library-item-body" data-card-body dangerouslySetInnerHTML={{ __html: html }} />
+    </div>
+  );
+}
+
 export default function CardReader({
   items,
   kind,
@@ -224,27 +268,7 @@ export default function CardReader({
     return () => window.clearTimeout(timer);
   }, []);
 
-  /* MathJax: chờ thư viện tải xong rồi typeset, và typeset lại khi mở thẻ mới */
-  useEffect(() => {
-    let cancelled = false;
-    let attempts = 0;
-    const typeset = () => {
-      const mathJax = (window as unknown as {
-        MathJax?: { typesetPromise?: (nodes?: HTMLElement[]) => Promise<void> };
-      }).MathJax;
-      if (cancelled || !rootRef.current) return;
-      if (mathJax?.typesetPromise) {
-        mathJax.typesetPromise([rootRef.current]).catch(() => undefined);
-      } else if (attempts < 60) {
-        attempts += 1;
-        window.setTimeout(typeset, 300);
-      }
-    };
-    typeset();
-    return () => {
-      cancelled = true;
-    };
-  }, [open]);
+  useMathJax(rootRef, open);
 
   if (items.length === 0) {
     return (

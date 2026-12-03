@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { getDocs, getSubject } from '@/lib/db';
 import CardReader from '@/components/CardReader';
 import SiteFooter from '@/components/SiteFooter';
+import SubjectMindmap from '@/components/SubjectMindmap';
 import Link from 'next/link';
 
 export const dynamic = 'force-dynamic';
@@ -38,6 +39,7 @@ export default async function SubjectDocsPage({ params }: Params) {
         <p>{subject.description}</p>
       </header>
 
+      <SubjectMindmap slug={subject.slug} name={subject.name} />
       <CardReader
         kind="doc"
         backHref="/docs"

@@ -1,5 +1,5 @@
 {
-  "name": "uni-pharmacy-portal",
+  "name": "almanach",
   "version": "2.0.0",
   "private": true,
   "description": "Cổng quản lý & tra cứu giáo trình, tài liệu và bài tập Y Dược (Next.js + SQLite)",
@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "ingest": "node scripts/ingest.mjs",
-    "db:reset": "node scripts/ingest.mjs --force",
+    "db:reset": "node scripts/rebuild-study-db.mjs",
     "export": "node scripts/export-data.mjs"
   },
   "dependencies": {

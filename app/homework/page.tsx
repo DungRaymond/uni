@@ -48,7 +48,7 @@ export default async function HomeworkHubPage() {
             <li>Nhấn vào tiêu đề câu hỏi hoặc dùng mục lục để mở lời giải.</li>
             <li>Đường dẫn có thể chia sẻ trực tiếp, ví dụ <code>/homework/ly-duoc#q1</code>.</li>
             <li>
-              Muốn thêm bài mới: cập nhật cơ sở dữ liệu rồi chạy <code>npm run db:reset</code>.
+              Bài tập trong kho được biên soạn từ các tài liệu của từng môn, có ghi nguồn ở cuối bài.
             </li>
           </ul>
         </details>
