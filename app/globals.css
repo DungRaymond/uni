@@ -588,7 +588,8 @@ a:hover {
 .doc-body,
 .question-body {
   display: none;
-  padding: 22px 24px 26px;
+  min-width: 0;
+  padding: 22px 16px 26px;
   background: #fff;
   font-size: 0.96rem;
 }
@@ -680,18 +681,39 @@ a:hover {
 /* ------------------------------- Formula box ------------------------------ */
 
 .formula-box {
+  box-sizing: border-box;
   background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
   border: 1px solid #dbeafe;
   border-left: 4px solid var(--primary);
-  padding: 16px 20px;
+  padding: 12px 14px;
   border-radius: 0 8px 8px 0;
   margin: 16px 0;
-  font-size: 1.02rem;
-  overflow: visible;
+  font-size: 0.9rem;
+  overflow: hidden;
   max-width: 100%;
 }
 
-.formula-box mjx-container[display="true"] { max-width: 100%; }
+.doc-body mjx-container[display="true"],
+.question-body mjx-container[display="true"] {
+  box-sizing: border-box;
+  max-width: 100%;
+  font-size: 85%;
+}
+
+.doc-body mjx-container[display="true"] > mjx-math,
+.question-body mjx-container[display="true"] > mjx-math {
+  white-space: normal;
+}
+
+@media (max-width: 600px) {
+  .doc-body,
+  .question-body { padding-inline: 12px; }
+
+  .formula-box { padding: 10px; font-size: 0.82rem; }
+
+  .doc-body mjx-container[display="true"],
+  .question-body mjx-container[display="true"] { font-size: 70%; }
+}
 
 /* ------------------------------- Example box ------------------------------ */
 
