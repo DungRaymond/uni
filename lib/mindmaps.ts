@@ -3,17 +3,23 @@ export type MindmapNode = {
   label: string;
   kind: string;
   lesson: string;
+  position?: readonly [number, number];
+  hub?: boolean;
+  cluster?: string;
 };
 
 export type MindmapEdge = {
   from: string;
   relation: string;
   to: string;
+  kind?: 'branch' | 'trend' | 'reaction';
+  route?: readonly [number, number];
 };
 
 export type Mindmap = {
   nodes: MindmapNode[];
   edges: MindmapEdge[];
+  canvas?: { width: number; height: number };
 };
 
 export const mindmaps: Record<string, Mindmap> = {
@@ -106,61 +112,50 @@ export const mindmaps: Record<string, Mindmap> = {
     ],
   },
   'hoa-duoc': {
+    canvas: { width: 1640, height: 1100 },
     nodes: [
-      { id: 'atomicNumber', label: 'Số hiệu nguyên tử', kind: 'Đại lượng', lesson: 'nguyen-tu' },
-      { id: 'electronConfiguration', label: 'Cấu hình electron', kind: 'Cấu hình', lesson: 'nguyen-tu' },
-      { id: 'periodicPosition', label: 'Vị trí tuần hoàn', kind: 'Thuộc tính', lesson: 'tuan-hoan' },
-      { id: 'periodicTrend', label: 'Xu hướng tuần hoàn', kind: 'Thuộc tính', lesson: 'tuan-hoan' },
-      { id: 'valenceElectron', label: 'Electron hóa trị', kind: 'Hạt', lesson: 'nguyen-tu' },
-      { id: 'lewisStructure', label: 'Cấu trúc Lewis', kind: 'Mô hình', lesson: 'cau-tao-phan-tu' },
-      { id: 'electronDomain', label: 'Miền electron', kind: 'Đối tượng', lesson: 'cau-tao-phan-tu' },
-      { id: 'molecularShape', label: 'Hình học phân tử', kind: 'Thuộc tính', lesson: 'cau-tao-phan-tu' },
-      { id: 'bondingOrbital', label: 'Orbital liên kết', kind: 'Orbital', lesson: 'cau-tao-phan-tu' },
-      { id: 'bondOrder', label: 'Bậc liên kết', kind: 'Đại lượng', lesson: 'cau-tao-phan-tu' },
-      { id: 'centralIon', label: 'Ion trung tâm', kind: 'Ion', lesson: 'phuc-chat' },
-      { id: 'ligand', label: 'Phối tử', kind: 'Đối tượng', lesson: 'phuc-chat' },
-      { id: 'coordinationNumber', label: 'Số phối trí', kind: 'Đại lượng', lesson: 'phuc-chat' },
-      { id: 'complex', label: 'Phức chất', kind: 'Chất', lesson: 'phuc-chat' },
-      { id: 'intermolecularForce', label: 'Lực liên phân tử', kind: 'Tương tác', lesson: 'lien-phan-tu' },
-      { id: 'hydrogenBond', label: 'Liên kết hydro', kind: 'Tương tác', lesson: 'lien-phan-tu' },
-      { id: 'crystalLattice', label: 'Mạng tinh thể', kind: 'Cấu trúc', lesson: 'tinh-the' },
-      { id: 'polarization', label: 'Phân cực ion', kind: 'Hiện tượng', lesson: 'tinh-the' },
-      { id: 'enthalpy', label: 'Enthalpy', kind: 'Hàm trạng thái', lesson: 'nhiet-dong-hoa-hoc' },
-      { id: 'gibbs', label: 'Năng lượng Gibbs', kind: 'Hàm trạng thái', lesson: 'nhiet-dong-hoa-hoc' },
-      { id: 'reactionRate', label: 'Tốc độ phản ứng', kind: 'Đại lượng', lesson: 'toc-do-can-bang' },
-      { id: 'equilibrium', label: 'Cân bằng hóa học', kind: 'Trạng thái', lesson: 'toc-do-can-bang' },
-      { id: 'solute', label: 'Chất tan', kind: 'Đối tượng', lesson: 'dung-dich' },
-      { id: 'membrane', label: 'Màng bán thấm', kind: 'Cấu trúc', lesson: 'dung-dich' },
-      { id: 'osmosis', label: 'Thẩm thấu', kind: 'Quá trình', lesson: 'dung-dich' },
-      { id: 'acidBasePair', label: 'Cặp acid–base', kind: 'Cặp liên hợp', lesson: 'dien-ly' },
-      { id: 'buffer', label: 'Hệ đệm', kind: 'Hệ hóa học', lesson: 'dien-ly' },
-      { id: 'redoxPair', label: 'Cặp oxi hóa–khử', kind: 'Cặp phản ứng', lesson: 'dien-hoa' },
-      { id: 'electrode', label: 'Điện cực', kind: 'Bề mặt', lesson: 'dien-hoa' },
+      { id: 'metals', label: 'Kim loại', kind: 'Nhóm chất', lesson: 'tuan-hoan', position: [285, 225], hub: true },
+      { id: 'valence', label: 'Electron hóa trị', kind: 'Cấu hình', lesson: 'nguyen-tu', position: [118, 111], cluster: 'metals' },
+      { id: 'ionization', label: 'Năng lượng ion hóa', kind: 'Đại lượng', lesson: 'tuan-hoan', position: [285, 64], cluster: 'metals' },
+      { id: 'transition', label: 'Kim loại d', kind: 'Nhóm nguyên tố', lesson: 'phuc-chat', position: [455, 112], cluster: 'metals' },
+      { id: 'lattice', label: 'Mạng tinh thể', kind: 'Cấu trúc', lesson: 'tinh-the', position: [96, 225], cluster: 'metals' },
+      { id: 'anode', label: 'Anode: oxi hóa', kind: 'Điện cực', lesson: 'dien-hoa', position: [104, 324], cluster: 'metals' },
+      { id: 'copper', label: 'Cu', kind: 'Đơn chất', lesson: 'dien-hoa', position: [284, 382], cluster: 'metals' },
+      { id: 'copperIon', label: 'Cu²⁺(aq)', kind: 'Ion', lesson: 'dien-hoa', position: [492, 350], cluster: 'metals' },
+      { id: 'cathode', label: 'Cathode: khử', kind: 'Điện cực', lesson: 'dien-hoa', position: [472, 258], cluster: 'metals' },
+      { id: 'nonmetals', label: 'Phi kim', kind: 'Nhóm chất', lesson: 'tuan-hoan', position: [1315, 225], hub: true },
+      { id: 'lewis', label: 'Cấu trúc Lewis', kind: 'Mô hình', lesson: 'cau-tao-phan-tu', position: [1145, 111], cluster: 'nonmetals' },
+      { id: 'vsepr', label: 'VSEPR', kind: 'Mô hình', lesson: 'cau-tao-phan-tu', position: [1315, 64], cluster: 'nonmetals' },
+      { id: 'shape', label: 'Hình học phân tử', kind: 'Thuộc tính', lesson: 'cau-tao-phan-tu', position: [1482, 111], cluster: 'nonmetals' },
+      { id: 'bondOrder', label: 'Bậc liên kết', kind: 'Đại lượng', lesson: 'cau-tao-phan-tu', position: [1500, 225], cluster: 'nonmetals' },
+      { id: 'hydrogenBond', label: 'Liên kết hydro', kind: 'Tương tác', lesson: 'lien-phan-tu', position: [1498, 324], cluster: 'nonmetals' },
+      { id: 'ammonia', label: 'NH₃', kind: 'Phân tử', lesson: 'cau-tao-phan-tu', position: [1315, 382], cluster: 'nonmetals' },
+      { id: 'lonePair', label: 'Cặp e⁻ tự do', kind: 'Cấu hình', lesson: 'cau-tao-phan-tu', position: [1135, 345], cluster: 'nonmetals' },
+      { id: 'ions', label: 'Cân bằng ion', kind: 'Chủ đề', lesson: 'dien-ly', position: [285, 890], hub: true },
+      { id: 'buffer', label: 'Hệ đệm', kind: 'Hệ hóa học', lesson: 'dien-ly', position: [110, 776], cluster: 'ions' },
+      { id: 'acidBase', label: 'Cặp acid–base', kind: 'Cặp liên hợp', lesson: 'dien-ly', position: [285, 730], cluster: 'ions' },
+      { id: 'precipitate', label: 'Cu(OH)₂(s)', kind: 'Kết tủa', lesson: 'dien-ly', position: [475, 755], cluster: 'ions' },
+      { id: 'solubility', label: 'Độ tan', kind: 'Đại lượng', lesson: 'dung-dich', position: [93, 890], cluster: 'ions' },
+      { id: 'osmosis', label: 'Thẩm thấu', kind: 'Quá trình', lesson: 'dung-dich', position: [475, 890], cluster: 'ions' },
+      { id: 'ksp', label: 'Tích số tan', kind: 'Hằng số', lesson: 'dien-ly', position: [113, 1004], cluster: 'ions' },
+      { id: 'ionProduct', label: 'Tích ion Q', kind: 'Tiêu chí kết tủa', lesson: 'dien-ly', position: [285, 1054], cluster: 'ions' },
+      { id: 'equilibrium', label: 'Cân bằng động', kind: 'Trạng thái', lesson: 'toc-do-can-bang', position: [464, 1004], cluster: 'ions' },
+      { id: 'complexes', label: 'Phức chất', kind: 'Nhóm chất', lesson: 'phuc-chat', position: [1315, 890], hub: true },
+      { id: 'copperComplex', label: '[Cu(NH₃)₄]²⁺', kind: 'Ion phức', lesson: 'phuc-chat', position: [1115, 755], cluster: 'complexes' },
+      { id: 'centralIon', label: 'Ion trung tâm', kind: 'Thành phần', lesson: 'phuc-chat', position: [1315, 730], cluster: 'complexes' },
+      { id: 'ligand', label: 'Phối tử', kind: 'Thành phần', lesson: 'phuc-chat', position: [1490, 776], cluster: 'complexes' },
+      { id: 'orbitalSplitting', label: 'Tách mức orbital d', kind: 'Hiện tượng', lesson: 'phuc-chat', position: [1528, 890], cluster: 'complexes' },
+      { id: 'coordination', label: 'Số phối trí', kind: 'Đại lượng', lesson: 'phuc-chat', position: [1490, 1004], cluster: 'complexes' },
+      { id: 'ligandField', label: 'Trường phối tử', kind: 'Mô hình', lesson: 'phuc-chat', position: [1315, 1041], cluster: 'complexes' },
+      { id: 'isomer', label: 'Đồng phân', kind: 'Cấu trúc', lesson: 'phuc-chat', position: [1135, 1004], cluster: 'complexes' },
     ],
     edges: [
-      { from: 'atomicNumber', relation: 'quy định', to: 'electronConfiguration' },
-      { from: 'electronConfiguration', relation: 'xác định', to: 'periodicPosition' },
-      { from: 'periodicPosition', relation: 'giúp dự đoán', to: 'periodicTrend' },
-      { from: 'electronConfiguration', relation: 'quyết định số', to: 'valenceElectron' },
-      { from: 'valenceElectron', relation: 'biểu diễn trong', to: 'lewisStructure' },
-      { from: 'lewisStructure', relation: 'xác định', to: 'electronDomain' },
-      { from: 'electronDomain', relation: 'định hình', to: 'molecularShape' },
-      { from: 'electronConfiguration', relation: 'chiếm', to: 'bondingOrbital' },
-      { from: 'bondingOrbital', relation: 'góp phần xác định', to: 'bondOrder' },
-      { from: 'centralIon', relation: 'liên kết với', to: 'ligand' },
-      { from: 'ligand', relation: 'quy định', to: 'coordinationNumber' },
-      { from: 'centralIon', relation: 'cùng phối tử tạo', to: 'complex' },
-      { from: 'coordinationNumber', relation: 'là thuộc tính của', to: 'complex' },
-      { from: 'intermolecularForce', relation: 'bao gồm', to: 'hydrogenBond' },
-      { from: 'intermolecularForce', relation: 'góp phần ổn định', to: 'crystalLattice' },
-      { from: 'polarization', relation: 'ảnh hưởng tương tác trong', to: 'crystalLattice' },
-      { from: 'enthalpy', relation: 'tham gia xác định', to: 'gibbs' },
-      { from: 'gibbs', relation: 'chỉ chiều tiến tới', to: 'equilibrium' },
-      { from: 'reactionRate', relation: 'mô tả tốc độ đạt', to: 'equilibrium' },
-      { from: 'solute', relation: 'qua', to: 'membrane' },
-      { from: 'membrane', relation: 'cho dung môi đi qua trong', to: 'osmosis' },
-      { from: 'acidBasePair', relation: 'kết hợp tạo', to: 'buffer' },
-      { from: 'redoxPair', relation: 'trao đổi electron tại', to: 'electrode' },
+      { from: 'metals', to: 'nonmetals', kind: 'trend', relation: 'Cùng chu kỳ: độ âm điện thường tăng' },
+      { from: 'copperIon', to: 'copper', kind: 'reaction', relation: '+ 2e⁻ (khử)', route: [379, 438] },
+      { from: 'copperIon', to: 'precipitate', kind: 'reaction', relation: '+ 2OH⁻', route: [503, 566] },
+      { from: 'copperIon', to: 'copperComplex', kind: 'reaction', relation: '+ 4NH₃ (dư)', route: [830, 520] },
+      { from: 'ammonia', to: 'ligand', relation: 'có thể làm', route: [1450, 552] },
+      { from: 'equilibrium', to: 'complexes', relation: 'cân bằng tạo phức', route: [884, 924] },
     ],
   },
 };

@@ -36,8 +36,7 @@ export default function LibraryFilter({ query, subject, kind, item }: { query: s
 
   return (
     <form action="/" className="library-search" onSubmit={(event) => { event.preventDefault(); search(value, true); }}>
-      <label htmlFor="library-query">Lọc tiêu đề</label>
-      <input id="library-query" name="q" type="search" maxLength={160} placeholder="Ví dụ: dien the mang" value={value} onChange={(event) => { setValue(event.target.value); search(event.target.value, false); }} />
+      <input name="q" type="search" aria-label="Lọc tiêu đề" maxLength={160} placeholder={subject === 'all' ? 'Tìm trong thư viện…' : 'Tìm trong môn…'} value={value} onChange={(event) => { setValue(event.target.value); search(event.target.value, false); }} />
     </form>
   );
 }
