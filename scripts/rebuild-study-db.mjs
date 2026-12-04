@@ -34,9 +34,16 @@ try {
     const questions = exercises[slug] ?? [];
     assert.ok(docs?.length, `Thiếu tài liệu cho ${slug}`);
     const keys = new Set(docs.map(([key]) => key));
-    assert.ok(mindmaps[slug]?.length, `Thiếu sơ đồ cho ${slug}`);
-    for (const [[, from], relation, [, to]] of mindmaps[slug]) {
-      assert.ok(keys.has(from) && keys.has(to) && relation, `Liên kết sơ đồ sai: ${slug}/${from}/${to}`);
+    const map = mindmaps[slug];
+    assert.ok(map?.nodes.length, `Thiếu sơ đồ cho ${slug}`);
+    const nodes = new Set(map.nodes.map(({ id }) => id));
+    const hubs = new Set(map.nodes.filter(({ hub }) => hub).map(({ id }) => id));
+    assert.equal(nodes.size, map.nodes.length, `Nút sơ đồ bị trùng: ${slug}`);
+    for (const { id, lesson, cluster } of map.nodes) {
+      assert.ok(keys.has(lesson) && (!cluster || hubs.has(cluster)), `Nút sơ đồ sai: ${slug}/${id}`);
+    }
+    for (const { from, to, relation } of map.edges) {
+      assert.ok(nodes.has(from) && nodes.has(to) && relation, `Liên kết sơ đồ sai: ${slug}/${from}/${to}`);
     }
     const { lastInsertRowid: id } = insertSubject.run(slug, name, accent, soft, description, `${docs.length} tài liệu`, `${questions.length} bài tập`, sort);
     for (const [kind, items] of [['doc', docs], ['question', questions]]) {

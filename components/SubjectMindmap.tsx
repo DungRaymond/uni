@@ -3,6 +3,9 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState, type PointerEvent, type WheelEvent } from 'react';
 import { mindmaps } from '@/lib/mindmaps';
+import { LibraryBody } from '@/components/CardReader';
+
+type Lesson = { slug: string; title: string; body_html: string };
 
 type Point = { x: number; y: number };
 type View = { scale: number; x: number; y: number };
@@ -11,13 +14,15 @@ const bounds = (value: number, min: number, max: number) => Math.min(max, Math.m
 const mapPoint = (viewport: HTMLDivElement, x: number, y: number) =>
   new DOMPoint(x, y).matrixTransform(viewport.querySelector('svg')!.getScreenCTM()!.inverse());
 
-export default function SubjectMindmap({ slug, name, libraryHref }: { slug: string; name: string; libraryHref?: string }) {
+export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], glossary }: { slug: string; name: string; libraryHref?: string; lessons?: Lesson[]; glossary?: string }) {
   const map = mindmaps[slug];
   const maxScale = map?.canvas ? 4 : 2.5;
   const viewport = useRef<HTMLDivElement>(null);
   const pointers = useRef(new Map<number, Point>());
   const gesture = useRef<{ start: Point; view: View; distance?: number; anchor?: Point } | null>(null);
   const [view, setView] = useState(initialView);
+  const [fullscreen, setFullscreen] = useState(false);
+  const [selectedLesson, setSelectedLesson] = useState<Lesson | null>(null);
 
   useEffect(() => {
     setView(initialView);
@@ -54,6 +59,17 @@ export default function SubjectMindmap({ slug, name, libraryHref }: { slug: stri
       gesture.current = null;
     };
   }, [slug, maxScale]);
+  useEffect(() => {
+    if (!fullscreen) return;
+    const previous = document.body.style.overflow;
+    const keydown = (event: globalThis.KeyboardEvent) => { if (event.key === 'Escape') setFullscreen(false); };
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', keydown);
+    return () => {
+      document.body.style.overflow = previous;
+      window.removeEventListener('keydown', keydown);
+    };
+  }, [fullscreen]);
   if (!map?.nodes.length) return null;
 
   const nodeMap = new Map(map.nodes.map((node) => [node.id, node]));
@@ -62,7 +78,7 @@ export default function SubjectMindmap({ slug, name, libraryHref }: { slug: stri
   const positions = new Map(map.nodes.map((node, index) => [node.id, {
     x: node.position?.[0] ?? 101 + (index % 4) * 205,
     y: node.position?.[1] ?? 64 + Math.floor(index / 4) * 82,
-    w: node.hub ? 190 : concept ? Math.max(174, node.label.length * 11 + 22) : 154,
+    w: node.hub ? Math.max(190, node.label.length * 15) : concept ? Math.max(174, node.label.length * (slug === 'hoa-duoc' ? 11 : 12) + 22) : 154,
     h: node.hub ? 58 : concept ? 42 : 56,
   }]));
   const borderPoint = (from: { x: number; y: number; w: number; h: number }, toward: Point) => {
@@ -103,9 +119,12 @@ export default function SubjectMindmap({ slug, name, libraryHref }: { slug: stri
     } else gesture.current = { start: point, view };
   };
   return (
-    <section className={`subject-mindmap${concept ? ' concept-map' : ''}`} aria-label={`${mapLabel} môn ${name}`}>
+    <section className={`subject-mindmap${concept ? ' concept-map' : ''}${fullscreen ? ' mindmap-fullscreen' : ''}`} aria-label={`${mapLabel} môn ${name}`}>
       {!libraryHref && <h2>{concept ? mapLabel : 'Sơ đồ theo đối tượng'}</h2>}
-      {concept && <ul className="concept-legend" aria-label="Chú giải đường nối"><li><i className="legend-branch" aria-hidden="true" />Nhánh trong cụm</li><li><i className="legend-trend" aria-hidden="true" />Xu hướng tuần hoàn</li><li><i className="legend-reaction" aria-hidden="true" />Chuyển hóa</li><li><i className="legend-relation" aria-hidden="true" />Quan hệ khái niệm</li></ul>}
+      {concept && <div className="mindmap-fullscreen-controls">
+        {!fullscreen ? <button type="button" aria-label="Mở chế độ toàn màn hình" onClick={() => { setSelectedLesson(null); setFullscreen(true); }}>Toàn màn hình</button> : <button type="button" aria-label="Thoát toàn màn hình" onClick={() => { setFullscreen(false); setSelectedLesson(null); }}>Thoát toàn màn hình <span aria-hidden="true">×</span></button>}
+      </div>}
+      {concept && <ul className="concept-legend" aria-label="Chú giải đường nối"><li><i className="legend-branch" aria-hidden="true" />Nhánh trong cụm</li>{map.edges.some(({ kind }) => kind === 'trend') && <li><i className="legend-trend" aria-hidden="true" />Xu hướng tuần hoàn</li>}{map.edges.some(({ kind }) => kind === 'reaction') && <li><i className="legend-reaction" aria-hidden="true" />Chuyển hóa</li>}<li><i className="legend-relation" aria-hidden="true" />Quan hệ có hướng</li></ul>}
       <div className="mindmap-controls">
         <span>Kéo để di chuyển · Chụm hai ngón để thu phóng</span>
         <button type="button" aria-label="Thu nhỏ sơ đồ" onClick={() => zoomAt(view.scale / 1.2, center)}>−</button>
@@ -147,7 +166,9 @@ export default function SubjectMindmap({ slug, name, libraryHref }: { slug: stri
             })}
             {map.nodes.map((node) => {
               const { x, y, w, h } = positions.get(node.id)!;
-              return <LessonLink key={node.id} href={href(node.lesson)} aria-label={`Mở bài: ${node.label} — ${node.kind}`} {...linkOptions}>
+              const lesson = fullscreen ? lessons.find(({ slug: lessonSlug }) => lessonSlug === `${slug}-${node.lesson}`) : undefined;
+              const select = () => { if (lesson) setSelectedLesson(lesson); };
+              return <LessonLink key={node.id} href={fullscreen && lesson ? '#library-reader' : href(node.lesson)} aria-label={`Mở bài: ${node.label} — ${node.kind}`} onClick={fullscreen ? (event) => { if (lesson) { event.preventDefault(); select(); } } : undefined} {...linkOptions}>
                 <g className={`mindmap-node${node.hub ? ' concept-hub' : ''}`} data-cluster={node.hub ? node.id : node.cluster} transform={`translate(${x} ${y})`}>
                   <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={concept ? h / 2 : 9} />
                   {!concept && <text className="mindmap-node-kind" x={-67} y={-11}>{node.kind}</text>}
@@ -167,6 +188,15 @@ export default function SubjectMindmap({ slug, name, libraryHref }: { slug: stri
           return <li key={`${edge.from}-${edge.to}-${index}`}>{type}<LessonLink href={href(from.lesson)} {...linkOptions}>{from.label}</LessonLink> — <span>{edge.relation}</span> → <LessonLink href={href(to.lesson)} {...linkOptions}>{to.label}</LessonLink></li>;
         })}</ul>
       </details>
+      {fullscreen && selectedLesson && <div className="mindmap-sheet-backdrop">
+        <button type="button" className="mindmap-sheet-dismiss" aria-label="Đóng nội dung" onClick={() => setSelectedLesson(null)} />
+        <section className="mindmap-sheet" role="dialog" aria-modal="true" aria-labelledby="mindmap-sheet-title">
+          <div className="mindmap-sheet-handle" aria-hidden="true" />
+          <div className="mindmap-sheet-header"><div><p className="library-kicker">{name}</p><h2 id="mindmap-sheet-title">{selectedLesson.title}</h2></div><button type="button" aria-label="Đóng nội dung" onClick={() => setSelectedLesson(null)}>×</button></div>
+          <div className="mindmap-sheet-body"><LibraryBody html={selectedLesson.body_html.replace(/<p><small><strong>Nguồn:<\/strong>[^<]*<\/small><\/p>\s*$/, '').replace(/(<small>[^<]*?) Nguồn: [^<]*(<\/small>)/g, '$1$2')} glossary={glossary} subject={slug} /></div>
+          {libraryHref && <Link className="btn mindmap-sheet-open" href={`${libraryHref}&${new URLSearchParams({ item: `${slug}:doc:${selectedLesson.slug}` })}#library-reader`}>Mở toàn bài</Link>}
+        </section>
+      </div>}
     </section>
   );
 }

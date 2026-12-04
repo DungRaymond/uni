@@ -38,6 +38,8 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
     ? docs.find((entry) => entry.slug === active.slug)
     : (await getQuestions(active.course.slug)).find((entry) => entry.slug === active.slug);
   const glossary = docs.find((doc) => doc.is_glossary && doc.slug !== active?.slug)?.body_html;
+  const mapDocs = subject ? await getDocs(subject.slug) : [];
+  const mapGlossary = mapDocs.find(({ is_glossary }) => is_glossary)?.body_html;
 
   function href({ scope = course, filter = kind, term = query, item = requested, hash = '' } = {}) {
     const next = new URLSearchParams({ subject: scope });
@@ -87,16 +89,16 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
           <div className="library-reader-top">
             <p className="library-kicker">03 · Khung đọc</p>
             <a className="library-back" href="#library-list">Về danh sách</a>
-            {subject && reading && <Link className="library-map-link" href={href({ item: '', hash: 'library-reader' })}>{subject.slug === 'hoa-duoc' ? 'Bản đồ khái niệm' : 'Sơ đồ môn'}</Link>}
+            {subject && reading && <Link className="library-map-link" href={href({ item: '', hash: 'library-reader' })}>Bản đồ khái niệm</Link>}
           </div>
           {active && reading ? <>
             <p className="library-kicker">{active.course.name} / {labels[active.kind]}</p>
             <h2 id="library-reading-title">{reading.title}</h2>
             <LibraryBody key={active.key} html={reading.body_html.replace(/<p><small><strong>Nguồn:<\/strong>[^<]*<\/small><\/p>\s*$/, '').replace(/(<small>[^<]*?) Nguồn: [^<]*(<\/small>)/g, '$1$2')} glossary={glossary} subject={active.course.slug} />
           </> : subject ? <>
-            <h2 id="library-reading-title">{subject.slug === 'hoa-duoc' ? 'Bản đồ khái niệm' : 'Sơ đồ môn'}</h2>
-            <p className="library-muted">{subject.name} · Bấm một nút để mở bài tương ứng.</p>
-            <SubjectMindmap slug={subject.slug} name={subject.name} libraryHref={href({ item: '' })} />
+            <h2 id="library-reading-title">Bản đồ khái niệm</h2>
+            <p className="library-muted">{subject.name} · Mở toàn màn hình để chọn khái niệm và xem bài ngay trên sơ đồ.</p>
+            <SubjectMindmap slug={subject.slug} name={subject.name} libraryHref={href({ item: '' })} lessons={mapDocs} glossary={mapGlossary} />
           </> : <>
             <h2 id="library-reading-title">Chọn môn học</h2>
             <p className="library-muted">Chọn một môn để xem sơ đồ hoặc mở bài từ danh sách.</p>
