@@ -44,8 +44,17 @@ assert.match(chemistry, /data-link="trend"[^]*?độ âm điện thường tăng
 assert.match(chemistry, /data-link="reaction"[^]*?\+ 4NH₃ \(dư\)/);
 assert.match(chemistry, /kind=question&amp;item=hoa-duoc%3Adoc%3Ahoa-duoc-phuc-chat#library-reader/);
 
-for (const subject of ['y-duoc', 'hoa-duoc']) {
-  const { docs, questions } = JSON.parse(readFileSync(new URL(`../data/content/${subject}.json`, import.meta.url), 'utf8'));
+for (const [subject, topic, expected] of [
+  ['ly-duoc', 'quang-pho-hap-thu', /Beer–Lambert/],
+  ['y-duoc', 'do-huyet-ap', /xoang cảnh và quai động mạch chủ/],
+  ['hoa-duoc', 'nhiet-dong-hoa-hoc', /Định luật Kirchhoff/],
+]) {
+  const slug = `${subject}-${topic}`;
+  const item = encodeURIComponent(`${subject}:doc:${slug}`);
+  const html = await page(`/?subject=${subject}&item=${item}`);
+  assert.match(html, expected, slug);
+  assert.doesNotMatch(html, /Nguồn:/, slug);
+  const { docs } = JSON.parse(readFileSync(new URL(`../data/content/${subject}.json`, import.meta.url), 'utf8'));
   for (const { slug, body_html } of docs) {
     assert.match(body_html, /class="example-box"/, slug);
     assert.match(body_html, /<details>/, slug);

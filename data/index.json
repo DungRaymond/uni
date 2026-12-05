@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:32:24.025Z",
+ "generated_at": "2026-12-05T06:46:56.516Z",
  "subjects": [
   {
    "slug": "ly-duoc",
@@ -8,7 +8,7 @@
    "accent": "#0369a1",
    "accent_soft": "#e0f2fe",
    "description": "Vật lý và lý sinh ứng dụng trong Y Dược.",
-   "doc_count": 5,
+   "doc_count": 6,
    "question_count": 0,
    "docs": [
     {
@@ -40,6 +40,12 @@
      "num": "5",
      "title": "Điện và từ trong Y Dược học",
      "tag": "Theo tài liệu môn"
+    },
+    {
+     "slug": "ly-duoc-quang-pho-hap-thu",
+     "num": "6",
+     "title": "Quang phổ hấp thụ phân tử và định lượng UV–Vis",
+     "tag": "Chuyên đề bổ sung"
     }
    ],
    "questions": []
