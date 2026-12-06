@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Xâm thực (Cavitation) và ứng dụng sản xuất dược phẩm</title>
+  <desc id="desc">Pha giãn tạo bọt khí siêu nhỏ; bọt nổ sập tạo vi tia tốc độ cao và nhiệt độ cục bộ giúp chiết xuất, nhũ hóa và khử khí.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F0F9FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0C4A6E"/></marker>
+    <marker id="warm" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#C2410C"/></marker>
+    <marker id="teal" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0F766E"/></marker>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#0EA5E9" stop-opacity=".15"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#0369A1" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+    <clipPath id="cv"><rect width="720" height="460" rx="28"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="460" rx="28" fill="url(#bg)" stroke="none"/>
+  <g clip-path="url(#cv)">
+    <ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+    <ellipse cx="60" cy="460" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+    <rect width="720" height="460" rx="28" fill="url(#finegrid)"/>
+  </g>
+  <g font-weight="700"><text x="29" y="48" font-size="26" fill="#0F172A" letter-spacing="-0.4">Xâm thực (Cavitation) và ứng dụng sản xuất dược phẩm</text></g>
+  <rect x="26" y="72" width="668" height="362" rx="18" fill="#fff" stroke="#E2E8F0" filter="url(#softsh)"/>
+  
+      <rect x="50" y="102" width="295" height="260" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+      <text x="197" y="134" font-size="18" fill="#0369A1" text-anchor="middle" font-weight="700">Cơ chế xâm thực (20–40 kHz)</text>
+      <circle cx="135" cy="215" r="18" fill="#BAE6FD" stroke="#0369A1" stroke-width="2"/>
+      <circle cx="197" cy="215" r="30" fill="#E0F2FE" stroke="#0369A1" stroke-width="2" stroke-dasharray="4 3"/>
+      <path d="M242 215 L270 190 M242 215 L278 215 M242 215 L270 240" stroke="#C2410C" stroke-width="3"/>
+      <text x="135" y="268" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">Hình thành bọt</text>
+      <text x="197" y="268" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">Phát triển</text>
+      <text x="266" y="268" font-size="14" fill="#C2410C" text-anchor="middle" font-weight="700">Nổ sập!</text>
+      <text x="197" y="305" font-size="15" fill="#0F172A" text-anchor="middle" font-weight="600">Tạo xung kích áp suất &amp; vi tia cực mạnh</text>
+      <text x="197" y="335" font-size="14" fill="#B91C1C" text-anchor="middle" font-weight="600">Cảnh báo: có thể sinh gốc •OH &amp; nhiệt</text>
+
+      <rect x="375" y="102" width="295" height="260" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+      <text x="522" y="134" font-size="18" fill="#0F766E" text-anchor="middle" font-weight="700">5 ứng dụng ngành Dược</text>
+      <text x="395" y="175" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">1. Chiết xuất dược liệu (UAE)</text>
+      <text x="395" y="208" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">2. Nhũ tương / Nano / Liposome</text>
+      <text x="395" y="241" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">3. Khử khí dung môi pha động HPLC</text>
+      <text x="395" y="274" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">4. Rửa sạch dụng cụ thủy tinh, ống tiêm</text>
+      <text x="395" y="307" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">5. Tạo mầm kết tinh kiểm soát kích thước</text>
+      <text x="522" y="342" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">Không suy trực tiếp từ chế độ chẩn đoán B-mode</text>
+
+      <text x="360" y="405" font-size="16" fill="#C2410C" text-anchor="middle" font-weight="700">Sinh phẩm/protein dễ biến tính nếu siêu âm công suất cao không làm lạnh kiểm soát</text>
+    
+</svg>

@@ -11,10 +11,11 @@ async function page(path) {
 }
 
 const filtered = await page('/?subject=ly-duoc&kind=question');
-assert.match(filtered, /Chưa có nội dung thuộc loại này/);
+assert.match(filtered, /14 mục/);
+assert.match(filtered, /ly-duoc-bt-c1-tinh-toan/);
 assert.match(filtered, /Bản đồ khái niệm môn Lý - Dược/);
-assert.equal([...filtered.matchAll(/class="mindmap-node concept-hub"/g)].length, 6);
-for (const concept of ['Quang phổ UV–Vis', 'Điều hòa dòng chảy', 'Thông số dược động học', 'Tạo ảnh và Doppler', 'Tín hiệu điện sinh học', 'Chủ đề cấp 3', 'AUC / liều']) {
+assert.equal([...filtered.matchAll(/class="mindmap-node concept-hub"/g)].length, 7);
+for (const concept of ['Quang phổ UV–Vis', 'Bức xạ ion hóa', 'Điều hòa dòng chảy', 'Thông số dược động học', 'Tạo ảnh và Doppler', 'Tín hiệu điện sinh học', 'Chủ đề cấp 3', 'AUC / liều']) {
   assert.ok(filtered.includes(concept), `Missing Lý - Dược mindmap item: ${concept}`);
 }
 assert.match(filtered, /class="concept-zoom"[^>]*>100%<\/output>/);
@@ -89,6 +90,7 @@ for (const [, path] of illustrations) {
 
 for (const [subject, topic, expected] of [
   ['ly-duoc', 'quang-pho-hap-thu', /Beer–Lambert/],
+  ['ly-duoc', 'buc-xa-ion-hoa', /Bragg/],
   ['y-duoc', 'do-huyet-ap', /xoang cảnh và quai động mạch chủ/],
   ['hoa-duoc', 'nhiet-dong-hoa-hoc', /Định luật Kirchhoff/],
 ]) {

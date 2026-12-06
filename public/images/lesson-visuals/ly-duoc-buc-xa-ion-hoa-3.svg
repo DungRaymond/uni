@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Nhiễu xạ tia X bột (PXRD) và định luật Bragg</title>
+  <desc id="desc">Tia X bước sóng λ chiếu vào các mặt tinh thể cách nhau d dưới góc tới θ tạo cực đại giao thoa khi 2d sinθ = nλ; phổ đồ đo theo trục 2θ.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F0F9FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0C4A6E"/></marker>
+    <marker id="warm" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#C2410C"/></marker>
+    <marker id="teal" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0F766E"/></marker>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#0EA5E9" stop-opacity=".15"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#0369A1" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+    <clipPath id="cv"><rect width="720" height="460" rx="28"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="460" rx="28" fill="url(#bg)" stroke="none"/>
+  <g clip-path="url(#cv)">
+    <ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+    <ellipse cx="60" cy="460" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+    <rect width="720" height="460" rx="28" fill="url(#finegrid)"/>
+  </g>
+  <g font-weight="700"><text x="29" y="48" font-size="26" fill="#0F172A" letter-spacing="-0.4">Nhiễu xạ tia X bột (PXRD) và định luật Bragg</text></g>
+  <rect x="26" y="72" width="668" height="362" rx="18" fill="#fff" stroke="#E2E8F0" filter="url(#softsh)"/>
+  
+      <rect x="50" y="102" width="315" height="255" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+      <text x="207" y="134" font-size="18" fill="#0369A1" text-anchor="middle" font-weight="700">Hình học phản xạ Bragg</text>
+      <line x1="75" y1="230" x2="340" y2="230" stroke="#0F172A" stroke-width="2.5"/>
+      <line x1="75" y1="280" x2="340" y2="280" stroke="#475569" stroke-width="2" stroke-dasharray="5 4"/>
+      <path d="M100 165 L207 230 L314 165" fill="none" stroke="#C2410C" stroke-width="3" marker-end="url(#warm)"/>
+      <path d="M100 215 L207 280 L314 215" fill="none" stroke="#0F766E" stroke-width="2.5" marker-end="url(#teal)"/>
+      <text x="148" y="222" font-size="16" fill="#C2410C" text-anchor="middle" font-weight="700">θ</text>
+      <text x="266" y="222" font-size="16" fill="#C2410C" text-anchor="middle" font-weight="700">θ</text>
+      <text x="330" y="260" font-size="16" fill="#0369A1" text-anchor="start" font-weight="700">d</text>
+      <text x="207" y="326" font-size="21" fill="#0C4A6E" text-anchor="middle" font-weight="700">2d · sin θ = n · λ</text>
+
+      <rect x="385" y="102" width="285" height="255" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+      <text x="527" y="134" font-size="18" fill="#C2410C" text-anchor="middle" font-weight="700">Bẫy 2θ trong phổ PXRD</text>
+      <text x="527" y="185" font-size="16" fill="#0F172A" text-anchor="middle" font-weight="700">Máy PXRD ghi trục hoành là 2θ</text>
+      <text x="527" y="222" font-size="15" fill="#475569" text-anchor="middle" font-weight="400">Nếu đỉnh tại 2θ = 30°:</text>
+      <text x="527" y="255" font-size="16" fill="#B91C1C" text-anchor="middle" font-weight="700">PHẢI thay θ = 15° vào Bragg</text>
+      <text x="527" y="302" font-size="15" fill="#0F766E" text-anchor="middle" font-weight="700">Ứng dụng Dược:</text>
+      <text x="527" y="328" font-size="15" fill="#0F172A" text-anchor="middle" font-weight="600">Nhận diện dạng ĐA HÌNH tinh thể</text>
+
+      <text x="360" y="405" font-size="15" fill="#0C4A6E" text-anchor="middle" font-weight="600">Các dạng đa hình của cùng hoạt chất có đỉnh PXRD khác nhau → độ tan và sinh khả dụng khác nhau</text>
+    
+</svg>

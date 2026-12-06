@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Nguồn phát siêu âm: hiệu ứng áp điện và từ giảo</title>
+  <desc id="desc">Áp điện nghịch biến điện áp xoay chiều thành dao động cơ học; áp điện thuận biến hồi âm thành tín hiệu điện.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F0F9FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0C4A6E"/></marker>
+    <marker id="warm" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#C2410C"/></marker>
+    <marker id="teal" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0F766E"/></marker>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#0EA5E9" stop-opacity=".15"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#0369A1" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+    <clipPath id="cv"><rect width="720" height="450" rx="28"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="450" rx="28" fill="url(#bg)" stroke="none"/>
+  <g clip-path="url(#cv)">
+    <ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+    <ellipse cx="60" cy="450" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+    <rect width="720" height="450" rx="28" fill="url(#finegrid)"/>
+  </g>
+  <g font-weight="700"><text x="29" y="48" font-size="26" fill="#0F172A" letter-spacing="-0.4">Nguồn phát siêu âm: hiệu ứng áp điện và từ giảo</text></g>
+  <rect x="26" y="72" width="668" height="352" rx="18" fill="#fff" stroke="#E2E8F0" filter="url(#softsh)"/>
+  
+      <rect x="50" y="105" width="295" height="245" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+      <text x="197" y="138" font-size="18" fill="#0369A1" text-anchor="middle" font-weight="700">Áp điện nghịch (PHÁT sóng)</text>
+      <rect x="135" y="175" width="124" height="54" rx="8" fill="#BAE6FD" stroke="#0369A1" stroke-width="2"/>
+      <text x="197" y="208" font-size="15" fill="#0C4A6E" text-anchor="middle" font-weight="700">Tinh thể PZT / Thạch anh</text>
+      <path d="M90 202H130" stroke="#C2410C" stroke-width="3" marker-end="url(#warm)"/>
+      <path d="M264 202H308" stroke="#0F766E" stroke-width="3" marker-end="url(#teal)"/>
+      <text x="110" y="185" font-size="15" fill="#C2410C" text-anchor="middle" font-weight="700">U(t)</text>
+      <text x="290" y="185" font-size="14" fill="#0F766E" text-anchor="middle" font-weight="700">Sóng cơ</text>
+      <text x="197" y="275" font-size="16" fill="#0F172A" text-anchor="middle" font-weight="600">Cộng hưởng khi bề dày d = λ / 2</text>
+      <text x="197" y="305" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Mạch thu-phát dùng chung tinh thể</text>
+
+      <rect x="375" y="105" width="295" height="245" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+      <text x="522" y="138" font-size="18" fill="#C2410C" text-anchor="middle" font-weight="700">Từ giảo (Công suất lớn)</text>
+      <rect x="460" y="175" width="124" height="54" rx="8" fill="#FED7AA" stroke="#C2410C" stroke-width="2"/>
+      <text x="522" y="208" font-size="15" fill="#9A3412" text-anchor="middle" font-weight="700">Lõi sắt từ (Ni, Ferrit)</text>
+      <text x="522" y="275" font-size="15" fill="#0F172A" text-anchor="middle" font-weight="600">Từ trường biến thiên → đổi chiều dài</text>
+      <text x="522" y="305" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Thường 20–50 kHz: bể rửa, chiết xuất</text>
+
+      <text x="360" y="395" font-size="16" fill="#0F766E" text-anchor="middle" font-weight="700">Áp điện thuận: Hồi âm cơ học ép tinh thể → tạo điện áp đo được trên máy siêu âm</text>
+    
+</svg>

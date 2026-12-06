@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:38:36.410Z",
+ "generated_at": "2026-12-06T10:21:41.365Z",
  "subjects": [
   {
    "slug": "ly-duoc",
@@ -8,8 +8,8 @@
    "accent": "#0369a1",
    "accent_soft": "#e0f2fe",
    "description": "Vật lý và lý sinh ứng dụng trong Y Dược.",
-   "doc_count": 6,
-   "question_count": 0,
+   "doc_count": 7,
+   "question_count": 14,
    "docs": [
     {
      "slug": "ly-duoc-chat-luu",
@@ -26,7 +26,7 @@
     {
      "slug": "ly-duoc-nhiet-dong",
      "num": "3",
-     "title": "Nhiệt động lực học trong Y Dược",
+     "title": "Nhiệt động lực học trong ngành dược",
      "tag": "Theo tài liệu môn"
     },
     {
@@ -44,11 +44,116 @@
     {
      "slug": "ly-duoc-quang-pho-hap-thu",
      "num": "6",
-     "title": "Quang phổ hấp thụ phân tử và định lượng UV–Vis",
-     "tag": "Chuyên đề bổ sung"
+     "title": "Quang học và các phương pháp phân tích phổ",
+     "tag": "Theo tài liệu môn"
+    },
+    {
+     "slug": "ly-duoc-buc-xa-ion-hoa",
+     "num": "7",
+     "title": "Bức xạ ion hóa trong Y Dược học",
+     "tag": "Theo tài liệu môn"
     }
    ],
-   "questions": []
+   "questions": [
+    {
+     "slug": "ly-duoc-bt-c1-tinh-toan",
+     "num": "1",
+     "title": "Chương 1 — Bài tập tính toán & tình huống bẫy: Cơ học chất lưu Dược",
+     "status": "Có lời giải",
+     "note": "Bơm giữ Q không đổi, đẳng thẩm thấu vs đẳng trương, mao dẫn kỵ nước, lưu biến hỗn dịch"
+    },
+    {
+     "slug": "ly-duoc-bt-c1-trac-nghiem",
+     "num": "2",
+     "title": "Chương 1 — Trắc nghiệm & tự luận bẫy tư duy: Cơ học chất lưu",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận phân tích chuyên sâu"
+    },
+    {
+     "slug": "ly-duoc-bt-c2-tinh-toan",
+     "num": "3",
+     "title": "Chương 2 — Bài tập tính toán & tình huống bẫy: Vận chuyển & ADME",
+     "status": "Có lời giải",
+     "note": "Hấp thu acid yếu, sinh khả dụng F, thể tích phân bố Vd và trao đổi khí CO₂/O₂"
+    },
+    {
+     "slug": "ly-duoc-bt-c2-trac-nghiem",
+     "num": "4",
+     "title": "Chương 2 — Trắc nghiệm & tự luận bẫy tư duy: Vận chuyển & Khí",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về huyết động & hô hấp"
+    },
+    {
+     "slug": "ly-duoc-bt-c3-tinh-toan",
+     "num": "5",
+     "title": "Chương 3 — Bài tập tính toán & tình huống bẫy: Nhiệt động lực học",
+     "status": "Có lời giải",
+     "note": "Giãn nở tự do chân không, ΔG vs ΔG°, Arrhenius và quy ước dấu Nguyên lý I"
+    },
+    {
+     "slug": "ly-duoc-bt-c3-trac-nghiem",
+     "num": "6",
+     "title": "Chương 3 — Trắc nghiệm & tự luận bẫy tư duy: Nhiệt động lực học",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về Prigogine, DSC/TGA & đa hình"
+    },
+    {
+     "slug": "ly-duoc-bt-c4-tinh-toan",
+     "num": "7",
+     "title": "Chương 4 — Bài tập tính toán & tình huống bẫy: Siêu âm Y Dược",
+     "status": "Có lời giải",
+     "note": "Góc Doppler với mặt da vs dòng chảy, ảnh giả sai vận tốc, mức dB và cộng hưởng PZT"
+    },
+    {
+     "slug": "ly-duoc-bt-c4-trac-nghiem",
+     "num": "8",
+     "title": "Chương 4 — Trắc nghiệm & tự luận bẫy tư duy: Siêu âm Y Dược",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về trở kháng & sản xuất dược"
+    },
+    {
+     "slug": "ly-duoc-bt-c5-tinh-toan",
+     "num": "9",
+     "title": "Chương 5 — Bài tập tính toán & tình huống bẫy: Điện và Từ Y Dược",
+     "status": "Có lời giải",
+     "note": "Tụ chèn điện môi (cô lập vs nối nguồn), Nernst K⁺/Cl⁻ và phổ NMR khi tăng B₀"
+    },
+    {
+     "slug": "ly-duoc-bt-c5-trac-nghiem",
+     "num": "10",
+     "title": "Chương 5 — Trắc nghiệm & tự luận bẫy tư duy: Điện và Từ Y Dược",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về điện sinh học, điện di & NMR"
+    },
+    {
+     "slug": "ly-duoc-bt-c6-tinh-toan",
+     "num": "11",
+     "title": "Chương 6 — Bài tập tính toán & tình huống bẫy: Quang học & Phổ",
+     "status": "Có lời giải",
+     "note": "Phi tuyến độ truyền qua T, định luật Biot đổi dm, cách tử trùng bậc & đường chuẩn"
+    },
+    {
+     "slug": "ly-duoc-bt-c6-trac-nghiem",
+     "num": "12",
+     "title": "Chương 6 — Trắc nghiệm & tự luận bẫy tư duy: Quang học & Phổ",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về chọn phổ & phân cực kế"
+    },
+    {
+     "slug": "ly-duoc-bt-c7-tinh-toan",
+     "num": "13",
+     "title": "Chương 7 — Bài tập tính toán & tình huống bẫy: Bức xạ ion hóa",
+     "status": "Có lời giải",
+     "note": "T_eff, bẫy 2θ trong PXRD Bragg, che chắn tia β⁻ tránh Bremsstrahlung & HVL"
+    },
+    {
+     "slug": "ly-duoc-bt-c7-trac-nghiem",
+     "num": "14",
+     "title": "Chương 7 — Trắc nghiệm & tự luận bẫy tư duy: Bức xạ ion hóa",
+     "status": "Có lời giải",
+     "note": "8 câu trắc nghiệm bẫy + 2 câu tự luận về liều Sv, Bremsstrahlung & PET/SPECT"
+    }
+   ]
   },
   {
    "slug": "y-duoc",

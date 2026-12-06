@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Phổ cộng hưởng từ hạt nhân (NMR): Zeeman, Larmor và δ (ppm)</title>
+  <desc id="desc">Khi tăng từ trường B₀ từ 300 lên 600 MHz, hiệu tần số Δν (Hz) tăng gấp đôi nhưng độ chuyển dịch hóa học δ (ppm) và hằng số ghép J (Hz) không đổi.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F0F9FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0C4A6E"/></marker>
+    <marker id="warm" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#C2410C"/></marker>
+    <marker id="teal" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0F766E"/></marker>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#0EA5E9" stop-opacity=".15"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#0369A1" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+    <clipPath id="cv"><rect width="720" height="470" rx="28"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="470" rx="28" fill="url(#bg)" stroke="none"/>
+  <g clip-path="url(#cv)">
+    <ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+    <ellipse cx="60" cy="470" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+    <rect width="720" height="470" rx="28" fill="url(#finegrid)"/>
+  </g>
+  <g font-weight="700"><text x="29" y="48" font-size="26" fill="#0F172A" letter-spacing="-0.4">Phổ cộng hưởng từ hạt nhân (NMR): Zeeman, Larmor và δ (ppm)</text></g>
+  <rect x="26" y="72" width="668" height="372" rx="18" fill="#fff" stroke="#E2E8F0" filter="url(#softsh)"/>
+  
+      <rect x="50" y="100" width="290" height="260" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+      <text x="195" y="132" font-size="18" fill="#0369A1" text-anchor="middle" font-weight="700">Tách mức Zeeman (I = 1/2)</text>
+      <line x1="90" y1="225" x2="150" y2="225" stroke="#475569" stroke-width="3"/>
+      <line x1="190" y1="168" x2="290" y2="168" stroke="#C2410C" stroke-width="3"/>
+      <line x1="190" y1="282" x2="290" y2="282" stroke="#0F766E" stroke-width="3"/>
+      <line x1="150" y1="225" x2="190" y2="168" stroke="#94A3B8" stroke-dasharray="4 3"/>
+      <line x1="150" y1="225" x2="190" y2="282" stroke="#94A3B8" stroke-dasharray="4 3"/>
+      <path d="M240 278V174" stroke="#0369A1" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="252" y="228" font-size="15" fill="#0369A1" text-anchor="start" font-weight="700">ΔE = hν₀</text>
+      <text x="120" y="250" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">B₀ = 0</text>
+      <text x="240" y="315" font-size="18" fill="#0C4A6E" text-anchor="middle" font-weight="700">ν₀ = (γ / 2π) · B₀</text>
+      <text x="195" y="342" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Chỉ hạt nhân có spin I ≠ 0 (¹H, ¹³C, ¹⁹F, ³¹P)</text>
+
+      <rect x="365" y="100" width="305" height="260" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+      <text x="517" y="132" font-size="18" fill="#0F766E" text-anchor="middle" font-weight="700">Tăng B₀ gấp đôi (300 → 600 MHz)</text>
+      <text x="385" y="180" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">• Tần số cộng hưởng ν₀:</text>
+      <text x="570" y="180" font-size="15" fill="#0369A1" text-anchor="start" font-weight="700">Tăng 2×</text>
+      <text x="385" y="215" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">• Hiệu tần số Δν (Hz):</text>
+      <text x="570" y="215" font-size="15" fill="#0369A1" text-anchor="start" font-weight="700">Tăng 2×</text>
+      <text x="385" y="250" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">• Độ chuyển dịch δ (ppm):</text>
+      <text x="570" y="250" font-size="15" fill="#C2410C" text-anchor="start" font-weight="700">KHÔNG ĐỔI</text>
+      <text x="385" y="285" font-size="15" fill="#0F172A" text-anchor="start" font-weight="600">• Hằng số ghép J (Hz):</text>
+      <text x="570" y="285" font-size="15" fill="#C2410C" text-anchor="start" font-weight="700">KHÔNG ĐỔI</text>
+      <text x="517" y="335" font-size="15" fill="#0F766E" text-anchor="middle" font-weight="600">Số vạch chẻ theo quy tắc (n + 1)</text>
+
+      <text x="360" y="405" font-size="15" fill="#0F172A" text-anchor="middle" font-weight="600">T₁: thư giãn dọc (spin–mạng)   ·   T₂: thư giãn ngang (spin–spin)   ·   ¹²C, ¹⁶O không có tín hiệu NMR</text>
+    
+</svg>

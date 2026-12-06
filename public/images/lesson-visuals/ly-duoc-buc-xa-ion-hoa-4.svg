@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">An toàn bức xạ ALARA: Thời gian – Khoảng cách – Che chắn</title>
+  <desc id="desc">Giảm thời gian tiếp xúc, tăng khoảng cách (suy giảm 1/r²) và che chắn đúng vật liệu; đặc biệt chắn β⁻ năng lượng cao bằng nhựa/nhôm trong và chì ngoài.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F0F9FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0C4A6E"/></marker>
+    <marker id="warm" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#C2410C"/></marker>
+    <marker id="teal" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0F766E"/></marker>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#0EA5E9" stop-opacity=".15"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#0369A1" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+    <clipPath id="cv"><rect width="720" height="460" rx="28"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="460" rx="28" fill="url(#bg)" stroke="none"/>
+  <g clip-path="url(#cv)">
+    <ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+    <ellipse cx="60" cy="460" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+    <rect width="720" height="460" rx="28" fill="url(#finegrid)"/>
+  </g>
+  <g font-weight="700"><text x="29" y="48" font-size="26" fill="#0F172A" letter-spacing="-0.4">An toàn bức xạ ALARA: Thời gian – Khoảng cách – Che chắn</text></g>
+  <rect x="26" y="72" width="668" height="362" rx="18" fill="#fff" stroke="#E2E8F0" filter="url(#softsh)"/>
+  
+      <rect x="46" y="102" width="198" height="255" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2"/>
+      <text x="145" y="134" font-size="17" fill="#0369A1" text-anchor="middle" font-weight="700">1. THỜI GIAN</text>
+      <text x="145" y="195" font-size="16" fill="#0F172A" text-anchor="middle" font-weight="700">Liều = Suất liều × t</text>
+      <text x="145" y="240" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Giảm thời gian thao tác</text>
+      <text x="145" y="264" font-size="14" fill="#0F766E" text-anchor="middle" font-weight="600">còn 1/2 → Liều giảm 1/2</text>
+
+      <rect x="260" y="102" width="200" height="255" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+      <text x="360" y="134" font-size="17" fill="#0F766E" text-anchor="middle" font-weight="700">2. KHOẢNG CÁCH</text>
+      <text x="360" y="195" font-size="22" fill="#0F766E" text-anchor="middle" font-weight="700">I ∝ 1 / r²</text>
+      <text x="360" y="240" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Khoảng cách tăng 3 lần</text>
+      <text x="360" y="264" font-size="15" fill="#C2410C" text-anchor="middle" font-weight="700">→ Liều giảm 9 lần!</text>
+      <text x="360" y="305" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">(Nguồn điểm đẳng hướng)</text>
+
+      <rect x="476" y="102" width="198" height="255" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+      <text x="575" y="134" font-size="17" fill="#C2410C" text-anchor="middle" font-weight="700">3. CHE CHẮN</text>
+      <text x="575" y="178" font-size="14" fill="#0F172A" text-anchor="middle" font-weight="400">α: Giấy / không khí</text>
+      <text x="575" y="210" font-size="14" fill="#0F172A" text-anchor="middle" font-weight="400">γ / X: Chì (Pb), bê tông</text>
+      <text x="575" y="252" font-size="15" fill="#B91C1C" text-anchor="middle" font-weight="700">Bẫy tia β⁻:</text>
+      <text x="575" y="278" font-size="13" fill="#B91C1C" text-anchor="middle" font-weight="700">Nhựa/Al TRONG → Pb NGOÀI</text>
+      <text x="575" y="304" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">(Tránh tia X hãm)</text>
+
+      <text x="360" y="405" font-size="15" fill="#0C4A6E" text-anchor="middle" font-weight="600">Nguyên tắc ALARA: Thấp nhất có thể đạt được một cách hợp lý (Lý do – Tối ưu – Giới hạn liều)</text>
+    
+</svg>

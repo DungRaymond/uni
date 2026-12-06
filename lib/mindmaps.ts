@@ -98,6 +98,10 @@ export const mindmaps: Record<string, Mindmap> = {
         ['absorbance', 'Độ hấp thụ A'], ['transmittance', 'Độ truyền qua T'], ['beerLambert', 'Beer–Lambert'],
         ['calibration', 'Đường chuẩn'], ['blank', 'Mẫu trắng'], ['dilution', 'Pha loãng mẫu'],
       ]),
+      ...cluster('radiation', 'Bức xạ ion hóa', 'buc-xa-ion-hoa', 3720, 260, [
+        ['decay', 'Phân rã · T½'], ['radDose', 'Liều Gy · Sv'], ['braggXrd', 'PXRD · Bragg'],
+        ['radiopharm', 'Dược phóng xạ'], ['alara', 'An toàn ALARA'], ['radInteract', 'Quang điện · gốc tự do'],
+      ]),
       ...cluster('flowRegulation', 'Điều hòa dòng chảy', 'chat-luu', 600, 1560, [
         ['poiseuille', 'Sức cản Poiseuille'], ['viscosity', 'Độ nhớt'], ['radiusFourth', 'Q ∝ r⁴'], ['laminar', 'Dòng tầng'],
       ], 'fluids'),
@@ -150,6 +154,7 @@ export const mindmaps: Record<string, Mindmap> = {
       { from: 'availability', to: 'aucDose', relation: 'đánh giá theo AUC/liều', route: [1340, 615] },
       { from: 'doppler', to: 'beamProjection', relation: 'đo hình chiếu vận tốc', route: [2320, 1245] },
       { from: 'nernst', to: 'electrochemicalForce', relation: 'cân bằng ion', route: [3580, 1245] },
+      { from: 'magnetism', to: 'radiopharm', relation: 'so sánh MRI & PET', route: [3150, 356] },
     ],
   },
   'y-duoc': {
