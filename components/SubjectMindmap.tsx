@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useRef, useState, type PointerEvent, type WheelEvent } from 'react';
-import { mindmaps } from '@/lib/mindmaps';
+import { mindmaps, mindmapNodeSize } from '@/lib/mindmaps';
 import { LibraryBody } from '@/components/CardReader';
 
 type Lesson = { slug: string; title: string; body_html: string };
@@ -16,7 +16,7 @@ const mapPoint = (viewport: HTMLDivElement, x: number, y: number) =>
 
 export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], glossary }: { slug: string; name: string; libraryHref?: string; lessons?: Lesson[]; glossary?: string }) {
   const map = mindmaps[slug];
-  const maxScale = map?.canvas ? 4 : 2.5;
+  const maxScale = map?.nodes.some(({ kind }) => kind === 'Chủ đề cấp 3') ? 10 : map?.nodes.some(({ hub, cluster }) => hub && cluster) ? 7 : map?.canvas ? 4 : 2.5;
   const viewport = useRef<HTMLDivElement>(null);
   const pointers = useRef(new Map<number, Point>());
   const gesture = useRef<{ start: Point; view: View; distance?: number; anchor?: Point } | null>(null);
@@ -75,11 +75,14 @@ export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], 
   const nodeMap = new Map(map.nodes.map((node) => [node.id, node]));
   const concept = Boolean(map.canvas);
   const boundsFor = map.canvas ?? { width: 860, height: Math.max(520, Math.ceil(map.nodes.length / 4) * 82 + 100) };
+  const clusterColor = (node: (typeof map.nodes)[number]) => {
+    while (node.cluster) node = nodeMap.get(node.cluster)!;
+    return node.hub ? node.id : undefined;
+  };
   const positions = new Map(map.nodes.map((node, index) => [node.id, {
     x: node.position?.[0] ?? 101 + (index % 4) * 205,
     y: node.position?.[1] ?? 64 + Math.floor(index / 4) * 82,
-    w: node.hub ? Math.max(190, node.label.length * 15) : concept ? Math.max(174, node.label.length * (slug === 'hoa-duoc' ? 11 : 12) + 22) : 154,
-    h: node.hub ? 58 : concept ? 42 : 56,
+    ...mindmapNodeSize(node, concept),
   }]));
   const borderPoint = (from: { x: number; y: number; w: number; h: number }, toward: Point) => {
     if (!concept) return from;
@@ -144,9 +147,11 @@ export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], 
           <g transform={`translate(${view.x} ${view.y}) scale(${view.scale})`}>
             {concept && map.nodes.filter((node) => node.hub).map((node) => {
               const { x, y } = positions.get(node.id)!;
-              return <g key={node.id} className="concept-halo" data-cluster={node.id} aria-hidden="true">
-                <ellipse className="concept-halo-fill" cx={x} cy={y} rx="185" ry="142" />
-                <ellipse className="concept-halo-orbit" cx={x} cy={y} rx="172" ry="128" />
+              const rx = node.kind === 'Chủ đề cấp 3' ? 142 : node.cluster ? 158 : 185;
+              const ry = node.kind === 'Chủ đề cấp 3' ? 76 : node.cluster ? 108 : 142;
+              return <g key={node.id} className="concept-halo" data-cluster={clusterColor(node)} aria-hidden="true">
+                <ellipse className="concept-halo-fill" cx={x} cy={y} rx={rx} ry={ry} />
+                <ellipse className="concept-halo-orbit" cx={x} cy={y} rx={rx - 13} ry={ry - 13} />
               </g>;
             })}
             {[...branches, ...map.edges].map((edge, index) => {
@@ -158,8 +163,17 @@ export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], 
               const middle = route ?? { x: (start.x + end.x) / 2, y: (start.y + end.y) / 2 };
               const kind = edge.kind ?? 'relation';
               const arrow = kind === 'branch' ? undefined : `url(#${marker}${kind === 'reaction' || kind === 'trend' ? `-${kind}` : ''})`;
-              const path = route ? `M${start.x},${start.y} Q${2 * route.x - (start.x + end.x) / 2},${2 * route.y - (start.y + end.y) / 2} ${end.x},${end.y}` : `M${start.x},${start.y} L${end.x},${end.y}`;
-              return <g key={`${edge.from}-${edge.to}-${index}`} data-link={kind} data-cluster={kind === 'branch' ? edge.from : undefined}>
+              const sidewaysSubhub = kind === 'branch' && nodeMap.get(edge.to)?.hub && from.x !== to.x;
+              const side = Math.sign(to.x - from.x);
+              const thirdLevel = nodeMap.get(edge.to)?.kind === 'Chủ đề cấp 3';
+              const elbow = thirdLevel ? from.x + side * 16 : from.x + side * (from.w / 2 + 30);
+              const direction = Math.sign(to.y - from.y);
+              const path = sidewaysSubhub
+                ? thirdLevel
+                  ? `M${elbow},${from.y + direction * (from.h / 2 + 3)} V${to.y} H${to.x - side * (to.w / 2 + 3)}`
+                  : `M${from.x + side * (from.w / 2 + 3)},${from.y} H${elbow} V${to.y} H${to.x - side * (to.w / 2 + 3)}`
+                : route ? `M${start.x},${start.y} Q${2 * route.x - (start.x + end.x) / 2},${2 * route.y - (start.y + end.y) / 2} ${end.x},${end.y}` : `M${start.x},${start.y} L${end.x},${end.y}`;
+              return <g key={`${edge.from}-${edge.to}-${index}`} data-link={kind} data-cluster={kind === 'branch' ? clusterColor(nodeMap.get(edge.from)!) : undefined}>
                 <path d={path} className="mindmap-edge" markerEnd={arrow} />
                 {kind !== 'branch' && <text className="mindmap-relation" x={middle.x} y={middle.y - (concept ? 13 : 12 + (index % 3) * 12)}>{edge.relation}</text>}
               </g>;
@@ -169,7 +183,7 @@ export default function SubjectMindmap({ slug, name, libraryHref, lessons = [], 
               const lesson = fullscreen ? lessons.find(({ slug: lessonSlug }) => lessonSlug === `${slug}-${node.lesson}`) : undefined;
               const select = () => { if (lesson) setSelectedLesson(lesson); };
               return <LessonLink key={node.id} href={fullscreen && lesson ? '#library-reader' : href(node.lesson)} aria-label={`Mở bài: ${node.label} — ${node.kind}`} onClick={fullscreen ? (event) => { if (lesson) { event.preventDefault(); select(); } } : undefined} {...linkOptions}>
-                <g className={`mindmap-node${node.hub ? ' concept-hub' : ''}`} data-cluster={node.hub ? node.id : node.cluster} transform={`translate(${x} ${y})`}>
+                <g className={`mindmap-node${node.kind === 'Chủ đề cấp 3' ? ' concept-thirdhub' : node.hub ? node.cluster ? ' concept-subhub' : ' concept-hub' : ''}`} data-cluster={clusterColor(node)} transform={`translate(${x} ${y})`}>
                   <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={concept ? h / 2 : 9} />
                   {!concept && <text className="mindmap-node-kind" x={-67} y={-11}>{node.kind}</text>}
                   <text className="mindmap-node-label" y={concept ? 0 : 11}>{node.label}</text>

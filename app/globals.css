@@ -205,6 +205,11 @@ a:hover {
 .concept-map [data-cluster]:is([data-cluster="complexes"], [data-cluster="bioelectric"], [data-cluster="immunity"]) { --cluster: #ecdef5; --cluster-ink: #5d3477; }
 .concept-map [data-cluster]:is([data-cluster="ultrasound"], [data-cluster="circulation"]) { --cluster: #f8e1e0; --cluster-ink: #813939; }
 .concept-map [data-cluster="disease"] { --cluster: #d9eeed; --cluster-ink: #225b59; }
+.concept-map [data-cluster="optics"], .concept-map [data-cluster="tissue"] { --cluster: #d8e9ef; --cluster-ink: #24566b; }
+.concept-map [data-cluster="flowRegulation"], .concept-map [data-cluster="fluidBalance"] { --cluster: #d9eee0; --cluster-ink: #245d42; }
+.concept-map [data-cluster="pharmacokinetics"], .concept-map [data-cluster="metabolicFuel"] { --cluster: #f7ebce; --cluster-ink: #6e4e18; }
+.concept-map [data-cluster="ultrasoundImaging"], .concept-map [data-cluster="bloodFormation"] { --cluster: #f8e1e0; --cluster-ink: #813939; }
+.concept-map [data-cluster="bioelectricSignals"], .concept-map [data-cluster="membranePotential"] { --cluster: #ecdef5; --cluster-ink: #5d3477; }
 .concept-halo { pointer-events: none; }
 .concept-halo-fill { fill: var(--cluster); opacity: .56; }
 .concept-halo-orbit { fill: none; stroke: var(--cluster-ink); stroke-dasharray: 2 8; stroke-linecap: round; stroke-width: 2; opacity: .23; }
@@ -212,7 +217,12 @@ a:hover {
 .concept-map .concept-hub rect { fill: var(--cluster-ink); stroke: var(--cluster-ink); filter: drop-shadow(0 5px 6px #18282135); }
 .concept-map .concept-hub .mindmap-node-label { fill: #fff; font-size: 24px; font-weight: 750; }
 .concept-map .mindmap-node-label { fill: var(--cluster-ink); font-size: 20px; font-weight: 650; }
+.concept-map .concept-subhub rect { fill: var(--cluster); stroke: var(--cluster-ink); stroke-width: 3; }
+.concept-map .concept-subhub .mindmap-node-label { font-size: 22px; font-weight: 750; }
+.concept-map .concept-thirdhub rect { fill: color-mix(in srgb, var(--cluster) 55%, white); stroke: var(--cluster-ink); stroke-width: 2.5; }
+.concept-map .concept-thirdhub .mindmap-node-label { font-size: 21px; font-weight: 750; }
 .concept-map a:is(:focus-visible, :hover) rect { fill: var(--cluster); stroke: var(--cluster-ink); stroke-width: 4; }
+.concept-map a:is(:focus-visible, :hover) .concept-subhub rect { fill: color-mix(in srgb, var(--cluster) 85%, var(--cluster-ink)); }
 .concept-map a:is(:focus-visible, :hover) .concept-hub rect { fill: #152c28; stroke: var(--cluster-ink); }
 .concept-map .mindmap-edge { stroke: #687977; stroke-width: 2; stroke-linecap: round; }
 .concept-map [data-link="branch"] .mindmap-edge { stroke: var(--cluster-ink); stroke-width: 3; opacity: .45; }
@@ -839,6 +849,15 @@ figure.doc-fig img {
   cursor: zoom-in;
 }
 
+figure.doc-fig.lesson-visual {
+  max-width: 720px;
+  margin: 24px auto;
+  border-color: #d8e3ef;
+  box-shadow: 0 10px 28px #243b5320;
+}
+
+figure.lesson-visual figcaption strong { color: #172840; }
+
 figure.doc-fig figcaption {
   font-size: 0.85rem;
   color: #475569;
@@ -1279,5 +1298,320 @@ figure.doc-fig.missing .fig-ph {
   .container {
     width: 100%;
     max-width: 100%;
+  }
+}
+
+/* ---- Trang xem hình minh họa (/xem-hinh) ---- */
+.svg-page-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.svg-back {
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.svg-back:hover {
+  text-decoration: underline;
+}
+
+.svg-page-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.svg-page-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.svg-viewer {
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-md);
+}
+
+.svg-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.svg-viewer.is-dark .svg-toolbar {
+  background: linear-gradient(180deg, #101c33, #0b1526);
+  border-color: #1e293b;
+}
+
+.svg-tool-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.svg-step {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  border: 1px solid var(--border-color);
+  background: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--primary);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.svg-step:hover {
+  background: var(--badge-bg);
+}
+
+.svg-viewer.is-dark .svg-step {
+  background: #0f1b31;
+  border-color: #24344d;
+  color: #38bdf8;
+}
+
+.svg-zoom {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 150px;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary), #22d3ee);
+  outline: none;
+  cursor: pointer;
+}
+
+.svg-zoom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--primary);
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.4);
+  cursor: grab;
+}
+
+.svg-zoom::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--primary);
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.4);
+  cursor: grab;
+}
+
+.svg-zoom-out {
+  min-width: 48px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: var(--badge-text);
+  background: var(--badge-bg);
+  border-radius: 8px;
+  padding: 4px 6px;
+}
+
+.svg-viewer.is-dark .svg-zoom-out {
+  background: #0c2a3d;
+  color: #7dd3fc;
+}
+
+.svg-toggle {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.svg-toggle:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.svg-toggle.is-on {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.35);
+}
+
+.svg-viewer.is-dark .svg-toggle {
+  background: #0f1b31;
+  border-color: #24344d;
+  color: #94a3b8;
+}
+
+.svg-viewer.is-dark .svg-toggle.is-on {
+  background: #0ea5e9;
+  border-color: #0ea5e9;
+  color: #04121f;
+}
+
+.svg-tool-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.svg-action {
+  padding: 7px 14px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary), #22d3ee);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.78rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(2, 132, 199, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.svg-action:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(2, 132, 199, 0.4);
+}
+
+.svg-action.is-ghost {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+.svg-viewer.is-dark .svg-action.is-ghost {
+  color: #7dd3fc;
+  border-color: #24344d;
+}
+
+.svg-action.is-done {
+  background: linear-gradient(135deg, #047857, #10b981);
+  box-shadow: 0 3px 10px rgba(4, 120, 87, 0.35);
+}
+
+.svg-stage {
+  padding: 26px;
+  overflow: auto;
+  max-height: 78vh;
+  background-color: #f8fafc;
+  background-image: linear-gradient(160deg, rgba(224, 242, 254, 0.7), rgba(248, 250, 252, 0));
+  scrollbar-color: var(--primary) transparent;
+  scrollbar-width: thin;
+}
+
+.svg-stage.has-grid {
+  background-image: linear-gradient(rgba(2, 132, 199, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(2, 132, 199, 0.07) 1px, transparent 1px),
+    linear-gradient(160deg, rgba(224, 242, 254, 0.7), rgba(248, 250, 252, 0));
+  background-size: 26px 26px, 26px 26px, auto;
+}
+
+.svg-viewer.is-dark .svg-stage {
+  background-color: #0b1526;
+  background-image: linear-gradient(160deg, rgba(14, 165, 233, 0.12), rgba(11, 21, 38, 0));
+  scrollbar-color: #0ea5e9 transparent;
+}
+
+.svg-viewer.is-dark .svg-stage.has-grid {
+  background-image: linear-gradient(rgba(45, 212, 191, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.09) 1px, transparent 1px),
+    linear-gradient(160deg, rgba(14, 165, 233, 0.12), rgba(11, 21, 38, 0));
+  background-size: 26px 26px, 26px 26px, auto;
+}
+
+.svg-stage::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.svg-stage::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.svg-stage::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary), #22d3ee);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+.svg-stage::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--primary-hover), var(--primary));
+  background-clip: padding-box;
+}
+
+.svg-viewer.is-dark .svg-stage::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0ea5e9, #2dd4bf);
+  background-clip: padding-box;
+}
+
+.svg-frame {
+  margin: 0 auto;
+  border-radius: 24px;
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+}
+
+.svg-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.svg-viewer.is-dark .svg-frame {
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+.svg-caption {
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+}
+
+.svg-viewer.is-dark .svg-caption {
+  color: #94a3b8;
+  border-color: #1e293b;
+  background: #0b1526;
+}
+
+@media (max-width: 640px) {
+  .svg-zoom {
+    width: 110px;
+  }
+
+  .svg-tool-actions {
+    margin-left: 0;
+  }
+
+  .svg-stage {
+    padding: 14px;
   }
 }

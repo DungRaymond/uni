@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Từ phát xung đến lan xung thần kinh</title>
+  <desc id="desc">Khi đạt ngưỡng, Na⁺ vào làm màng khử cực. Từ đây tách hai nhánh: tại chỗ, K⁺ đi ra gây tái cực rồi có thể ưu phân cực; đồng thời, dòng điện cục bộ từ vùng khử cực đưa vùng kế cận tới ngưỡng.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#6D28D9"/></marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#0F766E"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="900" rx="29"/></clipPath></defs>
+  <rect width="720" height="900" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="900" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="900" rx="29" fill="url(#finegrid)"/></g>
+  <rect x="48" y="27" width="240" height="35" rx="17" fill="url(#chipGrad)"/>
+  <text x="65" y="51" fill="#FFFFFF" font-size="18" font-weight="700">ĐIỆN THẾ HOẠT ĐỘNG</text>
+  <text x="48" y="107" fill="#0F172A" font-size="35" font-weight="700" letter-spacing="-0.5">Từ phát xung đến lan xung thần kinh</text>
+
+  <rect x="136" y="143" width="448" height="137" rx="22" fill="#EDE9FE" stroke="#DDD6FE"/>
+  <g text-anchor="middle">
+    <text x="360" y="185" fill="#0F172A" font-size="30" font-weight="700">Khử cực khi đạt ngưỡng</text>
+    <text x="360" y="223" fill="#475569" font-size="23">Kênh Na⁺ mở nhanh; Na⁺ đi vào</text>
+    <text x="360" y="252" fill="#475569" font-size="23">làm màng khử cực mạnh.</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 280V315H194V345" stroke="#6D28D9" marker-end="url(#arrow)"/>
+    <path d="M360 315H526V345" stroke="#0F766E" marker-end="url(#arrow-teal)"/>
+    <path d="M194 542V580" stroke="#6D28D9" marker-end="url(#arrow)"/>
+    <path d="M526 542V580" stroke="#0F766E" marker-end="url(#arrow-teal)"/>
+  </g>
+  <circle cx="360" cy="315" r="5" fill="#6D28D9"/>
+
+  <g text-anchor="middle" font-weight="700" font-size="19">
+    <text x="194" y="378" fill="#6D28D9">TẠI VÙNG PHÁT XUNG</text>
+    <text x="526" y="378" fill="#0F766E">SANG VÙNG KẾ CẬN</text>
+  </g>
+  <rect x="48" y="395" width="292" height="147" rx="19" fill="#fff" stroke="#DDD6FE" filter="url(#softsh)"/>
+  <rect x="380" y="395" width="292" height="147" rx="19" fill="#fff" stroke="#99F6E4" filter="url(#softsh)"/>
+  <rect x="48" y="584" width="292" height="151" rx="19" fill="#fff" stroke="#DDD6FE" filter="url(#softsh)"/>
+  <rect x="380" y="584" width="292" height="151" rx="19" fill="#CCFBF1" stroke="#99F6E4"/>
+  <g fill="#0F172A" font-size="25" font-weight="700">
+    <text x="70" y="437">Tái cực</text>
+    <text x="402" y="437">Dòng điện cục bộ</text>
+    <text x="70" y="626">Ưu phân cực</text>
+    <text x="402" y="626">Xung mới</text>
+  </g>
+  <g fill="#475569" font-size="22">
+    <text x="70" y="471">Kênh Na⁺ bất hoạt;</text>
+    <text x="70" y="502">K⁺ đi ra qua kênh K⁺.</text>
+    <text x="402" y="471">Dòng từ vùng đã khử cực</text>
+    <text x="402" y="502">làm vùng kế cận khử cực.</text>
+    <text x="70" y="660">Kênh K⁺ còn mở;</text>
+    <text x="70" y="687">màng có thể âm hơn</text>
+    <text x="70" y="714">mức nghỉ.</text>
+    <text x="402" y="660">Vùng kế cận đạt ngưỡng,</text>
+    <text x="402" y="691">tự phát điện thế hoạt động.</text>
+  </g>
+  <rect x="48" y="769" width="624" height="82" rx="17" fill="#EDE9FE"/>
+  <text x="69" y="803" fill="#4C1D95" font-size="21" font-weight="700">Lan xung bắt đầu từ vùng khử cực.</text>
+  <text x="69" y="831" fill="#475569" font-size="21">Bơm Na⁺/K⁺ duy trì gradient ion qua nhiều xung.</text>
+</svg>

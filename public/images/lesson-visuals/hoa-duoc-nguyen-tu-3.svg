@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Z = 7, 19, 32: đếm hạt và lớp electron</title><desc id="desc">Với p là số proton, l là số lớp electron và m là số khối làm tròn từ nguyên tử khối: N có p = 7, m = 14, l = 2; K có p = 19, m = 39, l = 4; Ge có p = 32, m = 73, l = 4. Số neutron n = m − p lần lượt 7, 20, 41.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".16"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+<pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern>
+<linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<linearGradient id="spineGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#10B981"/><stop offset="1" stop-color="#047857"/></linearGradient>
+<linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#047857" stop-opacity=".5"/><stop offset="1" stop-color="#047857" stop-opacity="0"/></linearGradient>
+<filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<clipPath id="cv"><rect width="720" height="730" rx="24"/></clipPath>
+<linearGradient id="hue0" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#047857" stop-opacity=".72"/></linearGradient>
+<linearGradient id="hue1" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0D9488"/><stop offset="1" stop-color="#0D9488" stop-opacity=".72"/></linearGradient>
+<linearGradient id="hue2" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#D97706"/><stop offset="1" stop-color="#D97706" stop-opacity=".72"/></linearGradient>
+<clipPath id="col0"><rect x="48" y="56" width="200" height="352" rx="18"/></clipPath>
+<clipPath id="col1"><rect x="260" y="56" width="200" height="352" rx="18"/></clipPath>
+<clipPath id="col2"><rect x="472" y="56" width="200" height="352" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cv)">
+<rect width="720" height="730" rx="24" fill="url(#bg)"/>
+<ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+<ellipse cx="60" cy="730" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+<rect width="720" height="730" rx="24" fill="url(#finegrid)"/>
+<rect width="720" height="5" fill="url(#chipGrad)"/>
+</g>
+<rect x="48" y="30" width="178" height="30" rx="15" fill="url(#chipGrad)"/>
+<g transform="translate(61, 37)"><circle cx="8" cy="8" r="5.5" stroke="#fff" stroke-width="1.6" fill="none"/><circle cx="8" cy="8" r="1.8" fill="#fff"/></g>
+<text x="84" y="50" fill="#fff" font-size="13.5" font-weight="700" letter-spacing="1.1">VÍ DỤ MINH HỌA</text>
+<text x="672" y="50" fill="#94A3B8" font-size="13.5" font-weight="700" text-anchor="end" letter-spacing="1.4">HÓA – DƯỢC</text>
+<circle cx="560" cy="45" r="4" fill="#047857"/><circle cx="546" cy="45" r="4" fill="#0D9488" opacity=".55"/><circle cx="532" cy="45" r="4" fill="#D97706" opacity=".55"/>
+<text x="48" y="96" fill="#0F172A" font-size="34" font-weight="800" letter-spacing="-0.5">Ba nguyên tử: Z = 7, 19, 32</text>
+<rect x="48" y="116" width="624" height="1.5" rx=".75" fill="url(#divGrad)"/>
+<g transform="translate(0, 142)">
+<text x="48" y="16" fill="#475569" font-size="16">p: số proton (= Z) · e: số electron · l: số lớp electron · m: số khối</text>
+<text x="48" y="38" fill="#475569" font-size="16">m lấy theo nguyên tử khối làm tròn (14, 39, 73); n = m − p.</text>
+<rect x="48" y="56" width="200" height="352" rx="18" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softsh)"/>
+<g clip-path="url(#col0)"><rect x="48" y="56" width="200" height="4" fill="url(#hue0)"/></g>
+<circle cx="74" cy="88" r="16" fill="#047857"/><text x="74" y="93" fill="#fff" font-size="14" font-weight="800" text-anchor="middle">7</text>
+<text x="98" y="96" fill="#0F172A" font-size="30" font-weight="800">N</text>
+<text x="98" y="116" fill="#475569" font-size="13.5">Nitơ</text>
+<g fill="none" stroke="#047857" stroke-opacity=".4" stroke-width="1.5"><circle cx="148" cy="206" r="28"/><circle cx="148" cy="206" r="43"/></g>
+<circle cx="148" cy="206" r="15" fill="#D1FAE5" stroke="#047857" stroke-width="1.5"/>
+<text x="148" y="203" fill="#064E3B" font-size="9.5" font-weight="700" text-anchor="middle">7p</text>
+<text x="148" y="214" fill="#064E3B" font-size="9.5" font-weight="700" text-anchor="middle">7n</text>
+<g fill="#fff" stroke="#047857" stroke-width="1.5"><circle cx="148" cy="178" r="9"/><circle cx="172.7" cy="170.8" r="9"/></g>
+<g fill="#064E3B" font-size="10.5" font-weight="700" text-anchor="middle"><text x="148" y="181.5">2</text><text x="172.7" y="174.3">5</text></g>
+<text x="64" y="304" fill="#0F172A" font-size="13.5" font-weight="650">1s² 2s² 2p³</text>
+<text x="64" y="346" fill="#475569" font-size="13">p = <tspan fill="#047857" font-weight="700">7</tspan> · e = <tspan fill="#047857" font-weight="700">7</tspan></text>
+<text x="64" y="368" fill="#475569" font-size="13">m = <tspan fill="#047857" font-weight="700">14</tspan> · n = <tspan fill="#047857" font-weight="700">7</tspan></text>
+<text x="64" y="390" fill="#475569" font-size="13">l = <tspan fill="#047857" font-weight="700">2</tspan> lớp · <tspan fill="#047857" font-weight="700">3</tspan> phân lớp</text>
+<rect x="260" y="56" width="200" height="352" rx="18" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softsh)"/>
+<g clip-path="url(#col1)"><rect x="260" y="56" width="200" height="4" fill="url(#hue1)"/></g>
+<circle cx="286" cy="88" r="16" fill="#0D9488"/><text x="286" y="93" fill="#fff" font-size="14" font-weight="800" text-anchor="middle">19</text>
+<text x="310" y="96" fill="#0F172A" font-size="30" font-weight="800">K</text>
+<text x="310" y="116" fill="#475569" font-size="13.5">Kali</text>
+<g fill="none" stroke="#0D9488" stroke-opacity=".4" stroke-width="1.5"><circle cx="360" cy="206" r="28"/><circle cx="360" cy="206" r="43"/><circle cx="360" cy="206" r="58"/><circle cx="360" cy="206" r="73"/></g>
+<circle cx="360" cy="206" r="15" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+<text x="360" y="203" fill="#134E4A" font-size="9.5" font-weight="700" text-anchor="middle">19p</text>
+<text x="360" y="214" fill="#134E4A" font-size="9.5" font-weight="700" text-anchor="middle">20n</text>
+<g fill="#fff" stroke="#0D9488" stroke-width="1.5"><circle cx="360" cy="178" r="9"/><circle cx="384.7" cy="170.8" r="9"/><circle cx="414.5" cy="186.2" r="9"/><circle cx="430.5" cy="224.9" r="9"/></g>
+<g fill="#134E4A" font-size="10.5" font-weight="700" text-anchor="middle"><text x="360" y="181.5">2</text><text x="384.7" y="174.3">8</text><text x="414.5" y="189.7">8</text><text x="430.5" y="228.4">1</text></g>
+<text x="276" y="304" fill="#0F172A" font-size="13.5" font-weight="650">1s² 2s² 2p⁶ 3s² 3p⁶</text>
+<text x="276" y="322" fill="#0F172A" font-size="13.5" font-weight="650">4s¹</text>
+<text x="276" y="346" fill="#475569" font-size="13">p = <tspan fill="#0D9488" font-weight="700">19</tspan> · e = <tspan fill="#0D9488" font-weight="700">19</tspan></text>
+<text x="276" y="368" fill="#475569" font-size="13">m = <tspan fill="#0D9488" font-weight="700">39</tspan> · n = <tspan fill="#0D9488" font-weight="700">20</tspan></text>
+<text x="276" y="390" fill="#475569" font-size="13">l = <tspan fill="#0D9488" font-weight="700">4</tspan> lớp · <tspan fill="#0D9488" font-weight="700">6</tspan> phân lớp</text>
+<rect x="472" y="56" width="200" height="352" rx="18" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softsh)"/>
+<g clip-path="url(#col2)"><rect x="472" y="56" width="200" height="4" fill="url(#hue2)"/></g>
+<circle cx="498" cy="88" r="16" fill="#D97706"/><text x="498" y="93" fill="#fff" font-size="14" font-weight="800" text-anchor="middle">32</text>
+<text x="522" y="96" fill="#0F172A" font-size="30" font-weight="800">Ge</text>
+<text x="522" y="116" fill="#475569" font-size="13.5">Germani</text>
+<g fill="none" stroke="#D97706" stroke-opacity=".4" stroke-width="1.5"><circle cx="572" cy="206" r="28"/><circle cx="572" cy="206" r="43"/><circle cx="572" cy="206" r="58"/><circle cx="572" cy="206" r="73"/></g>
+<circle cx="572" cy="206" r="15" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="572" y="203" fill="#92400E" font-size="9.5" font-weight="700" text-anchor="middle">32p</text>
+<text x="572" y="214" fill="#92400E" font-size="9.5" font-weight="700" text-anchor="middle">41n</text>
+<g fill="#fff" stroke="#D97706" stroke-width="1.5"><circle cx="572" cy="178" r="9"/><circle cx="596.7" cy="170.8" r="9"/><circle cx="626.5" cy="186.2" r="9"/><circle cx="642.5" cy="224.9" r="9"/></g>
+<g fill="#92400E" font-size="10.5" font-weight="700" text-anchor="middle"><text x="572" y="181.5">2</text><text x="596.7" y="174.3">8</text><text x="626.5" y="189.7">18</text><text x="642.5" y="228.4">4</text></g>
+<text x="488" y="304" fill="#0F172A" font-size="13.5" font-weight="650">1s² 2s² 2p⁶ 3s² 3p⁶</text>
+<text x="488" y="322" fill="#0F172A" font-size="13.5" font-weight="650">3d¹⁰ 4s² 4p²</text>
+<text x="488" y="346" fill="#475569" font-size="13">p = <tspan fill="#D97706" font-weight="700">32</tspan> · e = <tspan fill="#D97706" font-weight="700">32</tspan></text>
+<text x="488" y="368" fill="#475569" font-size="13">m = <tspan fill="#D97706" font-weight="700">73</tspan> · n = <tspan fill="#D97706" font-weight="700">41</tspan></text>
+<text x="488" y="390" fill="#475569" font-size="13">l = <tspan fill="#D97706" font-weight="700">4</tspan> lớp · <tspan fill="#D97706" font-weight="700">8</tspan> phân lớp</text>
+</g>
+<rect x="48" y="576" width="624" height="124" rx="14" fill="#D1FAE5"/>
+<rect x="48" y="576" width="4" height="124" rx="2" fill="url(#spineGrad)"/>
+<text x="70" y="602" fill="#064E3B" font-size="12" font-weight="800" letter-spacing="1.3">GHI NHỚ</text>
+<text x="70" y="624" fill="#475569" font-size="20">Z chỉ cố định proton và electron. Muốn có số neutron phải kèm số</text>
+<text x="70" y="650" fill="#475569" font-size="20">khối hoặc đồng vị; ví dụ này làm tròn nguyên tử khối nên m = 14, 39, 73</text>
+<text x="70" y="676" fill="#475569" font-size="20">và n = 7, 20, 41.</text>
+</svg>

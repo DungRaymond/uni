@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="446" viewBox="0 0 720 446" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Đường Nernst của pin Zn–Cu ở 25 °C</title>
+  <desc id="desc">Với n = 2, E = 1,10 V − 0,02958 V × log₁₀Q, trong đó Q = a(Zn²⁺)/a(Cu²⁺) không thứ nguyên. Tại Q = 1, E = 1,10 V. Với hoạt độ 0,100 và 0,0100, Q = 10 và E = 1,07042 V, xấp xỉ 1,07 V.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="446" rx="24"/></clipPath></defs>
+  <rect width="720" height="446" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="446" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="446" rx="24" fill="url(#finegrid)"/></g>
+  <g fill="#0F172A">
+    <text x="33" y="49" font-size="30" font-weight="750" letter-spacing="-0.5">Thế pin Zn–Cu giảm khi Q tăng</text>
+    <text x="33" y="81" font-size="21" font-weight="700" fill="#006558">E = 1,10 V − 0,02958 V × log₁₀Q</text>
+    <text x="687" y="81" text-anchor="end" font-size="18" fill="#415776">25 °C  ·  n = 2</text>
+    <text x="99" y="119" font-size="18" font-weight="700">E (V)</text>
+    <path d="M100 153H672M100 201H672M100 249H672M100 297H672" stroke="#c8d9e6" stroke-dasharray="4 5"/>
+    <path d="M100 128V321H672M144 321V327M254 321V327M364 321V327M474 321V327M584 321V327" fill="none" stroke="#526d90" stroke-width="2"/>
+    <g fill="#415776" font-size="17">
+      <g text-anchor="end">
+        <text x="90" y="159">1,16</text><text x="90" y="207">1,12</text><text x="90" y="255">1,08</text><text x="90" y="303">1,04</text>
+      </g>
+      <g text-anchor="middle">
+        <text x="144" y="350">−2</text><text x="254" y="350">−1</text><text x="364" y="350">0</text><text x="474" y="350">1</text><text x="584" y="350">2</text>
+      </g>
+      <text x="671" y="380" text-anchor="end" font-weight="700">log₁₀Q (không thứ nguyên)</text>
+    </g>
+    <path d="M364 225V321M474 260.496V321" stroke="#789ca7" stroke-dasharray="5 4"/>
+    <path d="M144 154.008L584 295.992" stroke="#08786a" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="364" cy="225" r="6" fill="#08786a" stroke="#fff" stroke-width="2"/>
+    <circle cx="474" cy="260.496" r="7" fill="#5146ab" stroke="#fff" stroke-width="2"/>
+    <g font-size="17" font-weight="750">
+      <text x="375" y="214" fill="#006558">Q = 1: 1,10 V</text>
+      <text x="486" y="251" fill="#493a9b">Q = 10: ≈ 1,07 V</text>
+    </g>
+    <path d="M33 395H687" stroke="#c8d9e6"/>
+    <text x="360" y="424" text-anchor="middle" font-size="18" fill="#415776">Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)  ·  Q = a(Zn²⁺)/a(Cu²⁺)</text>
+  </g>
+</svg>

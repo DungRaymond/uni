@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 645" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Từ mao mạch đến bạch huyết</title>
+  <desc id="desc">Áp lực thủy tĩnh mao mạch thúc đẩy lọc nước và chất tan nhỏ ra mô kẽ, còn áp lực keo huyết tương chống lọc. Hàng rào mao mạch hạn chế protein đi qua, tùy mô. Mao mạch bạch huyết thu dịch và protein từ mô kẽ rồi đưa về tuần hoàn tĩnh mạch.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="filter" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#6D28D9"/></marker>
+    <marker id="drain" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#0F766E"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="645" rx="29"/></clipPath></defs>
+  <rect width="720" height="645" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="645" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="645" rx="29" fill="url(#finegrid)"/></g>
+  <text x="48" y="54" fill="#6D28D9" font-size="18" font-weight="700">TRAO ĐỔI DỊCH</text>
+  <text x="48" y="102" fill="#0F172A" font-size="38" font-weight="700" letter-spacing="-0.5">Từ mao mạch đến bạch huyết</text>
+  <rect x="48" y="130" width="624" height="468" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <rect x="70" y="159" width="580" height="87" rx="27" fill="#faeaf0" stroke="#a85870" stroke-width="2"/>
+  <path d="M99 245H619" fill="none" stroke="#a85870" stroke-width="4" stroke-dasharray="19 5"/>
+  <text x="95" y="195" fill="#71334d" font-size="23" font-weight="700">Mao mạch máu</text>
+  <text x="95" y="222" fill="#71334d" font-size="18">Huyết tương</text>
+  <g fill="#a85870">
+    <path d="M351 211L359 216V226L351 231 343 226V216Z"/>
+    <path d="M389 187L397 192V202L389 207 381 202V192Z"/>
+    <path d="M433 211L441 216V226L433 231 425 226V216Z"/>
+  </g>
+  <text x="464" y="206" fill="#71334d" font-size="19">Protein huyết tương</text>
+  <path d="M355 250V318" fill="none" stroke="#6D28D9" stroke-width="4" marker-end="url(#filter)"/>
+  <text x="93" y="284" fill="#4C1D95" font-size="20" font-weight="700">Lọc ra mô kẽ</text>
+  <text x="93" y="310" fill="#475569" font-size="18">Nước và chất tan nhỏ</text>
+  <text x="401" y="284" fill="#71334d" font-size="20" font-weight="700">Thành mao mạch</text>
+  <text x="401" y="310" fill="#475569" font-size="18">Hạn chế protein qua (tùy mô)</text>
+
+  <rect x="70" y="331" width="580" height="81" rx="17" fill="#f4eefc"/>
+  <text x="94" y="364" fill="#0F172A" font-size="23" font-weight="700">Mô kẽ</text>
+  <text x="94" y="391" fill="#475569" font-size="18">Dịch kẽ, có protein thoát mạch</text>
+  <text x="401" y="444" fill="#0F766E" font-size="19" font-weight="700">Thu dịch và protein</text>
+  <path d="M387 471H621V526H376Q348 526 348 499Q348 477 365 472" fill="#e6f5f2" stroke="#55a397" stroke-width="2" stroke-linecap="round"/>
+  <path d="M376 385V500H637" fill="none" stroke="#0F766E" stroke-width="4" stroke-dasharray="7 5" stroke-linejoin="round" marker-end="url(#drain)"/>
+  <text x="73" y="504" fill="#0F766E" font-size="21" font-weight="700">Mao mạch bạch huyết</text>
+  <text x="401" y="566" fill="#0F766E" font-size="19" font-weight="700">Về tuần hoàn tĩnh mạch</text>
+  <text x="360" y="626" fill="#475569" font-size="18" text-anchor="middle">Áp lực thủy tĩnh thúc đẩy lọc; áp lực keo huyết tương chống lọc.</text>
+</svg>

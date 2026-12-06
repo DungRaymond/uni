@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+  <title>Cùng anion Cl⁻, Mg²⁺ gây phân cực mạnh hơn Na⁺</title>
+  <rect width="640" height="380" rx="22" fill="#eff5ff"/>
+  <text x="320" y="54" font-size="32" font-weight="700" fill="#18375d" letter-spacing="-0.5">Đổi cation, giữ nguyên Cl⁻</text>
+  <rect x="22" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <rect x="330" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <g fill="#18375d" font-size="24" font-weight="700"><text x="166" y="122">Na⁺ và Cl⁻</text><text x="474" y="122">Mg²⁺ và Cl⁻</text></g>
+  <g fill="#d3f5ed" stroke="#45a99a" stroke-width="2"><circle cx="217" cy="218" r="59"/><ellipse cx="507" cy="218" rx="78" ry="52"/></g>
+  <g stroke="#447f77" stroke-width="2" stroke-dasharray="5 5" fill="none"><circle cx="228" cy="218" r="59"/><circle cx="536" cy="218" r="59"/></g>
+  <g fill="#123d38"><circle cx="228" cy="218" r="7"/><circle cx="536" cy="218" r="7"/></g>
+  <g fill="#1E3A8A"><circle cx="104" cy="218" r="33"/><circle cx="412" cy="218" r="24"/></g>
+  <g fill="#fff" font-size="20" font-weight="700"><text x="104" y="225">Na⁺</text><text x="412" y="225">Mg²⁺</text></g>
+  <g fill="#18375d" font-size="24" font-weight="700"><text x="166" y="315">Kéo lệch ít hơn</text><text x="474" y="315">Kéo lệch nhiều hơn</text></g>
+</svg>

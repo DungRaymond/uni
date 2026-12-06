@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 566" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Oxy và vòng phản hồi EPO</title>
+  <desc id="desc">Khi thận nhận ít oxy, thận tăng tiết erythropoietin (EPO). EPO kích thích tủy xương tăng sinh hồng cầu; khả năng mang oxy tăng. Khi oxy tới thận cải thiện, kích thích tiết EPO giảm.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#6D28D9"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="566" rx="29"/></clipPath></defs>
+  <rect width="720" height="566" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="566" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="566" rx="29" fill="url(#finegrid)"/></g>
+  <text x="48" y="54" fill="#6D28D9" font-size="18" font-weight="700">ĐIỀU HÒA SINH HỒNG CẦU</text>
+  <text x="48" y="102" fill="#0F172A" font-size="38" font-weight="700" letter-spacing="-0.5">Oxy và vòng phản hồi EPO</text>
+  <rect x="48" y="130" width="624" height="389" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M268 213H468" stroke="#6D28D9" marker-end="url(#arrow)"/>
+    <path d="M546 300V339" stroke="#6D28D9" marker-end="url(#arrow)"/>
+    <path d="M468 388H268" stroke="#6D28D9" marker-end="url(#arrow)"/>
+    <path d="M180 344V305" stroke="#0F766E" stroke-dasharray="6 6"/>
+    <path d="M166 305H194" stroke="#0F766E"/>
+  </g>
+  <g text-anchor="middle">
+    <circle cx="180" cy="213" r="44" fill="#e6f5f2"/>
+    <text x="180" y="224" fill="#0F766E" font-size="31" font-weight="700">O₂ ↓</text>
+    <circle cx="546" cy="213" r="44" fill="#EDE9FE"/>
+    <path d="M556 190C541 179 523 194 523 212C523 229 534 237 544 232C551 228 546 220 551 215C556 209 567 202 556 190Z" fill="#a07bd5" stroke="#6D28D9" stroke-width="2"/>
+    <path d="M551 215Q543 218 544 228M551 215L569 217" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="546" cy="388" r="44" fill="#EDE9FE"/>
+    <path d="M526 374C521 363 508 369 512 379C513 383 516 385 520 386L552 400C553 408 564 414 569 407C571 404 571 401 569 398C574 394 571 386 565 385C561 384 558 386 555 388Z" fill="#fff" stroke="#6D28D9" stroke-width="2"/>
+    <path d="M530 383L550 392" stroke="#a74b69" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="180" cy="388" r="44" fill="#faeaf0"/>
+    <g fill="#be526c" stroke="#93354d" stroke-width="2">
+      <ellipse cx="161" cy="385" rx="15" ry="9" transform="rotate(-27 161 385)"/>
+      <ellipse cx="182" cy="402" rx="16" ry="9" transform="rotate(18 182 402)"/>
+      <ellipse cx="198" cy="377" rx="16" ry="9" transform="rotate(-15 198 377)"/>
+    </g>
+    <g fill="#0F172A" font-size="21" font-weight="700">
+      <text x="180" y="284">Oxy tới thận giảm</text>
+      <text x="546" y="284">Thận tăng tiết EPO</text>
+      <text x="546" y="460">Tủy tăng sinh hồng cầu</text>
+      <text x="180" y="460">Tăng khả năng mang oxy</text>
+    </g>
+    <text x="361" y="311" fill="#0F766E" font-size="20" font-weight="700">Phản hồi âm</text>
+    <text x="361" y="338" fill="#475569" font-size="18">Oxy tới thận cải thiện,</text>
+    <text x="361" y="361" fill="#475569" font-size="18">kích thích tiết EPO giảm.</text>
+  </g>
+  <text x="360" y="546" fill="#475569" font-size="18" text-anchor="middle">EPO = erythropoietin; đáp ứng sinh hồng cầu cần thời gian.</text>
+</svg>

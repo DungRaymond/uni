@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="426" viewBox="0 0 720 426" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Màng bán thấm và áp suất chặn dòng nước</title>
+  <desc id="desc">Màng cho nước đi qua nhưng giữ chất tan. Khi áp suất hai bên bằng nhau, dòng nước thuần hướng từ nước tinh khiết sang dung dịch. Đặt áp suất dư π lên dung dịch thì dòng thuần bằng 0. Với dung dịch loãng gần lý tưởng, π ≈ iCRT; C tính bằng mol/L, T bằng K và π bằng kPa nếu dùng R = 8,314 L·kPa/(mol·K).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient>
+    <linearGradient id="water" x2="100%" y2="0%"><stop stop-color="#e0f2fe"/><stop offset="1" stop-color="#a9e1e4"/></linearGradient>
+    <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#005f86"/></marker>
+    <marker id="load" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#653b99"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="426" rx="24"/></clipPath></defs>
+  <rect width="720" height="426" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="426" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="426" rx="24" fill="url(#finegrid)"/></g>
+  <g fill="#0F172A" text-anchor="middle">
+    <text x="360" y="50" font-size="30" font-weight="750" letter-spacing="-0.5">Nước qua màng, chất tan ở lại</text>
+    <text x="192" y="112" font-size="22" font-weight="700">Nước tinh khiết</text>
+    <text x="530" y="89" font-size="17" font-weight="700" fill="#653b99">Đặt áp suất dư π để chặn dòng</text>
+    <path d="M530 101V132" stroke="#653b99" stroke-width="4" marker-end="url(#load)"/>
+    <rect x="41" y="140" width="638" height="178" rx="17" fill="url(#water)" stroke="#5d92a9" stroke-width="2"/>
+    <path d="M360 141V317" stroke="#29678a" stroke-width="10" stroke-dasharray="8 6"/>
+    <text x="530" y="173" font-size="22" font-weight="700">Dung dịch</text>
+    <g fill="#653b99" stroke="#fff" stroke-width="1.5">
+      <circle cx="417" cy="193" r="8"/><circle cx="465" cy="197" r="8"/><circle cx="592" cy="192" r="8"/><circle cx="633" cy="216" r="8"/>
+      <circle cx="415" cy="280" r="8"/><circle cx="475" cy="296" r="8"/><circle cx="525" cy="274" r="8"/><circle cx="630" cy="265" r="8"/>
+    </g>
+    <text x="564" y="303" font-size="16" fill="#4e2f79">Chất tan</text>
+    <path d="M211 242H494" stroke="#f5fdff" stroke-width="9"/>
+    <path d="M211 242H489" stroke="#005f86" stroke-width="4" marker-end="url(#flow)"/>
+    <text x="184" y="211" font-size="17" font-weight="700" fill="#005f86">Khi áp suất bằng nhau:</text>
+    <text x="184" y="234" font-size="18" font-weight="700" fill="#005f86">dòng nước thuần</text>
+    <text x="360" y="343" font-size="17" font-weight="700" fill="#29678a">Màng bán thấm</text>
+    <text x="360" y="381" font-size="27" font-weight="750">π ≈ iCRT</text>
+    <text x="360" y="408" font-size="17" fill="#3b5574">Dung dịch loãng gần lý tưởng  ·  i: hệ số van ’t Hoff</text>
+  </g>
+</svg>

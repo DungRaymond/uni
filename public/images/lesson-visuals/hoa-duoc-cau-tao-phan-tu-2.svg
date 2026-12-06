@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 373" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">O₂: hai electron độc thân trong hai orbital π*</title>
+  <desc id="desc">Trong sơ đồ orbital hóa trị của O₂, hai orbital π* cùng mức năng lượng mỗi orbital có một electron. Chúng giải thích tính thuận từ; bậc liên kết là (8 − 4)/2 = 2.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="373" rx="28"/></clipPath></defs>
+  <rect width="720" height="373" rx="28" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="373" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="373" rx="28" fill="url(#finegrid)"/></g>
+  <text x="29" y="39" font-size="29" font-weight="700" fill="#0F172A">O₂ · Sơ đồ orbital phân tử hóa trị</text>
+  <rect x="24" y="56" width="433" height="294" rx="19" fill="#fff" stroke="#ccdedb" filter="url(#softsh)"/>
+  <path d="M61 321V95m-7 11 7-11 7 11" fill="none" stroke="#496475" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="204" transform="rotate(-90 50 204)" text-anchor="middle" font-size="16" fill="#475569">Năng lượng tăng</text>
+  <g text-anchor="middle" font-size="18" fill="#243e55" font-weight="700">
+    <text x="112" y="97">σ* 2p</text><text x="112" y="141">π* 2p</text><text x="112" y="185">π 2p</text>
+    <text x="112" y="229">σ 2p</text><text x="112" y="273">σ* 2s</text><text x="112" y="317">σ 2s</text>
+  </g>
+  <rect x="149" y="114" width="288" height="38" rx="12" fill="#D1FAE5"/>
+  <g fill="none" stroke="#718697" stroke-width="2.5" stroke-linecap="round">
+    <path d="M243 102h83M173 146h83m58 0h83M173 190h83m58 0h83M243 234h83m-83 44h83m-83 44h83"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI Symbol, Arial, sans-serif" font-size="25" fill="#126b57">
+    <text x="215" y="144">↑</text><text x="355" y="144">↑</text><text x="215" y="188">↑↓</text><text x="355" y="188">↑↓</text>
+    <text x="285" y="232">↑↓</text><text x="285" y="276">↑↓</text><text x="285" y="320">↑↓</text>
+  </g>
+  <rect x="473" y="56" width="223" height="294" rx="19" fill="#103e3a"/>
+  <g font-size="20" fill="#d5f6ed"><text x="496" y="103">2 orbital π* đồng mức</text><text x="496" y="165">2 electron độc thân</text><text x="496" y="227">O₂ thuận từ</text><text x="496" y="303">Bậc liên kết = 2</text></g>
+  <path d="M492 125h181m-181 62h181m-181 74h181" fill="none" stroke="#577e78"/>
+</svg>

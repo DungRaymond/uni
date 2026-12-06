@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+  <title>Đám mây electron biến dạng khi cation đến gần</title>
+  <defs>
+    <radialGradient id="cloud"><stop stop-color="#94e6d3"/><stop offset="1" stop-color="#d3f5ed"/></radialGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" viewBox="0 0 8 6"><path d="M0 0 8 3 0 6Z" fill="#0d675c"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="640" height="380" rx="28"/></clipPath></defs>
+  <rect width="640" height="380" rx="22" fill="#f0faf7"/>
+  <text x="320" y="54" font-size="32" font-weight="700" fill="#153f3b" letter-spacing="-0.5">Đám mây electron bị kéo lệch</text>
+  <rect x="22" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <rect x="330" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <g fill="#153f3b" font-size="24" font-weight="700"><text x="166" y="122">Anion ở xa cation</text><text x="474" y="122">Cation đến gần</text></g>
+  <circle cx="166" cy="216" r="67" fill="url(#cloud)" stroke="#45a99a" stroke-width="2"/>
+  <circle cx="166" cy="216" r="8" fill="#123d38"/>
+  <ellipse cx="490" cy="216" rx="82" ry="58" fill="url(#cloud)" stroke="#45a99a" stroke-width="2"/>
+  <circle cx="516" cy="216" r="8" fill="#123d38"/>
+  <circle cx="370" cy="216" r="23" fill="#1E3A8A"/><text x="370" y="225" fill="#fff" font-size="29" font-weight="700">+</text>
+  <path d="M504 242H458" stroke="#0d675c" stroke-width="4" marker-end="url(#arrow)"/>
+  <g fill="#32514e" font-size="23"><text x="166" y="321">Đám mây đối xứng</text><text x="474" y="321">Electron lệch về phía +</text></g>
+</svg>

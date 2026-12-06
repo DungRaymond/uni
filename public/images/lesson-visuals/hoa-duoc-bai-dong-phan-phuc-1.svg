@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">MA₂B₂ vuông phẳng: cis và trans</title>
+  <desc id="desc">Cố định phối tử A ở phía trên. Cis đặt A thứ hai bên trái, hai liên kết M–A tạo góc 90 độ. Trans đặt A thứ hai phía dưới, hai liên kết M–A tạo góc 180 độ.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="452" rx="28"/></clipPath></defs>
+  <rect width="720" height="452" rx="28" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="452" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="452" rx="28" fill="url(#finegrid)"/></g>
+  <text x="28" y="48" font-size="32" font-weight="700" fill="#0F172A" letter-spacing="-0.5">Cùng công thức, khác vị trí phối tử</text>
+  <rect x="23" y="70" width="327" height="325" rx="21" fill="#fff" stroke="#cde2dc" filter="url(#softsh)"/>
+  <rect x="370" y="70" width="327" height="325" rx="21" fill="#fff" stroke="#cde2dc" filter="url(#softsh)"/>
+  <g font-size="26" text-anchor="middle" fill="#0F172A" font-weight="700"><text x="187" y="110">cis</text><text x="533" y="110">trans</text></g>
+  <g fill="none" stroke="#7b8da0" stroke-width="4" stroke-linecap="round"><path d="M104 230h166M187 147v166M450 230h166M533 147v166"/></g>
+  <g fill="none" stroke="#0e7a6a" stroke-width="3"><path d="M148 230a39 39 0 0 1 39-39"/><path d="M533 191a39 39 0 0 1 0 78"/></g>
+  <g fill="#0e7a6a"><circle cx="187" cy="147" r="22"/><circle cx="104" cy="230" r="22"/><circle cx="533" cy="147" r="22"/><circle cx="533" cy="313" r="22"/></g>
+  <g fill="#52428c"><circle cx="270" cy="230" r="22"/><circle cx="187" cy="313" r="22"/><circle cx="450" cy="230" r="22"/><circle cx="616" cy="230" r="22"/></g>
+  <g fill="#0F172A"><circle cx="187" cy="230" r="20"/><circle cx="533" cy="230" r="20"/></g>
+  <g fill="#fff" font-size="23" font-weight="700" text-anchor="middle"><text x="187" y="155">A</text><text x="104" y="238">A</text><text x="270" y="238">B</text><text x="187" y="321">B</text><text x="187" y="238">M</text><text x="533" y="155">A</text><text x="533" y="321">A</text><text x="450" y="238">B</text><text x="616" y="238">B</text><text x="533" y="238">M</text></g>
+  <g font-size="23" text-anchor="middle" font-weight="700" fill="#0b6557"><text x="187" y="371">A kề A · 90°</text><text x="533" y="371">A đối diện A · 180°</text></g>
+  <text x="360" y="429" text-anchor="middle" fill="#40546a" font-size="22">Xoay hình không đổi góc A–M–A.</text>
+</svg>

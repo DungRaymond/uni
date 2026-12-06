@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Phản ứng 2 A → B: chuẩn hóa tốc độ theo hệ số</title>
+  <desc id="desc">Ba ảnh chụp theo thứ tự thời gian có số hạt (A, B) lần lượt là (6, 0), (4, 1), (2, 2). Mỗi hai A mất đi tạo một B. Ở thể tích không đổi, v = −½ d[A]/dt = d[B]/dt, tính bằng mol/(L·s).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient>
+    <g id="a"><circle r="15" fill="#087986"/><text y="6" fill="#fff" font-size="16" font-weight="750">A</text></g>
+    <g id="b"><rect x="-15" y="-15" width="30" height="30" rx="6" fill="#5948a9"/><text y="6" fill="#fff" font-size="16" font-weight="750">B</text></g>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="368" rx="24"/></clipPath></defs>
+  <rect width="720" height="368" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="368" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="368" rx="24" fill="url(#finegrid)"/></g>
+  <g text-anchor="middle" fill="#0F172A">
+    <text x="360" y="49" font-size="31" font-weight="750" letter-spacing="-0.5">2 A → B: mất 2 A, tạo 1 B</text>
+    <text x="360" y="81" font-size="18" fill="#3b5574">Số hạt minh họa trong cùng một thể tích</text>
+    <path d="M52 110H666" stroke="#829ab2" stroke-width="2"/>
+    <path d="M667 103l14 7-14 7Z" fill="#526e8a"/>
+    <text x="660" y="100" text-anchor="end" font-size="16" fill="#3b5574">Thời gian</text>
+    <g fill="#fff" stroke="#bed4e0" stroke-width="2">
+      <rect x="36" y="132" width="184" height="132" rx="16"/>
+      <rect x="268" y="132" width="184" height="132" rx="16"/>
+      <rect x="500" y="132" width="184" height="132" rx="16"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="128" y="158">t₀</text><text x="360" y="158">t₁</text><text x="592" y="158">t₂</text>
+    </g>
+    <use href="#a" x="82" y="191"/><use href="#a" x="128" y="191"/><use href="#a" x="174" y="191"/>
+    <use href="#a" x="82" y="234"/><use href="#a" x="128" y="234"/><use href="#a" x="174" y="234"/>
+    <use href="#a" x="314" y="191"/><use href="#a" x="360" y="191"/><use href="#a" x="406" y="191"/>
+    <use href="#a" x="314" y="234"/><use href="#b" x="406" y="234"/>
+    <use href="#a" x="546" y="191"/><use href="#a" x="592" y="191"/>
+    <use href="#b" x="592" y="234"/><use href="#b" x="638" y="234"/>
+    <text x="360" y="311" font-size="26" font-weight="750">v = −½ d[A]/dt = d[B]/dt</text>
+    <text x="360" y="341" font-size="18" fill="#3b5574">Chia tốc độ mất A cho 2  ·  Đơn vị v: mol/(L·s)</text>
+  </g>
+</svg>

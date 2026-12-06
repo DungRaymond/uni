@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 599" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Khi chất tải gần bão hòa</title>
+  <desc id="desc">Khi tăng nồng độ chất ở phía nguồn và giữ nồng độ phía nhận thấp, thông lượng qua chất tải tiến gần mức bão hòa; qua lipid, thông lượng tăng tuyến tính nếu tính thấm không đổi. Mỗi đường chia cho thông lượng của chính nó ở mép phải; không so độ lớn giữa hai cơ chế.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="599" rx="29"/></clipPath></defs>
+  <rect width="720" height="599" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="599" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="599" rx="29" fill="url(#finegrid)"/></g>
+  <rect x="48" y="27" width="221" height="35" rx="17" fill="url(#chipGrad)"/>
+  <text x="65" y="51" fill="#FFFFFF" font-size="18" font-weight="700">ĐỒ THỊ MINH HỌA</text>
+  <text x="48" y="107" fill="#0F172A" font-size="37" font-weight="700" letter-spacing="-0.5">Khi chất tải gần bão hòa</text>
+  <rect x="48" y="137" width="624" height="339" rx="22" fill="#fff" stroke="#d5e2ee" filter="url(#softsh)"/>
+  <text x="73" y="174" fill="#0F172A" font-size="22" font-weight="700">Thông lượng chuẩn hóa (không đơn vị)</text>
+  <path d="M125 205H641M125 252H641M125 299H641M125 346H641" stroke="#e1eaf2" fill="none"/>
+  <path d="M125 204V393H642" stroke="#667c96" stroke-width="2" fill="none"/>
+  <g fill="#475569" font-size="18" text-anchor="end">
+    <text x="114" y="212">1</text><text x="114" y="306">0,5</text><text x="114" y="400">0</text>
+  </g>
+  <path d="M125 393C161 296 202 262 253 240S424 209 641 205" fill="none" stroke="#6D28D9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M125 393L641 205" fill="none" stroke="#0F766E" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <text x="383" y="430" fill="#0F172A" font-size="22" font-weight="700" text-anchor="middle">Chênh lệch nồng độ qua màng (ΔC)</text>
+  <text x="383" y="456" fill="#475569" font-size="18" text-anchor="middle">ΔC = nồng độ nguồn − nồng độ phía nhận (giữ thấp)</text>
+  <g fill="#0F172A" font-size="20" font-weight="700">
+    <path d="M67 506H100" stroke="#6D28D9" stroke-width="5" stroke-linecap="round"/>
+    <text x="110" y="513">Qua chất tải</text>
+    <path d="M374 506H407" stroke="#0F766E" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+    <text x="417" y="513">Qua lớp lipid</text>
+  </g>
+  <g fill="#475569" font-size="19">
+    <text x="67" y="539">Chuẩn hóa riêng</text><text x="374" y="539">Chuẩn hóa riêng</text>
+  </g>
+  <text x="360" y="574" fill="#4C1D95" font-size="19" text-anchor="middle">Mỗi đường có mốc 1 riêng ở mép phải; chỉ so hình dạng.</text>
+</svg>

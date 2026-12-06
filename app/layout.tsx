@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 
 const mathjaxConfig = `
 window.MathJax = {
+  startup: { typeset: false },
   tex: { inlineMath: [['$', '$'], ['\\\\(', '\\\\)']], displayMath: [['$$', '$$'], ['\\\\[', '\\\\]']] },
   chtml: { displayAlign: 'left', displayIndent: '0' },
   svg: { fontCache: 'global', displayAlign: 'left', displayIndent: '0' },

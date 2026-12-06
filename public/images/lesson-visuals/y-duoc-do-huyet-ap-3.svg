@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 618" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Tiếng Korotkoff khi xả băng quấn</title>
+  <desc id="desc">Đồ thị định tính: áp lực băng quấn giảm và cắt hai mốc áp suất động mạch. Khi xuống tới mốc tâm thu, tiếng Korotkoff xuất hiện; khi xuống tới mốc tâm trương, tiếng biến mất. Dấu sóng chỉ các nhịp có tiếng, không biểu thị biên độ âm hay số đo thực.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#667c96"/></marker>
+    <path id="beat" d="M-11 0H-5L-2-8 1 10 4-4 6 0H11"/>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="618" rx="29"/></clipPath></defs>
+  <rect width="720" height="618" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="618" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="618" rx="29" fill="url(#finegrid)"/></g>
+  <text x="48" y="54" fill="#6D28D9" font-size="18" font-weight="700">PHƯƠNG PHÁP NGHE</text>
+  <text x="48" y="102" fill="#0F172A" font-size="35" font-weight="700" letter-spacing="-0.5">Tiếng Korotkoff khi xả băng quấn</text>
+  <rect x="48" y="131" width="624" height="423" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <rect x="235" y="180" width="259" height="246" fill="#e6f5f2"/>
+  <path d="M235 180V449M494 180V449" fill="none" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M94 235H632M94 317H632" fill="none" stroke="#71839a" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <g fill="none" stroke="#667c96" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M94 363V183"/><path d="M94 363H633"/>
+  </g>
+  <path d="M104 193L235 235 494 317 624 358" fill="none" stroke="#6D28D9" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#6D28D9" stroke-width="3">
+    <circle cx="235" cy="235" r="6"/><circle cx="494" cy="317" r="6"/>
+  </g>
+  <g font-weight="700" font-size="19">
+    <text x="79" y="163" fill="#0F172A">Áp suất</text>
+    <text x="272" y="201" fill="#6D28D9">Áp lực băng quấn giảm</text>
+    <text x="625" y="226" fill="#475569" text-anchor="end">Tâm thu</text>
+    <text x="625" y="307" fill="#475569" text-anchor="end">Tâm trương</text>
+    <text x="631" y="390" fill="#475569" text-anchor="end">Thời gian xả</text>
+  </g>
+  <path d="M94 425H632" fill="none" stroke="#acc8c4" stroke-width="2"/>
+  <g fill="none" stroke="#0F766E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#beat" x="235" y="425"/><use href="#beat" x="280" y="425"/><use href="#beat" x="325" y="425"/>
+    <use href="#beat" x="370" y="425"/><use href="#beat" x="415" y="425"/><use href="#beat" x="460" y="425"/>
+  </g>
+  <g font-size="18" text-anchor="middle">
+    <text x="159" y="415" fill="#475569">Không tiếng</text><text x="557" y="415" fill="#475569">Không tiếng</text>
+    <text x="367" y="453" fill="#0F766E" font-weight="700">Có tiếng theo nhịp</text>
+  </g>
+  <g font-size="20" text-anchor="middle">
+    <text x="235" y="485" fill="#0F172A" font-weight="700">Tiếng đầu tiên</text>
+    <text x="235" y="515" fill="#475569">Mốc tâm thu</text>
+    <text x="494" y="485" fill="#0F172A" font-weight="700">Tiếng biến mất</text>
+    <text x="494" y="515" fill="#475569">Mốc tâm trương</text>
+  </g>
+  <text x="360" y="588" fill="#475569" font-size="18" text-anchor="middle">Minh họa định tính; dấu sóng không biểu thị cường độ âm.</text>
+</svg>

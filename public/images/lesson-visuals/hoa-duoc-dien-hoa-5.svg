@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="461" viewBox="0 0 720 461" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Pin Zn–Cu: electron qua tải, ion qua cầu muối</title>
+  <desc id="desc">Khi pin phát điện, Zn ở anode âm nhường 2 electron đi theo mạch ngoài qua tải đến cathode dương, nơi Cu²⁺ nhận 2 electron thành Cu. Trong cầu muối KNO₃, NO₃⁻ đi về ngăn Zn, K⁺ đi về ngăn Cu. Electron không đi qua cầu muối.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient>
+    <marker id="electron" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#28539c"/></marker>
+    <marker id="ion" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786a"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="461" rx="24"/></clipPath></defs>
+  <rect width="720" height="461" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="461" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="461" rx="24" fill="url(#finegrid)"/></g>
+  <g fill="#0F172A" text-anchor="middle">
+    <text x="360" y="50" font-size="30" font-weight="750" letter-spacing="-0.5">Pin Zn–Cu: hai đường dẫn điện</text>
+    <text x="360" y="90" font-size="19" font-weight="750" fill="#28539c">Electron qua mạch ngoài</text>
+    <path d="M122 215V126H315M405 126H598V215" fill="none" stroke="#28539c" stroke-width="4"/>
+    <path d="M174 126H280M442 126H548" stroke="#28539c" stroke-width="4" marker-end="url(#electron)"/>
+    <rect x="315" y="106" width="90" height="40" rx="8" fill="#fff" stroke="#28539c" stroke-width="2"/>
+    <text x="360" y="133" fill="#234b92" font-size="18" font-weight="750">Tải</text>
+    <text x="100" y="178" fill="#234b92" font-size="24" font-weight="750">−</text>
+    <text x="620" y="178" fill="#234b92" font-size="24" font-weight="750">+</text>
+    <path d="M53 256H293V331Q293 344 280 344H66Q53 344 53 331Z" fill="#d7eaf8"/>
+    <path d="M427 256H667V331Q667 344 654 344H440Q427 344 427 331Z" fill="#ceeef2"/>
+    <path d="M53 220V331Q53 344 66 344H280Q293 344 293 331V220M427 220V331Q427 344 440 344H654Q667 344 667 331V220" fill="none" stroke="#6690a5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M243 288V211Q243 184 270 184H450Q477 184 477 211V288" fill="none" stroke="#82c4b8" stroke-width="23"/>
+    <path d="M243 288V211Q243 184 270 184H450Q477 184 477 211V288" fill="none" stroke="#e1f7f1" stroke-width="17"/>
+    <path d="M341 184H270Q243 184 243 211V280M379 184H450Q477 184 477 211V280" fill="none" stroke="#08786a" stroke-width="3" marker-end="url(#ion)"/>
+    <text x="360" y="167" fill="#006356" font-size="17" font-weight="750">Cầu muối KNO₃</text>
+    <text x="289" y="218" fill="#006356" font-size="18" font-weight="750">NO₃⁻</text>
+    <text x="431" y="218" fill="#006356" font-size="18" font-weight="750">K⁺</text>
+    <rect x="108" y="209" width="28" height="104" rx="5" fill="#627893"/>
+    <rect x="584" y="209" width="28" height="104" rx="5" fill="#a95c32"/>
+    <text x="122" y="236" fill="#fff" font-size="17" font-weight="750">Zn</text>
+    <text x="598" y="236" fill="#fff" font-size="17" font-weight="750">Cu</text>
+    <text x="204" y="321" fill="#3b5574" font-size="21" font-weight="650">Zn²⁺(aq)</text>
+    <text x="516" y="321" fill="#3b5574" font-size="21" font-weight="650">Cu²⁺(aq)</text>
+    <g font-size="18" font-weight="700">
+      <text x="173" y="375">Anode (−): oxi hóa</text><text x="547" y="375">Cathode (+): khử</text>
+      <text x="173" y="403">Zn → Zn²⁺ + 2 e⁻</text><text x="547" y="403">Cu²⁺ + 2 e⁻ → Cu</text>
+    </g>
+    <text x="360" y="438" fill="#006356" font-size="17" font-weight="700">Qua cầu muối chỉ có ion di chuyển, không có electron.</text>
+  </g>
+</svg>

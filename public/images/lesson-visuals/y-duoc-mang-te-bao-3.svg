@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 606" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Đường đi của glucose qua biểu mô ruột</title>
+  <desc id="desc">Trên màng phía lòng ruột, SGLT1 đồng vận chuyển Na⁺ và glucose vào tế bào; Na⁺ đi xuôi gradient điện hóa. Trên màng đáy bên, GLUT2 cho glucose ra dịch kẽ theo gradient, còn bơm Na⁺/K⁺ dùng ATP để đưa ba Na⁺ ra và hai K⁺ vào.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="glucose" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#6D28D9"/></marker>
+    <marker id="ion" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#0F766E"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="606" rx="29"/></clipPath></defs>
+  <rect width="720" height="606" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="606" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="606" rx="29" fill="url(#finegrid)"/></g>
+  <text x="48" y="54" fill="#6D28D9" font-size="18" font-weight="700">VẬN CHUYỂN QUA MÀNG</text>
+  <text x="48" y="102" fill="#0F172A" font-size="34" font-weight="700" letter-spacing="-0.5">Đường đi của glucose qua biểu mô ruột</text>
+  <rect x="48" y="130" width="624" height="383" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <path d="M251 199H444Q485 199 485 240V456Q485 475 465 475H225Q209 475 209 457V242Q209 199 251 199Z" fill="#f4eefc" stroke="#9375bb" stroke-width="3"/>
+  <path d="M211 234H194Q184 234 184 242T194 250H209M209 257H194Q184 257 184 265T194 273H209M209 280H194Q184 280 184 288T194 296H209M209 348H194Q184 348 184 356T194 364H209M209 371H194Q184 371 184 379T194 387H209M209 394H194Q184 394 184 402T194 410H209M209 417H194Q184 417 184 425T194 433H209" fill="#f4eefc" stroke="#9375bb" stroke-width="2"/>
+  <g text-anchor="middle" fill="#0F172A" font-size="20" font-weight="700">
+    <text x="120" y="176">Lòng ruột</text><text x="347" y="176">Tế bào biểu mô ruột</text><text x="599" y="176">Dịch kẽ</text>
+  </g>
+  <g stroke-width="2">
+    <rect x="184" y="299" width="50" height="45" rx="13" fill="#e1d3f5" stroke="#9375bb"/>
+    <rect x="462" y="302" width="46" height="32" rx="11" fill="#e1d3f5" stroke="#9375bb"/>
+    <rect x="462" y="397" width="46" height="53" rx="13" fill="#d7f0ec" stroke="#63a89e"/>
+  </g>
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#6D28D9" marker-end="url(#glucose)">
+      <path d="M94 316H310"/><path d="M367 316H622"/>
+    </g>
+    <g stroke="#0F766E" stroke-dasharray="6 5" marker-end="url(#ion)">
+      <path d="M94 331H285"/><path d="M386 409H620"/><path d="M620 436H386"/>
+    </g>
+  </g>
+  <g font-size="18" font-weight="700" text-anchor="middle">
+    <text x="121" y="304" fill="#6D28D9">Glucose</text><text x="121" y="356" fill="#0F766E">Na⁺</text>
+    <text x="209" y="380" fill="#4C1D95">SGLT1</text>
+    <text x="485" y="286" fill="#4C1D95">GLUT2</text><text x="588" y="303" fill="#6D28D9">Glucose</text>
+    <text x="485" y="381" fill="#0F766E">Bơm Na⁺/K⁺</text>
+    <text x="588" y="398" fill="#0F766E">3 Na⁺</text><text x="588" y="461" fill="#0F766E">2 K⁺</text>
+    <text x="405" y="462" fill="#0F766E">Dùng ATP</text>
+  </g>
+  <g fill="#475569" font-size="17" text-anchor="middle">
+    <text x="209" y="499">Màng phía lòng ruột</text><text x="485" y="499">Màng đáy bên</text>
+  </g>
+  <text x="360" y="551" fill="#4C1D95" font-size="19" font-weight="700" text-anchor="middle">Na⁺ đi xuôi gradient điện hóa, kéo glucose vào.</text>
+  <text x="360" y="578" fill="#475569" font-size="19" text-anchor="middle">Glucose ra dịch kẽ xuôi gradient nồng độ.</text>
+</svg>

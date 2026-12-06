@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Dấu của ΔᵣG cho biết chiều tự diễn biến</title>
+  <desc id="desc">Ở nhiệt độ và áp suất không đổi, với hệ kín chỉ trao đổi công áp suất–thể tích, ΔᵣG âm ưu tiên chiều thuận, dương ưu tiên chiều nghịch và bằng 0 tại cân bằng. Xét ΔᵣG ở thành phần hiện có; ΔG = ΔH − TΔS.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="380" rx="24"/></clipPath></defs>
+  <rect width="720" height="380" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="380" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="380" rx="24" fill="url(#finegrid)"/></g>
+  <g text-anchor="middle" fill="#0F172A">
+    <text x="360" y="50" font-size="30" font-weight="750" letter-spacing="-0.5">Đọc chiều phản ứng từ dấu ΔᵣG</text>
+    <text x="360" y="98" font-size="28" font-weight="700">ΔG = ΔH − TΔS</text>
+    <text x="360" y="130" font-size="17" fill="#415776">Xét ΔᵣG tại thành phần hiện có, không thay bằng ΔᵣG°</text>
+    <path d="M53 211H360" stroke="#047669" stroke-width="8"/>
+    <path d="M360 211H667" stroke="#7d48a3" stroke-width="8"/>
+    <path d="M56 200L39 211l17 11ZM664 200l17 11-17 11Z" fill="#334767"/>
+    <path d="M360 194V229" stroke="#334767" stroke-width="3"/>
+    <circle cx="360" cy="211" r="8" fill="#fff" stroke="#334767" stroke-width="3"/>
+    <g font-size="22" font-weight="750">
+      <text x="167" y="185" fill="#036458">ΔᵣG &lt; 0</text>
+      <text x="360" y="185">ΔᵣG = 0</text>
+      <text x="553" y="185" fill="#6e348e">ΔᵣG &gt; 0</text>
+      <text x="167" y="271" fill="#036458">Chiều thuận</text>
+      <text x="360" y="271">Cân bằng</text>
+      <text x="553" y="271" fill="#6e348e">Chiều nghịch</text>
+    </g>
+    <path d="M36 301H684" stroke="#c4d6e2"/>
+    <text x="360" y="332" font-size="18" fill="#415776">Nhiệt độ và áp suất không đổi</text>
+    <text x="360" y="356" font-size="17" fill="#415776">Hệ kín, chỉ trao đổi công áp suất–thể tích</text>
+  </g>
+</svg>

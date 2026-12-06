@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Hai đường thẳng, hai phép đo: Raoult và Henry</title>
+  <desc id="desc">Ở nhiệt độ cố định, Raoult cho áp suất hơi riêng phần của dung môi trong dung dịch lỏng lý tưởng: p₁ = x₁p₁*. Với nước có p₁* = 3,2 kPa và x₁ = 0,95, p₁ = 3,04 kPa. Henry cho nồng độ khí hòa tan loãng ở cân bằng theo áp suất riêng phần khí: c = kₕp. Gấp đôi p thì c gấp đôi ở cùng nhiệt độ, dung môi và trong miền Henry.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="412" rx="24"/></clipPath></defs>
+  <rect width="720" height="412" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="412" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="412" rx="24" fill="url(#finegrid)"/></g>
+  <g fill="#0F172A">
+    <text x="34" y="49" font-size="30" font-weight="750" letter-spacing="-0.5">Raoult và Henry: đọc đúng trục</text>
+    <text x="34" y="78" font-size="17" fill="#415776">Nhiệt độ cố định; p là áp suất riêng phần, không phải áp suất tổng</text>
+    <path d="M360 100V378" stroke="#c6d9e4" stroke-width="2"/>
+    <g font-size="23" font-weight="750">
+      <text x="35" y="121" fill="#036458">Raoult: p₁ = x₁p₁*</text><text x="385" y="121" fill="#234b92">Henry: c = kₕp</text>
+    </g>
+    <g font-size="17" fill="#415776">
+      <text x="35" y="147">Dung môi trong dung dịch lý tưởng</text><text x="385" y="147">Khí hòa tan loãng ở cân bằng</text>
+      <text x="83" y="176">p₁ (kPa)</text><text x="433" y="176">c (mol/L)</text>
+    </g>
+    <g fill="none" stroke="#526d90" stroke-width="2">
+      <path d="M83 184V307H320"/><path d="M433 184V307H671"/>
+      <path d="M78 193H83M301 307V312M428 207H433M428 257H433M535 307V312M637 307V312"/>
+    </g>
+    <g fill="none" stroke="#a9bdcc" stroke-width="1.5" stroke-dasharray="4 4">
+      <path d="M83 193H301V307M290 199V307"/>
+      <path d="M433 207H637V307M433 257H535V307"/>
+    </g>
+    <path d="M83 307L301 193" stroke="#047669" stroke-width="4"/>
+    <circle cx="301" cy="193" r="5" fill="#f6fbfd" stroke="#047669" stroke-width="2"/>
+    <circle cx="290" cy="199" r="5" fill="#047669"/>
+    <path d="M433 307L662 195" stroke="#315ba7" stroke-width="4"/>
+    <g fill="#315ba7"><circle cx="535" cy="257" r="5"/><circle cx="637" cy="207" r="5"/></g>
+    <g font-size="16" fill="#415776">
+      <g text-anchor="end"><text x="74" y="199">3,2</text><text x="74" y="313">0</text><text x="424" y="212">2c₀</text><text x="424" y="262">c₀</text><text x="424" y="313">0</text></g>
+      <g text-anchor="middle"><text x="301" y="331">1</text><text x="535" y="331">p₀</text><text x="637" y="331">2p₀</text></g>
+      <text x="83" y="358">x₁ (phần mol dung môi)</text><text x="433" y="358">p (kPa)</text>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="35" y="389" fill="#036458">Ở x₁ = 0,95: p₁ = 3,04 kPa</text>
+      <text x="385" y="389" fill="#234b92">Gấp đôi p thì c gấp đôi</text>
+    </g>
+  </g>
+</svg>

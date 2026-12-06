@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 518" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Đọc cặp 118/76 mmHg trong ví dụ</title><desc id="desc">Hai số là đỉnh và đáy áp suất trong chu kỳ tim, không phải ngưỡng.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".16"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern>
+<linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="spineGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+<linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#6D28D9" stop-opacity=".5"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></linearGradient>
+<filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<clipPath id="cv"><rect width="720" height="518" rx="24"/></clipPath>
+<linearGradient id="hue0" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#6D28D9" stop-opacity=".72"/></linearGradient>
+<linearGradient id="hue1" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#DB2777"/><stop offset="1" stop-color="#DB2777" stop-opacity=".72"/></linearGradient>
+<linearGradient id="hue2" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0D9488"/><stop offset="1" stop-color="#0D9488" stop-opacity=".72"/></linearGradient>
+<linearGradient id="hue3" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#D97706"/><stop offset="1" stop-color="#D97706" stop-opacity=".72"/></linearGradient>
+<marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8 2 4Z" fill="#6D28D9"/></marker>
+</defs>
+<g clip-path="url(#cv)">
+<rect x="0" y="0" width="720" height="518" rx="24" fill="url(#bg)" stroke="none"/>
+<ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/>
+<ellipse cx="60" cy="518" rx="240" ry="150" fill="url(#glow)" opacity=".6"/>
+<rect x="0" y="0" width="720" height="518" rx="24" fill="url(#finegrid)" stroke="none"/>
+<rect x="0" y="0" width="720" height="5" rx="0" fill="url(#chipGrad)" stroke="none"/>
+</g>
+<rect x="48" y="30" width="111.8" height="30" rx="15" fill="url(#chipGrad)" stroke="none"/>
+<g transform="translate(61, 37)"><path d="M8 2v12M4 5l-2.5 4h5L4 5zm10 0l-2.5 4h5L14 5zM2 14h12" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="84" y="50" fill="#fff" font-size="13.5" font-weight="700" text-anchor="start" letter-spacing="1.1">SO SÁNH</text>
+<text x="672" y="50" fill="#94A3B8" font-size="13.5" font-weight="700" text-anchor="end" letter-spacing="1.4">Y – DƯỢC</text>
+<circle cx="580.4" cy="45" r="4" fill="#6D28D9" opacity="1"/><circle cx="566.4" cy="45" r="4" fill="#DB2777" opacity="0.55"/><circle cx="552.4" cy="45" r="4" fill="#0D9488" opacity="0.55"/>
+<text x="48" y="96" fill="#0F172A" font-size="34" font-weight="800" text-anchor="start">Đọc cặp 118/76 mmHg trong ví dụ</text>
+<rect x="48" y="116" width="624" height="1.5" rx="0.75" fill="url(#divGrad)" stroke="none"/>
+<g transform="translate(0, 142)"><clipPath id="panel0"><rect x="48" y="0" width="296" height="222" rx="18"/></clipPath><rect x="48" y="0" width="296" height="222" rx="18" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softsh)"/><g clip-path="url(#panel0)"><rect x="48" y="0" width="296" height="68" rx="0" fill="#EDE9FE" stroke="none"/><rect x="48" y="0" width="296" height="5" rx="0" fill="#6D28D9" stroke="none"/></g><circle cx="82" cy="36" r="15" fill="#6D28D9"/><text x="82" y="41.5" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">A</text><text x="108" y="44" fill="#4C1D95" font-size="24" font-weight="750" text-anchor="start">Tâm thu: 118 mmHg</text><text x="72" y="107" fill="#475569" font-size="23" font-weight="400" text-anchor="start">Số đứng trước, là áp</text><text x="72" y="137" fill="#475569" font-size="23" font-weight="400" text-anchor="start">suất cao nhất trong</text><text x="72" y="167" fill="#475569" font-size="23" font-weight="400" text-anchor="start">chu kỳ tim.</text><clipPath id="panel1"><rect x="376" y="0" width="296" height="222" rx="18"/></clipPath><rect x="376" y="0" width="296" height="222" rx="18" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softsh)"/><g clip-path="url(#panel1)"><rect x="376" y="0" width="296" height="94" rx="0" fill="#FCE7F3" stroke="none"/><rect x="376" y="0" width="296" height="5" rx="0" fill="#DB2777" stroke="none"/></g><circle cx="410" cy="49" r="15" fill="#DB2777"/><text x="410" y="54.5" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">B</text><text x="436" y="42.5" fill="#9D174D" font-size="24" font-weight="750" text-anchor="start">Tâm trương: 76</text><text x="436" y="71.5" fill="#9D174D" font-size="24" font-weight="750" text-anchor="start">mmHg</text><text x="400" y="133" fill="#475569" font-size="23" font-weight="400" text-anchor="start">Số đứng sau, là áp</text><text x="400" y="163" fill="#475569" font-size="23" font-weight="400" text-anchor="start">suất thấp nhất trong</text><text x="400" y="193" fill="#475569" font-size="23" font-weight="400" text-anchor="start">chu kỳ tim.</text><circle cx="360" cy="111" r="17" fill="#fff" stroke="#E2E8F0" stroke-width="1.5" filter="url(#softsh)"/><text x="360" y="115.5" fill="#94A3B8" font-size="12" font-weight="800" text-anchor="middle" letter-spacing=".5">VS</text></g>
+<rect x="48" y="390" width="624" height="98" rx="14" fill="#EDE9FE" stroke="none"/>
+<rect x="48" y="390" width="4" height="98" rx="2" fill="url(#spineGrad)" stroke="none"/>
+<text x="70" y="416" fill="#4C1D95" font-size="12" font-weight="800" text-anchor="start" letter-spacing="1.3">GHI NHỚ</text>
+<text x="70" y="438" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Hai số là đỉnh và đáy áp suất trong chu kỳ tim, không phải</text><text x="70" y="464" fill="#475569" font-size="20" font-weight="400" text-anchor="start">ngưỡng.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 633" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Xung lan dọc sợi trục</title>
+  <desc id="desc">Ở sợi không myelin, dòng điện cục bộ đưa màng kế cận tới ngưỡng và xung được tái tạo liên tiếp. Ở sợi có myelin, dòng điện lan thụ động dưới bao, còn điện thế hoạt động được tái tạo ở các eo Ranvier.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#F5F3FF"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE9FE"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#0F766E"/></marker>
+    <path id="spike" d="M-19 0H-6L0-28 6 6 12 0H19"/>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#8B5CF6" stop-opacity=".15"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6D28D9" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="633" rx="29"/></clipPath></defs>
+  <rect width="720" height="633" rx="29" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="633" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="633" rx="29" fill="url(#finegrid)"/></g>
+  <text x="48" y="54" fill="#6D28D9" font-size="18" font-weight="700">DẪN TRUYỀN THẦN KINH</text>
+  <text x="48" y="102" fill="#0F172A" font-size="38" font-weight="700" letter-spacing="-0.5">Xung lan dọc sợi trục</text>
+  <rect x="48" y="130" width="624" height="193" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <text x="70" y="167" fill="#0F172A" font-size="25" font-weight="700">Sợi không myelin</text>
+  <rect x="74" y="227" width="572" height="41" rx="20" fill="#f4eefc" stroke="#9375bb" stroke-width="2"/>
+  <g fill="none" stroke="#6D28D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#spike" x="152" y="218"/><use href="#spike" x="290" y="218"/>
+    <use href="#spike" x="428" y="218"/><use href="#spike" x="566" y="218"/>
+  </g>
+  <g fill="none" stroke="#0F766E" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)">
+    <path d="M157 248H283"/><path d="M295 248H421"/><path d="M433 248H559"/>
+  </g>
+  <text x="70" y="301" fill="#475569" font-size="21">Xung được tái tạo liên tiếp ở các vùng màng kế cận.</text>
+
+  <rect x="48" y="345" width="624" height="205" rx="22" fill="#fff" stroke="#d8e2ed" filter="url(#softsh)"/>
+  <text x="70" y="382" fill="#0F172A" font-size="25" font-weight="700">Sợi có myelin</text>
+  <rect x="74" y="440" width="572" height="27" rx="13" fill="#f4eefc" stroke="#9375bb" stroke-width="2"/>
+  <g fill="#dfd0f6" stroke="#9375bb" stroke-width="2">
+    <rect x="74" y="426" width="74" height="55" rx="16"/>
+    <rect x="183" y="426" width="354" height="55" rx="16"/>
+    <rect x="572" y="426" width="74" height="55" rx="16"/>
+  </g>
+  <text x="360" y="413" fill="#4C1D95" font-size="19" font-weight="700" text-anchor="middle">Bao myelin</text>
+  <g fill="none" stroke="#6D28D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#spike" x="165" y="429"/><use href="#spike" x="555" y="429"/>
+  </g>
+  <path d="M166 453H552" fill="none" stroke="#0F766E" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <g stroke="#9375bb" stroke-width="2"><path d="M165 469V493"/><path d="M555 469V493"/></g>
+  <g fill="#4C1D95" font-size="19" text-anchor="middle">
+    <text x="165" y="521">Eo Ranvier</text><text x="555" y="521">Eo Ranvier</text>
+  </g>
+  <g font-size="19" font-weight="700">
+    <use href="#spike" transform="translate(68 598) scale(.64)" fill="none" stroke="#6D28D9" stroke-width="5" stroke-linejoin="round"/>
+    <text x="93" y="603" fill="#4C1D95">Xung được tái tạo</text>
+    <path d="M324 596H366" fill="none" stroke="#0F766E" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <text x="380" y="603" fill="#0F766E">Dòng cục bộ lan thụ động</text>
+  </g>
+</svg>

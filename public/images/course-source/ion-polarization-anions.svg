@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+  <title>Cùng cation Li⁺, anion I⁻ dễ biến dạng hơn F⁻</title>
+  <rect width="640" height="380" rx="22" fill="#F5F3FF"/>
+  <text x="320" y="54" font-size="32" font-weight="700" fill="#4C1D95" letter-spacing="-0.5">Đổi anion, giữ nguyên Li⁺</text>
+  <rect x="22" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <rect x="330" y="83" width="288" height="263" rx="20" fill="#fff" filter="url(#softsh)"/>
+  <g fill="#4C1D95" font-size="24" font-weight="700"><text x="166" y="122">Li⁺ và F⁻</text><text x="474" y="122">Li⁺ và I⁻</text></g>
+  <g fill="#EDE9FE" stroke="#8B5CF6" stroke-width="2"><ellipse cx="214" cy="218" rx="44" ry="42"/><ellipse cx="503" cy="218" rx="90" ry="62"/></g>
+  <g stroke="#7C3AED" stroke-width="2" stroke-dasharray="5 5" fill="none"><circle cx="221" cy="218" r="42"/><circle cx="532" cy="218" r="61"/></g>
+  <g fill="#4C1D95"><circle cx="221" cy="218" r="7"/><circle cx="532" cy="218" r="7"/></g>
+  <g fill="#1E3A8A"><circle cx="104" cy="218" r="24"/><circle cx="382" cy="218" r="24"/></g>
+  <g fill="#fff" font-size="20" font-weight="700"><text x="104" y="225">Li⁺</text><text x="382" y="225">Li⁺</text></g>
+  <g fill="#4C1D95" font-size="24" font-weight="700"><text x="166" y="315">F⁻ khó biến dạng hơn</text><text x="474" y="315">I⁻ dễ biến dạng hơn</text></g>
+</svg>

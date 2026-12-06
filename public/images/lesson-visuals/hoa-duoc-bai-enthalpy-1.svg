@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Khi nào nhiệt bằng ΔH, khi nào bằng ΔU?</title>
+  <desc id="desc">Với hệ kín chỉ có công áp suất–thể tích, nhiệt ở áp suất không đổi bằng ΔH; nhiệt trong bình cứng đẳng tích bằng ΔU. Mũi tên biểu diễn nhiệt thoát khỏi hệ trong ví dụ tỏa nhiệt.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><marker id="tip" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#af491c"/></marker><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="408" rx="28"/></clipPath></defs>
+  <rect width="720" height="408" rx="28" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="408" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="408" rx="28" fill="url(#finegrid)"/></g>
+  <text x="28" y="47" font-size="31" font-weight="700" fill="#0F172A" letter-spacing="-0.5">Nhiệt, enthalpy và nội năng</text>
+  <rect x="23" y="70" width="327" height="294" rx="22" fill="#fff" stroke="#d0e5df" filter="url(#softsh)"/>
+  <rect x="370" y="70" width="327" height="294" rx="22" fill="#fff" stroke="#d0e5df" filter="url(#softsh)"/>
+  <g text-anchor="middle" font-size="23" font-weight="700" fill="#0F172A"><text x="187" y="111">Pít-tông · đẳng áp</text><text x="533" y="111">Bình cứng · đẳng tích</text></g>
+  <rect x="77" y="196" width="169" height="70" fill="#d9f4ed"/>
+  <path d="M75 145v123h173V145M77 194h169" fill="none" stroke="#385a76" stroke-width="5"/>
+  <rect x="77" y="185" width="169" height="12" rx="3" fill="#385a76"/>
+  <path d="M161 184v-33m-8 9 8-9 8 9" fill="none" stroke="#385a76" stroke-width="3"/>
+  <rect x="425" y="155" width="167" height="113" rx="18" fill="#e7eef9" stroke="#385a76" stroke-width="5"/>
+  <text x="162" y="237" text-anchor="middle" font-size="22" fill="#0F172A">V có thể đổi</text>
+  <text x="508" y="222" text-anchor="middle" font-size="22" fill="#0F172A">ΔV = 0</text>
+  <g fill="none" stroke="#af491c" stroke-width="4" marker-end="url(#tip)"><path d="M232 224h82"/><path d="M577 224h82"/></g>
+  <g fill="#8f3b18" font-size="20"><text x="267" y="209">q</text><text x="612" y="209">q</text></g>
+  <g fill="#126b57" font-size="27" font-weight="700" text-anchor="middle"><text x="187" y="322">qₚ = ΔH</text><text x="533" y="322">qᵥ = ΔU</text></g>
+  <text x="360" y="394" text-anchor="middle" font-size="21" fill="#475569">Hệ kín · chỉ xét công áp suất–thể tích</text>
+</svg>

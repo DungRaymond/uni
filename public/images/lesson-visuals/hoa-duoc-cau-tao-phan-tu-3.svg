@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="383" viewBox="0 0 720 383" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Cấu trúc Lewis của NF₃</title>
+  <desc id="desc">Trong NF₃, N ở tâm, nối với ba F bằng ba liên kết đơn. N có một cặp electron tự do; mỗi F có ba cặp. Tổng cộng 26 electron hóa trị; điện tích hình thức trên mọi nguyên tử đều bằng 0.</desc>
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="383" rx="24"/></clipPath></defs>
+  <rect width="720" height="383" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="383" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="383" rx="24" fill="url(#finegrid)"/></g>
+  <text x="33" y="51" fill="#20263d" font-size="31" font-weight="750" letter-spacing="-0.5">Cấu trúc Lewis của NF₃</text>
+  <g fill="none" stroke="#303a56" stroke-width="5" stroke-linecap="round">
+    <path d="M245 133V189M150 246L218 222M272 222L340 246"/>
+  </g>
+  <g font-weight="750" font-size="35" text-anchor="middle" dominant-baseline="central">
+    <text x="245" y="215" fill="#402ca0">N</text>
+    <g fill="#006d61"><text x="245" y="108">F</text><text x="123" y="254">F</text><text x="367" y="254">F</text></g>
+  </g>
+  <g fill="#6245c2">
+    <g aria-label="Một cặp tự do trên N"><circle cx="239" cy="249" r="4"/><circle cx="251" cy="249" r="4"/></g>
+    <g aria-label="Ba cặp tự do trên F phía trên">
+      <circle cx="239" cy="77" r="4"/><circle cx="251" cy="77" r="4"/>
+      <circle cx="217" cy="102" r="4"/><circle cx="217" cy="114" r="4"/>
+      <circle cx="273" cy="102" r="4"/><circle cx="273" cy="114" r="4"/>
+    </g>
+    <g aria-label="Ba cặp tự do trên F bên trái">
+      <circle cx="117" cy="223" r="4"/><circle cx="129" cy="223" r="4"/>
+      <circle cx="95" cy="248" r="4"/><circle cx="95" cy="260" r="4"/>
+      <circle cx="117" cy="285" r="4"/><circle cx="129" cy="285" r="4"/>
+    </g>
+    <g aria-label="Ba cặp tự do trên F bên phải">
+      <circle cx="361" cy="223" r="4"/><circle cx="373" cy="223" r="4"/>
+      <circle cx="395" cy="248" r="4"/><circle cx="395" cy="260" r="4"/>
+      <circle cx="361" cy="285" r="4"/><circle cx="373" cy="285" r="4"/>
+    </g>
+    <circle cx="467" cy="177" r="4"/><circle cx="479" cy="177" r="4"/>
+  </g>
+  <path d="M434 110V286" stroke="#d1c9ea" stroke-width="2"/>
+  <path d="M463 134H484" stroke="#303a56" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#303a56" font-size="18">
+    <text x="495" y="140">Liên kết đơn N–F</text>
+    <text x="495" y="183">Cặp electron tự do</text>
+    <text x="463" y="225" font-weight="700">1 cặp trên N</text>
+    <text x="463" y="251" font-weight="700">3 cặp trên mỗi F</text>
+    <text x="463" y="277">Điện tích hình thức: 0</text>
+  </g>
+  <path d="M33 318H687" stroke="#d1c9ea"/>
+  <text x="360" y="352" text-anchor="middle" fill="#402ca0" font-size="21" font-weight="700">6 e⁻ liên kết + 20 e⁻ tự do = 26 e⁻ hóa trị</text>
+</svg>

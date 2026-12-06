@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Hai chiều phản ứng của cặp đệm HA/A⁻</title>
+  <desc id="desc">Khi thêm ít acid mạnh, A⁻ + H₃O⁺ → HA + H₂O. Khi thêm ít base mạnh, HA + OH⁻ → A⁻ + H₂O. Tính pH gần đúng từ tỉ số [A⁻]/[HA] còn lại sau trung hòa; hệ đệm hạn chế thay đổi pH, không giữ pH tuyệt đối.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ECFDF5"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D1FAE5"/></linearGradient>
+    <marker id="acid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9c3764"/></marker>
+    <marker id="base" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#007468"/></marker>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop stop-color="#10B981" stop-opacity=".15"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient><pattern id="finegrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#047857" stroke-opacity=".055" stroke-width="1"/></pattern><linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient><filter id="softsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity=".08"/></filter><clipPath id="cv"><rect width="720" height="372" rx="24"/></clipPath></defs>
+  <rect width="720" height="372" rx="24" fill="url(#bg)"/><g clip-path="url(#cv)"><ellipse cx="648" cy="26" rx="300" ry="190" fill="url(#glow)"/><ellipse cx="60" cy="372" rx="240" ry="150" fill="url(#glow)" opacity=".6"/><rect width="720" height="372" rx="24" fill="url(#finegrid)"/></g>
+  <g fill="#0F172A" text-anchor="middle">
+    <text x="360" y="51" font-size="30" font-weight="750" letter-spacing="-0.5">Cặp đệm chuyển qua lại: HA và A⁻</text>
+    <path d="M521 142C478 68 242 68 199 142" fill="none" stroke="#9c3764" stroke-width="3" marker-end="url(#acid)"/>
+    <path d="M199 235C242 306 478 306 521 235" fill="none" stroke="#007468" stroke-width="3" marker-end="url(#base)"/>
+    <circle cx="135" cy="187" r="60" fill="#f6dfeb" stroke="#c4789e" stroke-width="2"/>
+    <circle cx="585" cy="187" r="60" fill="#d8f1ed" stroke="#73aba3" stroke-width="2"/>
+    <text x="135" y="194" font-size="38" font-weight="750" fill="#8b2955">HA</text>
+    <text x="585" y="194" font-size="38" font-weight="750" fill="#005d53">A⁻</text>
+    <text x="135" y="220" font-size="17" fill="#8b2955">Acid yếu</text>
+    <text x="585" y="220" font-size="17" fill="#005d53">Base liên hợp</text>
+    <text x="360" y="128" font-size="19" fill="#8b2955" font-weight="750">Thêm ít acid mạnh</text>
+    <text x="360" y="155" font-size="19" fill="#8b2955">A⁻ + H₃O⁺ → HA + H₂O</text>
+    <text x="360" y="221" font-size="19" fill="#005d53" font-weight="750">Thêm ít base mạnh</text>
+    <text x="360" y="248" font-size="19" fill="#005d53">HA + OH⁻ → A⁻ + H₂O</text>
+    <path d="M35 309H685" stroke="#c6d2e2"/>
+    <text x="360" y="345" font-size="20" font-weight="700">Sau trung hòa: pH ≈ pKₐ + log₁₀([A⁻]/[HA])</text>
+  </g>
+</svg>
