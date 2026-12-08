@@ -184,6 +184,8 @@ export const mindmaps: Record<string, Mindmap> = {
         ['innate', 'Bẩm sinh'], ['barriers', 'Da và niêm mạc'], ['adaptive', 'Thích ứng'],
         ['tCells', 'Lympho T'], ['antibody', 'Lympho B và kháng thể'], ['passive', 'Miễn dịch thụ động'],
       ]),
+      { id: 'autoimmune', label: 'Tự miễn', kind: 'Khái niệm', lesson: 'tu-mien', position: [2100, 1320], cluster: 'immunity' },
+      { id: 'allergy', label: 'Dị ứng', kind: 'Khái niệm', lesson: 'di-ung', position: [3100, 1320], cluster: 'immunity' },
       ...cluster('tissue', 'Mô và tổ chức cơ thể', 'noi-moi', 3660, 920, [
         ['cellUnit', 'Tế bào'], ['tissueTypes', '4 loại mô'], ['organ', 'Cơ quan'],
         ['organSystems', 'Hệ cơ quan'], ['apoptosis', 'Chết theo chương trình'], ['necrosis', 'Hoại tử'],
@@ -197,8 +199,8 @@ export const mindmaps: Record<string, Mindmap> = {
         ['threshold', 'Ngưỡng kích thích'], ['repolarization', 'Tái cực'], ['refractory', 'Thời kỳ trơ'],
       ], 'cellular'),
       ...cluster('bloodFormation', 'Tạo máu và cầm máu', 'mau-tao-mau', 2860, 1600, [
-        ['erythropoiesis', 'Tạo hồng cầu'], ['erythropoietinControl', 'Điều hòa EPO', 'tao-hong-cau'], ['platelets', 'Tiểu cầu'],
-        ['hemostasisSteps', 'Cầm máu'], ['thrombocytopenia', 'Giảm tiểu cầu', 'giam-tieu-cau'], ['bloodPressure', 'Huyết áp', 'do-huyet-ap'],
+        ['erythropoiesis', 'Tạo hồng cầu'], ['erythropoietinControl', 'Điều hòa EPO'], ['platelets', 'Tiểu cầu'],
+        ['hemostasisSteps', 'Cầm máu'], ['thrombocytopenia', 'Giảm tiểu cầu'], ['bloodPressure', 'Huyết áp', 'do-huyet-ap'],
       ], 'circulation'),
       ...cluster('metabolicFuel', 'Dòng cơ chất và năng lượng', 'chuyen-hoa', 4000, 1600, [
         ['glucoseFuel', 'Glucid · glucose'], ['lipidReserve', 'Lipid dự trữ'], ['proteinAmino', 'Protein · acid amin'],
@@ -213,7 +215,7 @@ export const mindmaps: Record<string, Mindmap> = {
         ['actionPotentialPhases', 'Các pha điện thế hoạt động', 'dien-the-mang', ['sodiumDepolarization', 'Na⁺: khử cực'], ['potassiumRepolarization', 'K⁺: tái cực']],
       ]),
       ...subtopics('bloodFormation', 2860, 1600, 1, [
-        ['redCellRegulation', 'Điều hòa tạo hồng cầu', 'tao-hong-cau', ['hypoxiaSignal', 'Thiếu O₂'], ['erythropoietinSignal', 'Erythropoietin']],
+        ['redCellRegulation', 'Điều hòa tạo hồng cầu', 'mau-tao-mau', ['hypoxiaSignal', 'Thiếu O₂'], ['erythropoietinSignal', 'Erythropoietin']],
         ['hemostasisAndPlatelets', 'Tiểu cầu và cầm máu', 'mau-tao-mau', ['plateletRole', 'Tiểu cầu'], ['plateletDecrease', 'Giảm tiểu cầu']],
       ]),
       ...subtopics('metabolicFuel', 4000, 1600, 1, [
@@ -221,10 +223,10 @@ export const mindmaps: Record<string, Mindmap> = {
         ['energyExpenditure', 'Tiêu hao năng lượng', 'chuyen-hoa-nang-luong', ['basalVsTotal', 'Cơ sở ≠ tổng ngày'], ['directIndirectCalorimetry', 'Đo trực tiếp · gián tiếp']],
       ]),
       ...greatGrandchildren('redCellRegulation', [
-        ['hypoxiaEpoSignal', 'Thiếu O₂ mô → tăng EPO', 'tao-hong-cau'],
-        ['epoMarrowResponse', 'EPO kích thích tủy xương', 'tao-hong-cau'],
+        ['hypoxiaEpoSignal', 'Thiếu O₂ mô → tăng EPO', 'mau-tao-mau'],
+        ['epoMarrowResponse', 'EPO kích thích tủy xương', 'mau-tao-mau'],
         ['plateletPrimaryHemostasis', 'Tiểu cầu: cầm máu ban đầu', 'mau-tao-mau'],
-        ['plateletCountRisk', 'Giảm tiểu cầu → dễ chảy máu', 'giam-tieu-cau'],
+        ['plateletCountRisk', 'Giảm tiểu cầu → dễ chảy máu', 'mau-tao-mau'],
       ]),
       ...greatGrandchildren('metabolicFates', [
         ['glycogenStorage', 'Glucose dư → glycogen dự trữ', 'chuyen-hoa'],

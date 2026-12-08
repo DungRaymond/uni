@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Hai giai đoạn của dị ứng qua IgE</title>
+  <desc id="desc">Khi mẫn cảm, IgE đặc hiệu gắn lên dưỡng bào. Lúc tái tiếp xúc, dị nguyên nối chéo IgE, kích hoạt phóng thích histamin.</desc>
+  <rect width="720" height="330" rx="22" fill="#eff9f7"/>
+  <text x="360" y="47" text-anchor="middle" font-size="24" font-weight="700" fill="#154e42">Dị ứng qua IgE: mẫn cảm và tái tiếp xúc</text>
+  <g text-anchor="middle">
+    <rect x="41" y="70" width="638" height="83" rx="16" fill="#d1f1e7"/>
+    <text x="360" y="103" font-size="20" font-weight="700" fill="#154e42">1 · Mẫn cảm</text>
+    <text x="360" y="132" font-size="17" fill="#164b41">Tạo IgE đặc hiệu; IgE gắn lên dưỡng bào</text>
+    <text x="360" y="183" font-size="26" fill="#1c6e5a">↓</text>
+    <rect x="41" y="199" width="638" height="103" rx="16" fill="#def5ec"/>
+    <text x="360" y="231" font-size="20" font-weight="700" fill="#154e42">2 · Tái tiếp xúc</text>
+    <text x="360" y="261" font-size="17" fill="#164b41">Dị nguyên nối chéo IgE; dưỡng bào phóng thích histamin</text>
+    <text x="360" y="286" font-size="17" fill="#164b41">Có thể xuất hiện ngứa, phù hoặc co thắt phế quản</text>
+  </g>
+</svg>

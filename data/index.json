@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:21:41.365Z",
+ "generated_at": "2026-12-08T10:07:00.509Z",
  "subjects": [
   {
    "slug": "ly-duoc",
@@ -162,7 +162,7 @@
    "accent": "#6d28d9",
    "accent_soft": "#ede9fe",
    "description": "Sinh lý, sinh lý bệnh và miễn dịch theo đề cương Modul Y dược cơ sở 1.",
-   "doc_count": 11,
+   "doc_count": 13,
    "question_count": 2,
    "docs": [
     {
@@ -230,6 +230,18 @@
      "num": "11",
      "title": "Huyết áp động mạch và thực hành đo",
      "tag": "Theo tài liệu môn"
+    },
+    {
+     "slug": "y-duoc-tu-mien",
+     "num": "12",
+     "title": "Tự miễn và bệnh tự miễn",
+     "tag": "Miễn dịch"
+    },
+    {
+     "slug": "y-duoc-di-ung",
+     "num": "13",
+     "title": "Dị ứng và phản ứng quá mẫn",
+     "tag": "Miễn dịch"
     }
    ],
    "questions": [

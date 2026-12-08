@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Phân biệt tự miễn và dị ứng theo đích nhận diện</title>
+  <desc id="desc">Tự miễn nhận diện kháng nguyên của chính cơ thể. Dị ứng là quá mẫn miễn dịch với dị nguyên từ bên ngoài.</desc>
+  <rect width="720" height="284" rx="22" fill="#f4f5ff"/>
+  <text x="360" y="47" text-anchor="middle" font-size="24" font-weight="700" fill="#24305e">Hệ miễn dịch đang nhận diện gì?</text>
+  <g text-anchor="middle">
+    <rect x="24" y="76" width="326" height="182" rx="18" fill="#ede5ff"/>
+    <text x="187" y="117" font-size="22" font-weight="700" fill="#573293">Tự miễn</text>
+    <text x="187" y="156" font-size="18" fill="#342351">Kháng nguyên của chính cơ thể</text>
+    <text x="187" y="188" font-size="18" fill="#342351">↓</text>
+    <text x="187" y="225" font-size="18" fill="#342351">Ví dụ: bệnh Basedow</text>
+    <rect x="370" y="76" width="326" height="182" rx="18" fill="#daf4ec"/>
+    <text x="533" y="117" font-size="22" font-weight="700" fill="#146654">Dị ứng</text>
+    <text x="533" y="156" font-size="18" fill="#1b4d44">Dị nguyên từ bên ngoài</text>
+    <text x="533" y="188" font-size="18" fill="#1b4d44">↓</text>
+    <text x="533" y="225" font-size="18" fill="#1b4d44">Ví dụ: dị ứng phấn hoa</text>
+  </g>
+</svg>

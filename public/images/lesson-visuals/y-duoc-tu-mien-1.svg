@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Hai tầng dung nạp miễn dịch</title>
+  <desc id="desc">Dung nạp trung ương sàng lọc lympho tự phản ứng; ở ngoại vi các tế bào còn lại có thể bị bất hoạt, bị loại bỏ hoặc chịu điều hòa.</desc>
+  <rect width="720" height="330" rx="22" fill="#f4f1ff"/>
+  <text x="360" y="47" text-anchor="middle" font-size="24" font-weight="700" fill="#422777">Hai tầng dung nạp miễn dịch</text>
+  <g text-anchor="middle">
+    <rect x="65" y="70" width="590" height="83" rx="16" fill="#e4dbff"/>
+    <text x="360" y="103" font-size="20" font-weight="700" fill="#422777">Trung ương · tuyến ức và tủy xương</text>
+    <text x="360" y="133" font-size="17" fill="#382650">Sàng lọc lympho T và B tự phản ứng</text>
+    <text x="360" y="183" font-size="26" fill="#573293">↓</text>
+    <rect x="65" y="199" width="590" height="103" rx="16" fill="#eee6ff"/>
+    <text x="360" y="231" font-size="20" font-weight="700" fill="#422777">Ngoại vi · lympho còn tự phản ứng</text>
+    <text x="360" y="261" font-size="17" fill="#382650">Bất hoạt, loại bỏ hoặc ức chế bởi T điều hòa</text>
+    <text x="360" y="286" font-size="17" fill="#382650">Mất kiểm soát ở các tầng này làm tăng nguy cơ tự miễn</text>
+  </g>
+</svg>
