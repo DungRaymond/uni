@@ -8,7 +8,7 @@ import { mindmapEdgeKnowledge } from '@/lib/mindmap-edge-knowledge';
 
 type Point = { x: number; y: number };
 type View = { scale: number; x: number; y: number };
-type Selection = { title: string; knowledge: string; source: string };
+type Selection = { title: string; knowledge: string };
 const initialView: View = { scale: 1, x: 0, y: 0 };
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 
@@ -33,7 +33,6 @@ function MindmapChart({ slug, name, libraryHref, map }: MindmapProps & { map: Mi
   const restoreFocus = useRef<HTMLElement | SVGElement | null>(null);
   const fullscreenButton = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
-  const sourceLink = useRef<HTMLAnchorElement>(null);
   const [fullscreen, setFullscreen] = useState(false);
   const [selection, setSelection] = useState<Selection | null>(null);
 
@@ -73,16 +72,16 @@ function MindmapChart({ slug, name, libraryHref, map }: MindmapProps & { map: Mi
   const openNode = (node: (typeof map.nodes)[number], trigger: Element, title = node.label, knowledge = nodeKnowledge[node.id]) => {
     if (!knowledge) return;
     restoreFocus.current = trigger instanceof HTMLElement || trigger instanceof SVGElement ? trigger : null;
-    setSelection({ title, knowledge, source: sourceHref(node.lesson) });
+    setSelection({ title, knowledge });
   };
   const closeSelection = () => {
     setSelection(null);
     restoreFocus.current?.focus({ preventScroll: true });
   };
-  const exitFullscreen = (focusMap: boolean) => {
+  const exitFullscreen = () => {
     setFullscreen(false);
     setSelection(null);
-    if (focusMap) fullscreenButton.current?.focus({ preventScroll: true });
+    fullscreenButton.current?.focus({ preventScroll: true });
   };
   const zoomAt = (scale: number, point: Point) => {
     const current = viewRef.current;
@@ -195,11 +194,11 @@ function MindmapChart({ slug, name, libraryHref, map }: MindmapProps & { map: Mi
       if (event.key === 'Escape') {
         event.preventDefault();
         if (selection) closeSelection();
-        else exitFullscreen(true);
+        else exitFullscreen();
       }
       if (selection && event.key === 'Tab') {
         event.preventDefault();
-        (document.activeElement === closeButton.current ? sourceLink.current : closeButton.current)?.focus();
+        closeButton.current?.focus();
       }
     };
     window.addEventListener('keydown', keydown);
@@ -210,7 +209,7 @@ function MindmapChart({ slug, name, libraryHref, map }: MindmapProps & { map: Mi
     <section className={`subject-mindmap${concept ? ' concept-map' : ''}${fullscreen ? ' mindmap-fullscreen' : ''}`} aria-label={`${concept ? 'Bản đồ khái niệm' : 'Mindmap'} môn ${name}`}>
       {!libraryHref && <h2>{concept ? 'Bản đồ khái niệm' : 'Sơ đồ theo đối tượng'}</h2>}
       {concept && <div className="mindmap-fullscreen-controls">
-        <button ref={fullscreenButton} type="button" aria-label={fullscreen ? 'Thoát toàn màn hình' : 'Mở chế độ toàn màn hình'} onClick={() => fullscreen ? exitFullscreen(true) : setFullscreen(true)}>
+        <button ref={fullscreenButton} type="button" aria-label={fullscreen ? 'Thoát toàn màn hình' : 'Mở chế độ toàn màn hình'} onClick={() => fullscreen ? exitFullscreen() : setFullscreen(true)}>
           {fullscreen ? <>Thoát toàn màn hình <span aria-hidden="true">×</span></> : 'Toàn màn hình'}
         </button>
       </div>}
@@ -317,7 +316,6 @@ function MindmapChart({ slug, name, libraryHref, map }: MindmapProps & { map: Mi
             <button ref={closeButton} type="button" aria-label="Đóng nội dung" onClick={closeSelection}>×</button>
           </div>
           <div className="mindmap-sheet-body"><p>{selection.knowledge}</p></div>
-          <LessonLink ref={sourceLink} className="btn mindmap-sheet-open" href={selection.source} {...linkOptions} onClick={() => exitFullscreen(false)}>Mở tài liệu nguồn</LessonLink>
         </section>
       </div>}
     </section>

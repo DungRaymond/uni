@@ -254,7 +254,6 @@ a:hover {
 .mindmap-sheet-header h2 { font-size: 1.15rem; }
 .mindmap-sheet-header button { flex: 0 0 40px; width: 40px; height: 40px; border: 1px solid #dbe4db; border-radius: 50%; background: #f4f8f7; font-size: 1.5rem; cursor: pointer; }
 .mindmap-sheet-body { min-height: 0; overflow-y: auto; padding-block: 12px; overscroll-behavior: contain; }
-.mindmap-sheet-open { align-self: flex-start; margin-top: 6px; }
 @media (min-width: 761px) { .mindmap-sheet-backdrop { align-items: center; padding: 32px; } .mindmap-sheet { max-height: 82vh; border: 1px solid #dbe4db; border-radius: 18px; } }
 @media (prefers-reduced-motion: no-preference) { .mindmap-sheet-backdrop { animation: sheet-backdrop-in .16s ease-out; } .mindmap-sheet { animation: sheet-in .2s ease-out; } }
 @keyframes sheet-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
