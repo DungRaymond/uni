@@ -4,11 +4,11 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Cổng Y Dược — Tài liệu & Bài tập',
+    default: 'Cổng Y Dược — Tài liệu',
     template: '%s · Cổng Y Dược',
   },
   description:
-    'Cổng quản lý và tra cứu giáo trình, chuyên đề, từ khóa và lời giải bài tập các môn Lý - Dược, Modul Y - Dược và Hóa Vô cơ - Dược.',
+    'Cổng tra cứu giáo trình, chuyên đề và từ khóa các môn Lý - Dược, Modul Y - Dược và Hóa Vô cơ - Dược.',
 };
 
 const mathjaxConfig = `

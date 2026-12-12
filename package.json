@@ -2,7 +2,7 @@
   "name": "almanach",
   "version": "2.0.0",
   "private": true,
-  "description": "Cổng quản lý & tra cứu giáo trình, tài liệu và bài tập Y Dược (Next.js + SQLite)",
+  "description": "Cổng tra cứu giáo trình và tài liệu Y Dược (Next.js + SQLite)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

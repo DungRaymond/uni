@@ -6,7 +6,7 @@ export default function SearchForm({ defaultValue = '' }: { defaultValue?: strin
         name="q"
         defaultValue={defaultValue}
         placeholder="Tìm chuyên đề, công thức, từ khóa… (ví dụ: nhiệt hóa học, Poiseuille, thận)"
-        aria-label="Tìm kiếm tài liệu và bài tập"
+        aria-label="Tìm kiếm tài liệu"
       />
       <button type="submit" className="btn btn-primary btn-lg">
         🔍 Tìm kiếm

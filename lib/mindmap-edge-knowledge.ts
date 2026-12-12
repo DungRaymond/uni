@@ -29,7 +29,7 @@ export const mindmapEdgeKnowledge: Record<string, Record<string, string>> = {
   'hoa-duoc': {
     'metals:nonmetals': 'Trong cùng một chu kỳ, khi đi từ trái sang phải, điện tích hạt nhân hiệu dụng nhìn chung tăng và bán kính nguyên tử giảm. Vì vậy độ âm điện thường tăng, đi kèm sự chuyển dần từ tính kim loại sang phi kim.',
     'copperIon:copper': 'Cu²⁺ nhận hai electron tại cathode và chuyển thành đồng kim loại: Cu²⁺(aq) + 2e⁻ → Cu(s). Đây là bán phản ứng khử; chiều ngược lại là sự oxi hóa đồng.',
-    'copperIon:precipitate': 'Khi tích ion [Cu²⁺][OH⁻]² vượt tích số tan, Cu²⁺ và OH⁻ tạo kết tủa Cu(OH)₂ màu xanh lam: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s).',
+    'copperIon:precipitate': 'Khi tích hoạt độ ion Q = a(Cu²⁺)a(OH⁻)² vượt Kₛₚ của Cu(OH)₂, dung dịch quá bão hòa và Cu(OH)₂ có thể kết tủa; phương trình ion rút gọn: Cu²⁺(aq) + 2OH⁻(aq) ⇌ Cu(OH)₂(s). Kết tủa Cu(OH)₂ thường màu xanh lam trong điều kiện thích hợp.',
     'copperIon:copperComplex': 'Trong dung dịch dư amoniac, NH₃ phối trí với Cu(II) qua cặp electron tự do trên N, tạo phức ammin xanh đậm, thường viết gọn là [Cu(NH₃)₄]²⁺. Trong nước, cách viết đầy đủ có thể kể thêm hai phối tử H₂O ở trục.',
     'ammonia:ligand': 'Trong NH₃, nitơ còn một cặp electron tự do. NH₃ cho cặp electron này để hình thành liên kết phối trí với ion kim loại, ví dụ Cu²⁺; đây là phối tử trung hòa một càng.',
     'equilibrium:complexes': 'Cân bằng tạo phức là cân bằng động giữa ion kim loại, phối tử tự do và phức. Hằng số tạo phức mô tả xu hướng tạo phức; đổi pH hoặc nồng độ phối tử có thể làm thay đổi tỉ lệ các dạng tồn tại.',

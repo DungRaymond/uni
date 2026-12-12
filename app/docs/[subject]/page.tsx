@@ -44,8 +44,6 @@ export default async function SubjectDocsPage({ params }: Params) {
         kind="doc"
         backHref="/docs"
         backLabel="⬅️ Danh Sách Môn Học (Tài Liệu)"
-        extraHref={subject.question_count > 0 ? `/homework/${subject.slug}` : undefined}
-        extraLabel={subject.question_count > 0 ? `📚 Sang Bài Tập (${subject.question_count})` : undefined}
         items={docs.map((doc) => ({
           slug: doc.slug,
           num: doc.num,

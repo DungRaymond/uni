@@ -346,7 +346,7 @@ export const mindmaps: Record<string, Mindmap> = {
     edges: [
       { from: 'metals', to: 'nonmetals', kind: 'trend', relation: 'Cùng chu kỳ: độ âm điện thường tăng', route: [1990, 1020] },
       { from: 'copperIon', to: 'copper', kind: 'reaction', relation: '+ 2e⁻ (khử)', route: [1410, 520] },
-      { from: 'copperIon', to: 'precipitate', kind: 'reaction', relation: '+ 2OH⁻', route: [1620, 1340] },
+      { from: 'copperIon', to: 'precipitate', kind: 'reaction', relation: 'Q > Kₛₚ: tạo Cu(OH)₂', route: [1620, 1340] },
       { from: 'copperIon', to: 'copperComplex', kind: 'reaction', relation: '+ 4NH₃ (dư)', route: [2040, 1340] },
       { from: 'ammonia', to: 'ligand', relation: 'NH₃ có thể làm phối tử', route: [2420, 1520] },
       { from: 'equilibrium', to: 'complexes', relation: 'cân bằng tạo phức', route: [2150, 2960] },

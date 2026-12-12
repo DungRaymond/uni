@@ -7,8 +7,6 @@ export default function SiteFooter() {
       <span>
         <Link href="/docs">Tài liệu</Link>
         {' · '}
-        <Link href="/homework">Bài tập</Link>
-        {' · '}
         <Link href="/search">Tìm kiếm</Link>
       </span>
     </footer>

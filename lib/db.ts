@@ -384,7 +384,7 @@ async function runSearch<T>(
 
 export async function search(
   rawQuery: string,
-  kind: 'all' | 'doc' | 'question' = 'all',
+  kind: 'all' | 'doc' | 'question' = 'doc',
   limit = 40,
 ): Promise<SearchHit[]> {
   const query = rawQuery.trim();
@@ -403,36 +403,7 @@ export async function search(
     tag: doc.tag,
   });
 
-  const mapQuestion = (subject: SubjectIndexRow & Ids, question: RawQuestion) => ({
-    kind: 'question' as const,
-    subject_slug: subject.slug,
-    subject_name: subject.name,
-    subject_emoji: subject.emoji,
-    accent: subject.accent,
-    slug: question.slug,
-    num: question.num,
-    title: question.title,
-    tag: question.status || question.note,
-  });
-
-  if (kind === 'question') {
-    return runSearch(chunks, mapQuestion, (chunk) => chunk.questions, query, limit);
-  }
-  if (kind === 'doc') {
-    return runSearch(chunks, mapDoc, (chunk) => chunk.docs, query, limit);
-  }
-
-  const [docHits, questionHits] = await Promise.all([
-    runSearch(chunks, mapDoc, (chunk) => chunk.docs, query, limit),
-    runSearch(chunks, mapQuestion, (chunk) => chunk.questions, query, limit),
-  ]);
-  const hits = [...docHits, ...questionHits];
-  hits.sort((a, b) => {
-    const aScore = a.snippet.includes('<mark>') ? 1 : 0;
-    const bScore = b.snippet.includes('<mark>') ? 1 : 0;
-    return bScore - aScore;
-  });
-  return hits.slice(0, limit);
+  return runSearch(chunks, mapDoc, (chunk) => chunk.docs, query, limit);
 }
 
 export function hasFts(): boolean {

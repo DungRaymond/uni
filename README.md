@@ -36,11 +36,10 @@ dung → `npm run export` (tự chạy sau `ingest`/`add-doc`) → deploy lại.
 
 ```
 app/
-  page.tsx                    Trang chủ: tài liệu + bài tập + tìm kiếm
+  page.tsx                    Trang chủ: tài liệu + tìm kiếm
   docs/page.tsx               Danh sách môn (tài liệu)
   docs/[subject]/page.tsx     Đọc toàn bộ chuyên đề của một môn
-  homework/page.tsx           Danh sách môn (bài tập)
-  homework/[subject]/page.tsx Đọc toàn bộ bài giải của một môn
+  homework/                   Route cũ, redirect sang tài liệu
   search/page.tsx             Tìm kiếm toàn văn (không phân biệt dấu)
   api/search/route.ts         API JSON: /api/search?q=...
 components/
@@ -48,7 +47,7 @@ components/
   Overview.tsx                Khối thống kê & danh sách môn
 lib/db.ts                     Truy vấn dữ liệu (đọc index.json + content/<môn>.json)
 scripts/ingest.mjs            Trích xuất legacy/*.html → data/uni.db (+ export)
-scripts/add-doc.mjs           Thêm chuyên đề / bài tập (tự export)
+scripts/add-doc.mjs           Thêm chuyên đề tài liệu (tự export)
 scripts/export-data.mjs       uni.db → index.json + content/<môn>.json
 data/uni.db                   Source-of-truth khi làm việc (node:sqlite)
 data/index.json               Snapshot nhẹ: môn + tiêu đề (dùng cho hub)
@@ -65,11 +64,9 @@ legacy/                       HTML gốc — chỉ để tham chiếu / nhập l
 node scripts/add-doc.mjs doc --subject hoa-duoc \
   --title "Chuyên đề 9: ..." --tag "Nhãn" --file body.html
 
-node scripts/add-doc.mjs question --subject ly-duoc \
-  --title "..." --status "✅ Hoàn thành" --note "..." --file loi-giai.html
-```
+Chỉ thêm tài liệu bằng lệnh `doc`. Bảng `questions` vẫn lưu trong DB để bảo toàn dữ liệu cũ nhưng không hiển thị trên UI/search.
 
-Cả hai lệnh đều tự chạy export nên snapshot JSON luôn đồng bộ.
+Lệnh `doc` tự chạy export nên snapshot JSON luôn đồng bộ.
 
 **Nhập lại toàn bộ từ HTML cũ:** `npm run db:reset` (xoá DB và mọi mục thêm tay).
 

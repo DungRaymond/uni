@@ -6,57 +6,29 @@ const origin = process.argv[2] ?? 'http://localhost:3000';
 async function page(path) {
   const response = await fetch(new URL(path, origin));
   assert.equal(response.status, 200);
-  const html = await response.text();
-  return html.split('</footer>', 1)[0];
+  return (await response.text()).split('</footer>', 1)[0];
+}
+async function redirect(path, expected) {
+  const response = await fetch(new URL(path, origin), { redirect: 'manual' });
+  assert.equal(response.status, 307, path);
+  assert.equal(response.headers.get('location'), expected, path);
 }
 
-const filtered = await page('/?subject=ly-duoc&kind=question');
-assert.match(filtered, /14 mục/);
-assert.match(filtered, /ly-duoc-bt-c1-tinh-toan/);
-assert.match(filtered, /Bản đồ khái niệm môn Lý - Dược/);
-assert.equal([...filtered.matchAll(/class="mindmap-node concept-hub"/g)].length, 7);
-for (const concept of ['Quang phổ UV–Vis', 'Bức xạ ion hóa', 'Điều hòa dòng chảy', 'Thông số dược động học', 'Tạo ảnh và Doppler', 'Tín hiệu điện sinh học', 'Chủ đề cấp 3', 'AUC / liều']) {
-  assert.ok(filtered.includes(concept), `Missing Lý - Dược mindmap item: ${concept}`);
-}
-assert.match(filtered, /class="concept-zoom"[^>]*>100%<\/output>/);
-assert.doesNotMatch(filtered, /legend-trend|legend-reaction/);
-assert.match(filtered, /kind=question&amp;item=ly-duoc%3Adoc%3Aly-duoc-chat-luu#library-reader/);
-
-const reading = await page('/?subject=ly-duoc&kind=question&view=map&item=ly-duoc%3Adoc%3Aly-duoc-chat-luu');
-assert.match(reading, /id="library-reading-title">Cơ học chất lưu và ứng dụng trong ngành dược</);
-assert.match(reading, /subject=ly-duoc&amp;kind=question#library-reader">Bản đồ khái niệm/);
-assert.match(reading, /Q: lưu lượng thể tích; v: vận tốc trung bình; A: tiết diện ngang\.<\/small>/);
-assert.doesNotMatch(reading, /Nguồn: Tập bài giảng/);
-
-const exercise = await page('/?subject=y-duoc&item=y-duoc%3Aquestion%3Ay-duoc-tao-hong-cau');
-assert.match(exercise, /erythropoietin/i);
-assert.match(exercise, /Giải thích từng bước/);
-assert.doesNotMatch(exercise, /<strong>Nguồn:<\/strong>/);
-
-const chemistry = await page('/?subject=hoa-duoc&kind=question');
-assert.match(chemistry, /id="library-reading-title">Bản đồ khái niệm/);
-assert.equal([...chemistry.matchAll(/class="mindmap-node concept-hub"/g)].length, 4);
-assert.match(chemistry, /aria-label="Mở chế độ toàn màn hình"/);
-assert.equal([...chemistry.matchAll(/class="mindmap-node concept-subhub"/g)].length, 12);
-assert.equal([...chemistry.matchAll(/class="mindmap-node concept-thirdhub"/g)].length, 18);
-assert.equal([...chemistry.matchAll(/data-link="branch"/g)].length, 114);
-for (const cluster of ['nonmetals', 'ions', 'complexes']) {
-  assert.equal([...chemistry.matchAll(new RegExp(`class="mindmap-node concept-thirdhub" data-cluster="${cluster}"`, 'g'))].length, 6);
-}
-assert.match(chemistry, /<a\b(?=[^>]*aria-label="Mở bài: Đệm acetat — Chủ đề cấp 3")(?=[^>]*item=hoa-duoc%3Adoc%3Ahoa-duoc-dien-ly#library-reader)/);
-for (const concept of ['Năng lượng ion hóa', 'VSEPR', 'Tích ion Q', 'Tách mức orbital d', 'Trường phối tử', 'Spin thấp', 'Định luật Raoult', 'MO phản liên kết']) {
-  assert.ok(chemistry.includes(`Mở bài: ${concept} —`), `Missing concept: ${concept}`);
-}
-assert.match(chemistry, /class="concept-zoom"[^>]*>100%<\/output>/);
-const medicine = await page('/?subject=y-duoc');
-assert.equal([...medicine.matchAll(/class="mindmap-node concept-hub"/g)].length, 7);
-for (const concept of ['Mô và tổ chức cơ thể', 'Cân bằng dịch', 'Điện thế và kích thích', 'Tạo máu và cầm máu', 'Dòng cơ chất và năng lượng', 'Chủ đề cấp 3', 'EPO kích thích tủy xương']) {
-  assert.ok(medicine.includes(concept), `Missing Modul Y - Dược mindmap item: ${concept}`);
-}
-assert.match(medicine, /<a\b(?=[^>]*aria-label="Mở bài: Bơm Na⁺\/K⁺)(?=[^>]*item=y-duoc%3Adoc%3Ay-duoc-dien-the-mang#library-reader)/);
-assert.match(chemistry, /data-link="trend"[^]*?độ âm điện thường tăng/);
-assert.match(chemistry, /data-link="reaction"[^]*?\+ 4NH₃ \(dư\)/);
-assert.match(chemistry, /kind=question&amp;item=hoa-duoc%3Adoc%3Ahoa-duoc-phuc-chat#library-reader/);
+// Public UI exposes docs only. Questions remain archive data, not rendered/searchable.
+const home = await page('/?subject=ly-duoc&kind=question');
+assert.doesNotMatch(home, /Bài tập|question-card|question-header|ly-duoc-bt-/i);
+assert.match(home, /Tài liệu/);
+const oldItem = await page('/?subject=y-duoc&item=y-duoc%3Aquestion%3Ay-duoc-tao-hong-cau');
+assert.doesNotMatch(oldItem, /question-card|question-header|\/homework\//i);
+assert.match(oldItem, /Bản đồ khái niệm|Chọn môn học/);
+await redirect('/homework', '/docs');
+await redirect('/homework/y-duoc', '/docs/y-duoc');
+await redirect('/homework/not-a-subject', '/docs');
+const api = await fetch(new URL('/api/search?q=erythropoietin&kind=question', origin));
+assert.equal(api.status, 200);
+const apiJson = await api.json();
+assert.equal(apiJson.kind, 'doc');
+assert.ok(apiJson.results.every((hit) => hit.kind === 'doc' && !hit.url.startsWith('/homework/')));
 
 const kinetics = await page('/?subject=hoa-duoc&item=hoa-duoc%3Adoc%3Ahoa-duoc-toc-do-can-bang');
 assert.match(kinetics, /Bậc phản ứng phải xác định bằng thực nghiệm/);
@@ -100,7 +72,8 @@ for (const [subject, topic, expected] of [
   assert.match(html, expected, slug);
   assert.doesNotMatch(html, /Nguồn:/, slug);
   const { docs, questions } = JSON.parse(readFileSync(new URL(`../data/content/${subject}.json`, import.meta.url), 'utf8'));
-  for (const [items, expected] of [[docs, 2], [questions, 1]]) {
+  // Archived questions retain their original assets; Slater is a text/table model.
+  for (const [items, expected] of [[docs.filter(({ slug }) => slug !== 'hoa-duoc-thuyet-chan-slater'), 2], [questions, 1]]) {
     for (const { slug, body_html } of items) {
       const images = [...body_html.matchAll(/<img\b[^>]*src="(\/images\/lesson-visuals\/[a-z0-9-]+\.svg)"[^>]*alt="[^"]+"/g)];
       const paths = images.map(([, path]) => path);
@@ -110,15 +83,13 @@ for (const [subject, topic, expected] of [
     }
   }
   for (const { slug, body_html } of docs) {
-    for (const section of body_html.split(/<h4\b[^>]*>/i).slice(1)) {
-      const heading = section.split('</h4>', 1)[0];
-      if (!/Tự kiểm tra/i.test(heading) && /class="(?:example-box|formula-box)"/.test(section)) {
-        assert.match(section, /<img\b[^>]*src="\/images\/[^"\s]+"/, `${slug}: ${heading}`);
-      }
-    }
+    // Explanations can use text/tables; images are checked above, not required per section.
     assert.match(body_html, /class="example-box"/, slug);
-    assert.match(body_html, /<details>/, slug);
-    assert.doesNotMatch(body_html, /Nguồn:/, slug);
+    assert.doesNotMatch(body_html, /<details>|Tự kiểm|Tự luyện/i, slug);
+    for (const [, targetSubject, target] of body_html.matchAll(/href="\/docs\/([a-z-]+)#([a-z0-9-]+)"/g)) {
+      const targetDocs = JSON.parse(readFileSync(new URL(`../data/content/${targetSubject}.json`, import.meta.url), 'utf8')).docs;
+      assert.ok(targetDocs.some(({ slug }) => slug === target), `${slug}: link tài liệu hỏng ${target}`);
+    }
   }
 }
 

@@ -26,9 +26,6 @@ export default async function DocsHubPage() {
         <Link href="/" className="btn">
           🏠 Trang chủ
         </Link>
-        <Link href="/homework" className="btn">
-          📚 Sang Bài Tập Về Nhà
-        </Link>
         <span className="spacer" />
         <Link href="/search" className="btn">
           🔍 Tìm kiếm

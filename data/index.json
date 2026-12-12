@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:07:00.509Z",
+ "generated_at": "2026-12-12T08:28:34.665Z",
  "subjects": [
   {
    "slug": "ly-duoc",
@@ -268,7 +268,7 @@
    "accent": "#0f766e",
    "accent_soft": "#ccfbf1",
    "description": "Hóa đại cương và vô cơ theo đề cương và bài giảng của môn.",
-   "doc_count": 12,
+   "doc_count": 13,
    "question_count": 5,
    "docs": [
     {
@@ -342,6 +342,12 @@
      "num": "12",
      "title": "Oxi hóa–khử, pin Galvani và thế điện cực",
      "tag": "Theo tài liệu môn"
+    },
+    {
+     "slug": "hoa-duoc-thuyet-chan-slater",
+     "num": "13",
+     "title": "Thuyết chắn Slater và điện tích hạt nhân hiệu dụng",
+     "tag": "Cấu tạo nguyên tử"
     }
    ],
    "questions": [

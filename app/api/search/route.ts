@@ -5,8 +5,7 @@ export const dynamic = 'force-dynamic';
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const q = searchParams.get('q') ?? '';
-  const kindParam = searchParams.get('kind');
-  const kind = kindParam === 'doc' || kindParam === 'question' ? kindParam : 'all';
+  const kind = 'doc' as const;
   const limitParam = Number(searchParams.get('limit') ?? '20');
   const limit = Number.isFinite(limitParam) ? Math.min(Math.max(limitParam, 1), 100) : 20;
 
